@@ -1,6 +1,6 @@
 # Drishti Privacy Policy
 
-_Last updated: 1 December 2026_
+_Last updated: 5 December 2026_
 
 Drishti is a free, open-source astrology app. It is designed so that **your personal data stays on your phone**.
 
