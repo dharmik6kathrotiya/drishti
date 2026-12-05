@@ -3,7 +3,10 @@ import 'dart:io';
 
 import 'package:flutter/foundation.dart';
 import 'package:flutter/material.dart';
+import 'package:flutter/services.dart';
 import 'package:google_mobile_ads/google_mobile_ads.dart';
+
+import 'store_service.dart';
 
 /// Ads are the app's only income: banners at the end of lists, an
 /// interstitial when leaving a finished screen (at most one every 2 minutes),
@@ -75,7 +78,7 @@ class AdsService {
   static const appOpenMaxPerDay = 4;
 
   /// After a watched rewarded ad, gated actions run freely for this long.
-  static const rewardedUnlock = Duration(minutes: 10);
+  static const rewardedUnlock = Duration(minutes: 5);
 
   /// A loaded app-open ad expires after 4 hours (Google's guidance).
   static const _appOpenTtl = Duration(hours: 4);
@@ -95,12 +98,37 @@ class AdsService {
   RewardedAd? _rewarded;
   DateTime? _rewardedAt;
 
+  /// When the rewarded offer was last shown, watched or not. No other
+  /// full-screen ad follows within [minGap] of it.
+  DateTime? _rewardedOfferedAt;
+
+  /// Interstitials and app-open ads wait: [minGap] after any full-screen ad
+  /// or rewarded offer, and the whole [rewardedUnlock] after a watched one,
+  /// as the reward dialog promises.
+  bool _quietPeriod(DateTime now) =>
+      (_lastShown != null && now.difference(_lastShown!) < minGap) ||
+      (_rewardedOfferedAt != null && now.difference(_rewardedOfferedAt!) < minGap) ||
+      (_rewardedAt != null && now.difference(_rewardedAt!) < rewardedUnlock);
+
+  /// A full-screen ad closed. Its activity may have left light status-bar
+  /// icons; Flutter only re-sends a style that differs from the last one it
+  /// sent, so clear that and redraw, and the screen's own style is applied.
+  void _fullScreenClosed() {
+    _showingFullScreen = false;
+    SystemChrome.setSystemUIOverlayStyle(const SystemUiOverlayStyle());
+    WidgetsBinding.instance.scheduleForcedFrame();
+  }
+
   /// Store screenshots are taken with `--dart-define=SCREENSHOT_MODE=true`,
   /// which shows no ads at all.
   static const _screenshotMode = bool.fromEnvironment('SCREENSHOT_MODE');
 
   bool get supported => !_screenshotMode && !kIsWeb && (Platform.isAndroid || Platform.isIOS);
   bool get enabled => supported && _initialised && _canRequest;
+
+  /// Ads may be requested: consent was given, or the law does not require it.
+  /// Usage statistics follow the same answer (see Telemetry).
+  Future<bool> get hasConsent async => supported && await ConsentInformation.instance.canRequestAds();
 
   /// Becomes true once ads may be requested, so slots built before the SDK
   /// and consent are ready can load then.
@@ -199,6 +227,7 @@ class AdsService {
       return true;
     }
     if (_rewardedAt != null && DateTime.now().difference(_rewardedAt!) < rewardedUnlock) return true;
+    _rewardedOfferedAt = DateTime.now();
     final ok = await showDialog<bool>(
       context: context,
       builder: (c) => AlertDialog(
@@ -216,13 +245,13 @@ class AdsService {
     var earned = false;
     ad.fullScreenContentCallback = FullScreenContentCallback(
       onAdDismissedFullScreenContent: (ad) {
-        _showingFullScreen = false;
+        _fullScreenClosed();
         ad.dispose();
         _loadRewarded();
         if (!done.isCompleted) done.complete(earned);
       },
       onAdFailedToShowFullScreenContent: (ad, _) {
-        _showingFullScreen = false;
+        _fullScreenClosed();
         ad.dispose();
         _loadRewarded();
         // Our failure, not the user's: let the action go ahead.
@@ -297,17 +326,17 @@ class AdsService {
     }
     if (_appOpenToday >= appOpenMaxPerDay ||
         (_appOpenShown != null && now.difference(_appOpenShown!) < appOpenGap) ||
-        (_lastShown != null && now.difference(_lastShown!) < minGap)) {
+        _quietPeriod(now)) {
       return;
     }
     ad.fullScreenContentCallback = FullScreenContentCallback(
       onAdDismissedFullScreenContent: (ad) {
-        _showingFullScreen = false;
+        _fullScreenClosed();
         ad.dispose();
         _loadAppOpen();
       },
       onAdFailedToShowFullScreenContent: (ad, _) {
-        _showingFullScreen = false;
+        _fullScreenClosed();
         ad.dispose();
         _loadAppOpen();
       },
@@ -321,25 +350,23 @@ class AdsService {
 
   /// Shows an interstitial at a natural break (e.g. leaving a finished
   /// screen) when the frequency caps allow it. Never awaits the user.
-  void maybeShowInterstitial() {
-    if (!enabled) return;
+  /// True when an ad was shown.
+  bool maybeShowInterstitial() {
+    if (!enabled) return false;
     final now = DateTime.now();
     _rollDay(now);
     final ad = _interstitial;
-    if (ad == null ||
-        _showingFullScreen ||
-        _shownToday >= maxPerDay ||
-        (_lastShown != null && now.difference(_lastShown!) < minGap)) {
-      return;
+    if (ad == null || _showingFullScreen || _shownToday >= maxPerDay || _quietPeriod(now)) {
+      return false;
     }
     ad.fullScreenContentCallback = FullScreenContentCallback(
       onAdDismissedFullScreenContent: (ad) {
-        _showingFullScreen = false;
+        _fullScreenClosed();
         ad.dispose();
         _loadInterstitial();
       },
       onAdFailedToShowFullScreenContent: (ad, _) {
-        _showingFullScreen = false;
+        _fullScreenClosed();
         ad.dispose();
         _loadInterstitial();
       },
@@ -349,6 +376,7 @@ class AdsService {
     _lastShown = now;
     _shownToday++;
     ad.show();
+    return true;
   }
 }
 
@@ -362,7 +390,8 @@ class InterstitialOnLeave extends StatelessWidget {
   @override
   Widget build(BuildContext context) => PopScope(
     onPopInvokedWithResult: (didPop, _) {
-      if (didPop) AdsService.instance.maybeShowInterstitial();
+      // No ad this time: a good moment to ask for a rating (rarely).
+      if (didPop && !AdsService.instance.maybeShowInterstitial()) StoreService.instance.goodMoment();
     },
     child: child,
   );

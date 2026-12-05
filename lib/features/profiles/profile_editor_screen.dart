@@ -7,6 +7,7 @@ import '../../core/models/profile.dart';
 import '../../l10n/app_localizations.dart';
 import '../../ui/format.dart';
 import '../../ui/widgets/common.dart';
+import '../../ui/widgets/possibilities_view.dart';
 import 'place_search_sheet.dart';
 import '../../ui/widgets/tool_info_button.dart';
 
@@ -254,6 +255,12 @@ class _ProfileEditorScreenState extends ConsumerState<ProfileEditorScreen> {
               profile: _p,
               onChanged: (m) => setState(() => _p = _p.copyWith(utcOffsetOverrideMinutes: () => m)),
             ),
+          const SizedBox(height: 8),
+          SectionCard(
+            title: l.possLifeSituation,
+            icon: Icons.diversity_3_outlined,
+            child: LifeSituationPicker(profile: _p, onChanged: (p) => setState(() => _p = p)),
+          ),
           const SizedBox(height: 16),
           _UnlockPanel(profile: _p),
           const SizedBox(height: 24),

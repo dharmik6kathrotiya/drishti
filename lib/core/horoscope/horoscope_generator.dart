@@ -5,6 +5,7 @@ import '../astro/settings.dart';
 import '../astro/vedic/panchang.dart';
 import '../models/profile.dart';
 import 'interpretations.dart';
+import 'possibilities.dart';
 import 'sky_events.dart';
 import 'transit_engine.dart';
 
@@ -31,6 +32,8 @@ class HoroscopeSection {
     required this.score,
     required this.text,
     required this.reasons,
+    this.possibilities = const [],
+    this.careful,
   });
 
   final LifeArea area;
@@ -40,6 +43,13 @@ class HoroscopeSection {
   final int score;
   final String text;
   final List<Reason> reasons;
+
+  /// Every "if you are…" line for this area; the screen shows the ones that
+  /// fit the person's [LifeSituation].
+  final List<Possibility> possibilities;
+
+  /// One thing to be careful of, for everyone.
+  final String? careful;
 }
 
 /// Traditional weekday associations; shown as customs, not promises.
@@ -486,6 +496,7 @@ class HoroscopeGenerator {
     }
 
     // ---- sections
+    final poss = PossibilityTexts.of(t.languageCode);
     final sections = <HoroscopeSection>[];
     for (final area in LifeArea.values) {
       final s = score(areaRaw[area]!);
@@ -511,6 +522,8 @@ class HoroscopeGenerator {
           score: s,
           text: sentences.map(_capitalise).join(' '),
           reasons: reasons,
+          possibilities: poss.forArea(area, s, PossibilityTexts.hashFor(subject.id, startKey, period.name, area)),
+          careful: poss.carefulFor(area, s, PossibilityTexts.hashFor(subject.id, startKey, period.name, area)),
         ),
       );
     }

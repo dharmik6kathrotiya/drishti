@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import 'package:flutter/services.dart';
 
 import '../../core/models/app_settings.dart';
 
@@ -120,6 +121,14 @@ class AppThemes {
         scrolledUnderElevation: 0,
         centerTitle: false,
         titleTextStyle: text.titleLarge?.copyWith(fontWeight: FontWeight.w600),
+        // Set from the theme, not guessed from the app bar colour: screens
+        // with a transparent app bar (Home) otherwise get white status-bar
+        // icons on a light background.
+        systemOverlayStyle: SystemUiOverlayStyle(
+          statusBarColor: Colors.transparent,
+          statusBarIconBrightness: brightness == Brightness.dark ? Brightness.light : Brightness.dark,
+          statusBarBrightness: brightness,
+        ),
       ),
       cardTheme: CardThemeData(
         color: surface,

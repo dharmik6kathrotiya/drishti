@@ -27,7 +27,11 @@ class ChildrenScreen extends ConsumerStatefulWidget {
 
 class _ChildrenScreenState extends ConsumerState<ChildrenScreen> {
   bool _couple = false;
-  String? _one;
+  /// Starts on the selected profile.
+  late String? _one = () {
+    final p = ref.read(activeProfileProvider);
+    return p != null && p.hasDate ? p.id : null;
+  }();
   String? _father;
   String? _mother;
 

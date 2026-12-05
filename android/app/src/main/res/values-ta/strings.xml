@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="widget_description">இன்றைய பஞ்சாங்கமும் உங்கள் தினப் பலனும்</string>
+    <string name="timings_widget_label">திருஷ்டி · நேரங்கள்</string>
+    <string name="timings_widget_description">தற்போதைய சௌகடியா, அடுத்தது, ராகு காலம், நேரடி கவுண்ட்டவுனுடன்</string>
+    <string name="timings_preview_title">சௌகடியா · புது தில்லி</string>
+    <string name="timings_preview_now">அமிர்தம்</string>
+    <string name="timings_preview_good">நல்லது</string>
+    <string name="timings_preview_next">அடுத்த காலம் தொடங்க 1:12:05</string>
+    <string name="timings_preview_rahu">ராகு காலம் தொடங்க 3:40:10</string>
+</resources>

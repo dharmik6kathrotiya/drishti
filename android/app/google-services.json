@@ -1,0 +1,82 @@
+{
+  "project_info": {
+    "project_number": "985222337966",
+    "project_id": "kaal-apps-and-games",
+    "storage_bucket": "kaal-apps-and-games.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:985222337966:android:11535f42c5f1ebec67643f",
+        "android_client_info": {
+          "package_name": "com.kaal.buzzyblocks"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "985222337966-fgeeemfbr1mutt24s0p2llvn9lduvkbi.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB8yuyTGEMaL0hFLdUc5oG7bZaPS33JMgw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "985222337966-fgeeemfbr1mutt24s0p2llvn9lduvkbi.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "985222337966-tjlv3dv1r6gka9mpp2fubohj9ajlon2n.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.kaal.buzzyblocks"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:985222337966:android:08f8d044d6c300f367643f",
+        "android_client_info": {
+          "package_name": "com.kaal.drishti"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "985222337966-fgeeemfbr1mutt24s0p2llvn9lduvkbi.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB8yuyTGEMaL0hFLdUc5oG7bZaPS33JMgw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "985222337966-fgeeemfbr1mutt24s0p2llvn9lduvkbi.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "985222337966-tjlv3dv1r6gka9mpp2fubohj9ajlon2n.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.kaal.buzzyblocks"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

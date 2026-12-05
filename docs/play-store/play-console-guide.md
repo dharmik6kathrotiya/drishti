@@ -29,7 +29,7 @@ Texts and images are in `listing.md` and the other files in this folder. The pac
 
 ### Data safety
 
-- Collects or shares data: Yes. The app itself collects nothing; the data below is collected by the AdMob SDK.
+- Collects or shares data: Yes. The app's own data (profiles, charts, journal) never leaves the phone; the data below is collected by the AdMob SDK and by Firebase (Crashlytics crash reports; Analytics usage statistics for adults only, off in Settings → Help improve Drishti).
 - Encrypted in transit: Yes.
 - Deletion: the data is on the phone (Settings → Delete all data).
 
@@ -37,7 +37,7 @@ Texts and images are in `listing.md` and the other files in this folder. The pac
 |---|---|---|---|---|
 | Approximate location | Yes | Yes | No | Advertising, fraud prevention |
 | App interactions | Yes | Yes | No | Advertising, analytics |
-| Crash logs, diagnostics | Yes | Yes | No | Analytics, fraud prevention |
+| Crash logs, diagnostics | Yes | Yes | No | App functionality, analytics, fraud prevention |
 | Device or other IDs | Yes | Yes | No | Advertising, fraud prevention |
 
 Do not declare names, birth details or photos: they never leave the phone.

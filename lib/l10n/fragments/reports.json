@@ -1,0 +1,117 @@
+{
+  "reportSharePdf": "Share PDF",
+  "@reportSharePdf": {
+    "description": "Tooltip of the app-bar button that makes a PDF report of the chart and opens the share sheet."
+  },
+  "reportMaking": "Making the report…",
+  "@reportMaking": {
+    "description": "Shown with a progress indicator while the PDF report is being made."
+  },
+  "reportFailed": "Could not make the report. Please try again.",
+  "reportKundliTitle": "Kundli report",
+  "@reportKundliTitle": {
+    "description": "Title of the PDF report of a Vedic birth chart."
+  },
+  "reportChartTitle": "Birth chart report",
+  "@reportChartTitle": {
+    "description": "Title of the PDF report of a Western birth chart."
+  },
+  "reportMatchTitle": "Match report",
+  "@reportMatchTitle": {
+    "description": "Title of the PDF report of a marriage match (Guna Milan) between two people."
+  },
+  "reportMadeOn": "Made on {date}",
+  "@reportMadeOn": {
+    "description": "Page header: the date the report was made.",
+    "placeholders": {
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "reportPageOf": "Page {page} of {total}",
+  "@reportPageOf": {
+    "description": "Page number in the footer of each PDF page.",
+    "placeholders": {
+      "page": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "reportTagline": "Made with Drishti, free and open source",
+  "@reportTagline": {
+    "description": "Footer line on every PDF page. Drishti is the app name; do not translate it."
+  },
+  "reportPair": "{first} and {second}",
+  "@reportPair": {
+    "description": "The two people in a match report, in the footer.",
+    "placeholders": {
+      "first": {
+        "type": "String"
+      },
+      "second": {
+        "type": "String"
+      }
+    }
+  },
+  "reportPrivacy": "This report was made on the phone. The birth details were not sent anywhere.",
+  "reportColSign": "Sign",
+  "@reportColSign": {
+    "description": "Table column: the zodiac sign of a planet."
+  },
+  "reportColDegree": "Degree",
+  "@reportColDegree": {
+    "description": "Table column: the planet's degree within its sign."
+  },
+  "reportColNotes": "Notes",
+  "reportColFrom": "From",
+  "@reportColFrom": {
+    "description": "Table column: start date of a period."
+  },
+  "reportColTo": "To",
+  "@reportColTo": {
+    "description": "Table column: end date of a period."
+  },
+  "reportColKoota": "Koota",
+  "@reportColKoota": {
+    "description": "Table column: one of the eight parts (kootas) of Ashtakoot matching."
+  },
+  "reportColPoints": "Points",
+  "reportTotal": "Total",
+  "@reportTotal": {
+    "description": "Last row of the koota table: the total points."
+  },
+  "reportColAspect": "Aspect",
+  "@reportColAspect": {
+    "description": "Table column: the angle between two planets (conjunction, trine, ...)."
+  },
+  "reportColOrb": "Orb",
+  "@reportColOrb": {
+    "description": "Table column: how far an aspect is from exact, in degrees."
+  },
+  "reportMainPeriods": "Main periods from now",
+  "@reportMainPeriods": {
+    "description": "Heading of the table of the current and coming Mahadashas."
+  },
+  "reportSubPeriodsOf": "Sub-periods (Antardasha) of the {name} Mahadasha",
+  "@reportSubPeriodsOf": {
+    "description": "Heading of the table of sub-periods within the Mahadasha running now.",
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "reportAspectsHeading": "Aspects in the chart",
+  "reportAspectsNote": "Major aspects only. Allowed orbs: 8° for conjunction and opposition, 7° for trine and square, 5° for sextile, and 2° more when the Sun or Moon is involved.",
+  "reportAspectConjunction": "Conjunction",
+  "reportAspectSextile": "Sextile",
+  "reportAspectSquare": "Square",
+  "reportAspectTrine": "Trine",
+  "reportAspectOpposition": "Opposition",
+  "reportHonestTitle": "What astrology can and cannot claim",
+  "reportHonestBody": "The planet positions in this report are real astronomy. They were calculated on the phone with the Swiss Ephemeris, and anyone can check them against a published ephemeris.\n\nEverything else (yogas, doshas, dasha periods, match points and their meanings) is what the classical texts say, according to this calculation. Schools and almanacs differ in their rules, and careful scientific tests have not found that birth charts predict personality, events or the success of a marriage.\n\nRead this report as a traditional, symbolic map, not as a verdict. Please do not make decisions about marriage, health, money or anyone's future from it alone."
+}

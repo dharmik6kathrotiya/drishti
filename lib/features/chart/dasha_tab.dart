@@ -7,11 +7,13 @@ import 'package:intl/intl.dart';
 import '../../core/ai/explain_service.dart';
 import '../../core/astro/chart.dart';
 import '../../core/astro/vedic/dasha.dart';
+import '../../core/horoscope/possibilities.dart';
 import '../../core/i18n/engine_texts.dart';
 import '../../core/models/profile.dart';
 import '../../l10n/app_localizations.dart';
 import '../../ui/format.dart';
 import '../../ui/widgets/common.dart';
+import '../../ui/widgets/possibilities_view.dart';
 import '../ai/explain_sheet.dart';
 
 class DashaTab extends StatefulWidget {
@@ -74,6 +76,10 @@ class _DashaTabState extends State<DashaTab> {
             ),
           ),
         if (!widget.profile.hasTime) ...[const SizedBox(height: 8), SourceNote(l.dashaApproxNote)],
+        if (running.isNotEmpty) ...[
+          const SizedBox(height: 12),
+          _meaning(context, running.firstWhere((p) => p.level == 1, orElse: () => running.first), et),
+        ],
         const SizedBox(height: 12),
         _comingNext(context, birth, moon, now, name),
         const NativeSlot(medium: false),
@@ -100,6 +106,29 @@ class _DashaTabState extends State<DashaTab> {
             ),
           ),
       ],
+    );
+  }
+
+  /// What the running main period could mean for this person's situation.
+  Widget _meaning(BuildContext context, DashaPeriod maha, EngineTexts et) {
+    final l = AppLocalizations.of(context);
+    final poss = PossibilityTexts.of(Localizations.localeOf(context).languageCode);
+    return SectionCard(
+      title: l.possWhatThisMeans,
+      icon: Icons.lightbulb_outline,
+      child: Column(
+        crossAxisAlignment: CrossAxisAlignment.start,
+        children: [
+          PossibilitiesView(
+            profile: widget.profile,
+            title: l.possDashaTitle(et.names.planet(maha.lord)),
+            possibilities: poss.forDasha(maha.lord),
+            careful: poss.dashaCareful(maha.lord),
+          ),
+          const SizedBox(height: 4),
+          SourceNote(l.possNote),
+        ],
+      ),
     );
   }
 

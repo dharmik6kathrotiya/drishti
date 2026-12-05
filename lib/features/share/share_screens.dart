@@ -9,6 +9,7 @@ import 'package:go_router/go_router.dart';
 import 'package:mobile_scanner/mobile_scanner.dart';
 import 'package:qr_flutter/qr_flutter.dart';
 import 'package:share_plus/share_plus.dart';
+import 'package:timezone/timezone.dart' as tz;
 
 import '../../app/providers.dart';
 import '../../core/models/profile.dart';
@@ -18,7 +19,8 @@ import '../../ui/widgets/common.dart';
 import '../../ui/widgets/tool_info_button.dart';
 
 /// Profiles are shared phone-to-phone as a compact code (QR or text). Nothing
-/// passes through a server. Notes and life events are never included.
+/// passes through a server. Notes, life events and life situation are never
+/// included.
 class ProfileCodec {
   ProfileCodec._();
   static const prefix = 'DRISHTI1:';
@@ -29,7 +31,9 @@ class ProfileCodec {
       ..remove('self')
       ..remove('notes')
       ..remove('events')
-      ..remove('rel');
+      ..remove('rel')
+      ..remove('rs')
+      ..remove('ws');
     return prefix + base64Url.encode(utf8.encode(jsonEncode(json))).replaceAll('=', '');
   }
 
@@ -41,11 +45,45 @@ class ProfileCodec {
     body = body.padRight((body.length + 3) ~/ 4 * 4, '=');
     try {
       final map = jsonDecode(utf8.decode(base64Url.decode(body))) as Map;
+      // A code comes from someone else: keep only the fields a share carries,
+      // so it can't mark itself as "me" or bring hidden notes or life events.
+      for (final k in const ['self', 'notes', 'events', 'rel', 'rs', 'ws']) {
+        map.remove(k);
+      }
       map['id'] = ProfilesNotifier.newId();
-      return Profile.fromJson(map);
+      final p = Profile.fromJson(map);
+      return isSafe(p) ? p : null;
     } catch (_) {
       return null;
     }
+  }
+
+  /// Values the editor itself could produce. Anything else (an unknown time
+  /// zone, an impossible hour, a latitude of 1000) would break the screens
+  /// that calculate from the profile, so such a code is rejected.
+  static bool isSafe(Profile p) {
+    final name = p.name.trim();
+    if (name.isEmpty || name.length > 100) return false;
+    final d = p.birthDate;
+    if (d != null && (d.isBefore(DateTime(1800)) || d.isAfter(DateTime(2100, 12, 31)))) return false;
+    final h = p.birthHour, m = p.birthMinute;
+    if (h != null && (h < 0 || h > 23)) return false;
+    if (m != null && (m < 0 || m > 59)) return false;
+    if (p.birthSecond < 0 || p.birthSecond > 59) return false;
+    final off = p.utcOffsetOverrideMinutes;
+    if (off != null && off.abs() > 14 * 60) return false;
+    final place = p.place;
+    if (place != null) {
+      if (place.name.length > 200 || place.region.length > 200 || place.countryCode.length > 3) return false;
+      if (!place.latitude.isFinite || place.latitude.abs() > 90) return false;
+      if (!place.longitude.isFinite || place.longitude.abs() > 180) return false;
+      try {
+        tz.getLocation(place.timezoneId);
+      } catch (_) {
+        return false;
+      }
+    }
+    return true;
   }
 }
 

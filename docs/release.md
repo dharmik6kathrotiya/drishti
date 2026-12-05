@@ -42,13 +42,21 @@ Ad frequency (in `lib/core/services/ads_service.dart`):
 - Banners: at the end of Today, Panchang, Match, More, festivals, muhurat, numerology and remedy pages.
 - Interstitial: when leaving a chart, tarot reading, festival, muhurat, numerology, composite or remedy page. At most one every 2 minutes and 12 a day.
 - App open: when coming back to the app, never on a cold start. At most once an hour and 4 a day.
-- Rewarded (opt-in, "Watch a short ad?"): before a match result, switching profile on Today, opening another person's chart, and data or journal exports. After one is watched, none for 10 minutes. If no ad is available, the action goes ahead.
+- Rewarded (opt-in, "Watch a short ad?"): before a match result, switching profile on Today, opening another person's chart, and data or journal exports. After one is watched, none for 5 minutes. If no ad is available, the action goes ahead.
 - Never inside Ask Drishti answers or AI explanations.
 
 In AdMob, also do the following:
 - Set **Privacy & messaging → GDPR and US state messages**. The app already shows Google's UMP consent form.
 - Set the max ad content rating to **PG** for the whole app. Teens additionally get G-rated, non-personalised ads, set in code.
 - Publish `app-ads.txt` on the developer website listed in Play Console.
+
+## 2b. Firebase (Crashlytics and Analytics)
+
+The app is registered in the Firebase project **Kaal Apps and Games** (`kaal-apps-and-games`): Android `1:985222337966:android:08f8d044d6c300f367643f`, iOS `1:985222337966:ios:9457eeba3ad75c0967643f`. Config: `android/app/google-services.json` and `lib/firebase_options.dart` (made by `flutterfire configure`; these keys are not secrets, but restrict the API key to the app in Google Cloud → Credentials).
+
+- Privacy rules live in `lib/core/services/telemetry_service.dart`: both are off in the manifest and Info.plist until the app decides; crash reports unless the user turns off Settings → Help improve Drishti; Analytics only for adults and only after ad consent; screen names are route templates (`/chart/:id`), never ids. Debug builds send nothing unless built with `--dart-define=TELEMETRY_DEBUG=true`.
+- Firebase console, once: link the Android app to AdMob (Project settings → Integrations → AdMob) and to Google Ads, so App campaigns can optimise on in-app events.
+- iOS, on the Mac: run `flutterfire configure --project=kaal-apps-and-games` once to add `GoogleService-Info.plist` and the Crashlytics dSYM upload script to Xcode.
 
 ## 3. Build
 

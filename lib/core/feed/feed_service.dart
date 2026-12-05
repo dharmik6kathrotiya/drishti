@@ -57,10 +57,32 @@ class Announcement {
   bool get active => until == null || DateTime.now().isBefore(until!);
 }
 
+/// An extra lesson for the Learn tool, in one language. Bundled lessons work
+/// offline; the feed can only add more.
+class FeedLesson {
+  const FeedLesson({required this.id, required this.lang, required this.title, required this.body});
+  final String id;
+  final String lang;
+  final String title;
+  final String body;
+
+  /// Null when an entry is missing a field, so one bad entry never breaks the feed.
+  static FeedLesson? tryParse(Object? json) {
+    if (json is! Map) return null;
+    final id = json['id'], lang = json['lang'], title = json['title'], body = json['body'];
+    if (id is! String || lang is! String || title is! String || body is! String) return null;
+    if (id.isEmpty || title.trim().isEmpty || body.trim().isEmpty) return null;
+    return FeedLesson(id: id, lang: lang, title: title, body: body);
+  }
+}
+
 class DailyFeed {
-  const DailyFeed({required this.date, required this.announcements, required this.raw});
+  const DailyFeed({required this.date, required this.announcements, required this.raw, this.lessons = const []});
   final String date;
   final List<Announcement> announcements;
+
+  /// Extra lessons (optional `lessons` list; older feeds have none).
+  final List<FeedLesson> lessons;
 
   /// Full feed for features that want ready-made content.
   final Map<String, dynamic> raw;
@@ -81,6 +103,9 @@ class DailyFeed {
             body: a['body'] as String? ?? '',
             until: a['until'] == null ? null : DateTime.tryParse(a['until'] as String),
           ),
+      ],
+      lessons: [
+        for (final l in (json['lessons'] is List ? json['lessons'] as List : const [])) ?FeedLesson.tryParse(l),
       ],
       raw: json,
     );

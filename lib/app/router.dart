@@ -4,6 +4,7 @@ import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:go_router/go_router.dart';
 
 import '../core/models/profile.dart';
+import '../core/services/telemetry_service.dart';
 import '../features/chart/chart_screen.dart';
 import '../features/home/home_screen.dart';
 import '../features/matching/matching_screen.dart';
@@ -24,7 +25,7 @@ import 'shell_back.dart';
 
 final routerProvider = Provider<GoRouter>((ref) {
   final onboarded = ref.read(settingsProvider).onboardingDone;
-  return GoRouter(
+  final router = GoRouter(
     initialLocation: onboarded ? '/today' : '/onboarding',
     routes: [
       GoRoute(path: '/onboarding', builder: (_, _) => const OnboardingScreen()),
@@ -73,6 +74,12 @@ final routerProvider = Provider<GoRouter>((ref) {
       ...FeatureRegistry.routes,
     ],
   );
+  // Screen views for usage statistics: the route template only (for example
+  // "/chart/:id"), never the profile id itself.
+  void logScreen() => Telemetry.instance.screen(router.routerDelegate.currentConfiguration.fullPath);
+  router.routerDelegate.addListener(logScreen);
+  ref.onDispose(() => router.routerDelegate.removeListener(logScreen));
+  return router;
 });
 
 class _Shell extends ConsumerWidget {

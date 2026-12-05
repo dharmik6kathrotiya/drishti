@@ -1,3 +1,4 @@
+import 'feature_guides.dart';
 import 'tool_guides_bn.dart';
 import 'tool_guides_hi.dart';
 import 'tool_guides_kn.dart';
@@ -57,7 +58,9 @@ class ToolGuide {
 
 abstract final class ToolGuides {
   /// Every tool with a guide. Ids are stable; screens refer to them.
-  static const ids = <String>[
+  static final ids = <String>[..._coreIds, for (final g in featureGuides) ...g.ids];
+
+  static const _coreIds = <String>[
     'chart',
     'divisional',
     'planets',
@@ -90,8 +93,7 @@ abstract final class ToolGuides {
     'share_qr',
   ];
 
-  /// Guide texts per language code.
-  static const byLanguage = <String, Map<String, ToolGuideText>>{
+  static const _core = <String, Map<String, ToolGuideText>>{
     'en': toolGuidesEn,
     'hi': toolGuidesHi,
     'mr': toolGuidesMr,
@@ -102,12 +104,23 @@ abstract final class ToolGuides {
     'ml': toolGuidesMl,
   };
 
+  /// Guide texts per language code: the core guides plus every feature's own
+  /// guide file (see feature_guides.dart).
+  static final byLanguage = <String, Map<String, ToolGuideText>>{
+    for (final e in _core.entries) e.key: {...e.value, for (final g in featureGuides) ...?g.texts[e.key]},
+  };
+
+  static final _references = <String, List<String>>{
+    ...toolGuideReferences,
+    for (final g in featureGuides) ...g.references,
+  };
+
   /// The guide for [id] in [languageCode], falling back to English. Null only
   /// for an unknown id.
   static ToolGuide? of(String id, String languageCode) {
-    final text = byLanguage[languageCode]?[id] ?? toolGuidesEn[id];
+    final text = byLanguage[languageCode]?[id] ?? byLanguage['en']![id];
     if (text == null) return null;
-    return ToolGuide(id: id, text: text, references: toolGuideReferences[id] ?? const []);
+    return ToolGuide(id: id, text: text, references: _references[id] ?? const []);
   }
 }
 
@@ -523,7 +536,9 @@ const toolGuidesEn = <String, ToolGuideText>{
     title: "Panchang",
     what:
         "The Hindu almanac for a day and place: the five limbs (tithi, vara, nakshatra, yoga, karana) plus sunrise, "
-        "sunset, moonrise, Rahu kaal, Yamaganda, Gulika, Abhijit, Choghadiya, Hora, lunar month and Samvat.",
+        "sunset, moonrise, Rahu kaal, Yamaganda, Gulika, Abhijit, Choghadiya, Hora, lunar month and Samvat. A "
+        "\"Special yogas and cautions\" section adds Panchaka, Ganda Moola, Sarvartha Siddhi, Amrita Siddhi, Ravi and "
+        "Guru Pushya, Dwipushkara and Tripushkara, and an Udaya Lagna table shows each rising sign through the day.",
     why: "Used to choose days for rituals, fasts and new beginnings, and to follow the traditional calendar.",
     how:
         "Elements are taken at local sunrise, when the Hindu day begins. Tithi = floor((Moon − Sun) ÷ 12°) + 1, "
@@ -533,11 +548,30 @@ const toolGuidesEn = <String, ToolGuideText>{
         "Rahu kaal, Yamaganda and Gulika are fixed eighths of daytime by weekday (Rahu kaal: the 8th part on "
         "Sunday, 2nd Monday, 7th Tuesday, 5th Wednesday, 6th Thursday, 4th Friday, 3rd Saturday). Horas follow the "
         "Chaldean order. A lunar month is named from the Sun's sign at its new moon; a month with no sankranti is "
-        "adhika (extra).",
+        "adhika (extra).\n\n"
+        "Special yogas use the weekday + nakshatra tables of Muhurta Chintamani. A yoga lasts while its nakshatra "
+        "(and, where needed, tithi) holds within the weekday, which runs from sunrise to the next sunrise. Sarvartha "
+        "Siddhi: Sunday Ashwini, Pushya, Uttara Phalguni, Hasta, Mula, Uttara Ashadha, Uttara Bhadrapada; Monday "
+        "Rohini, Mrigashira, Pushya, Anuradha, Shravana; Tuesday Ashwini, Krittika, Ashlesha, Uttara Bhadrapada; "
+        "Wednesday Krittika, Rohini, Mrigashira, Hasta, Anuradha; Thursday Ashwini, Punarvasu, Pushya, Anuradha, "
+        "Revati; Friday Ashwini, Punarvasu, Anuradha, Shravana, Revati; Saturday Rohini, Swati, Shravana. Amrita "
+        "Siddhi: Sunday Hasta, Monday Mrigashira, Tuesday Ashwini, Wednesday Anuradha, Thursday Pushya, Friday "
+        "Revati, Saturday Rohini; the same text calls it a Visha yoga on Panchami, Shashthi, Saptami, Ashtami, "
+        "Navami, Dashami and Ekadashi respectively, which the app notes. Ravi Pushya and Guru Pushya: Pushya on "
+        "Sunday or Thursday. Tripushkara: Sunday, Tuesday or Saturday, with a Bhadra tithi (Dwitiya, Saptami, "
+        "Dwadashi) and Krittika, Punarvasu, Uttara Phalguni, Vishakha, Uttara Ashadha or Purva Bhadrapada; "
+        "Dwipushkara: the same with Mrigashira, Chitra or Dhanishta.\n\n"
+        "Panchaka is the Moon from sidereal 293°20′ (Dhanishta 3rd pada) to 360° (end of Revati); it is named by "
+        "the weekday it starts on (Sunday Roga, Monday Raja, Tuesday Agni, Friday Chora, Saturday Mrityu). Ganda "
+        "Moola is the Moon in Ashwini, Ashlesha, Magha, Jyeshtha, Mula or Revati. The Udaya Lagna table is the "
+        "sidereal ascendant (Swiss Ephemeris, your ayanamsa) at the Panchang place; each sign change is found to "
+        "within a second.",
     science:
         "These are exact astronomical quantities that you can verify against the Rashtriya Panchang. Times may "
         "differ by a minute or two from printed panchangs because of place, refraction and ayanamsa choices. "
-        "Whether a time is auspicious is a cultural tradition, not a measurable effect.",
+        "Whether a time is auspicious is a cultural tradition, not a measurable effect. The special yogas, "
+        "Panchaka and Ganda Moola are lookup rules from muhurta texts: their timing is exact, but no study has "
+        "shown that they change outcomes.",
   ),
   'festivals': ToolGuideText(
     title: "Festival and vrat calendar",
@@ -553,7 +587,8 @@ const toolGuidesEn = <String, ToolGuideText>{
         "aparahna, pradosha after sunset, nishita around midnight, or moonrise. The app computes the tithi "
         "boundaries and these local times, then picks the day using the common North Indian (Smarta) rules. A "
         "sankranti is the moment the Sun enters a sidereal sign. Eclipses come from the Swiss Ephemeris eclipse "
-        "search.",
+        "search. The Hindu calendar (month view) shows the same events on a month grid, with each day's tithi and "
+        "nakshatra.",
     science:
         "The astronomy is exact. Differences between calendars come from regional and sectarian rules, which the "
         "app notes where common. The meaning of festivals is cultural and religious, not a scientific claim.",

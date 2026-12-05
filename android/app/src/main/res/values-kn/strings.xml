@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="widget_description">ಇಂದಿನ ಪಂಚಾಂಗ ಮತ್ತು ನಿಮ್ಮ ದಿನ ಭವಿಷ್ಯ</string>
+    <string name="timings_widget_label">ದೃಷ್ಟಿ · ಸಮಯಗಳು</string>
+    <string name="timings_widget_description">ಈಗಿನ ಚೌಘಡಿಯಾ, ಮುಂದಿನದು ಮತ್ತು ರಾಹುಕಾಲ, ನೇರ ಕೌಂಟ್‌ಡೌನ್‌ನೊಂದಿಗೆ</string>
+    <string name="timings_preview_title">ಚೌಘಡಿಯಾ · ನವದೆಹಲಿ</string>
+    <string name="timings_preview_now">ಅಮೃತ</string>
+    <string name="timings_preview_good">ಶುಭ</string>
+    <string name="timings_preview_next">ಮುಂದಿನ ಕಾಲ ಆರಂಭಕ್ಕೆ 1:12:05</string>
+    <string name="timings_preview_rahu">ರಾಹುಕಾಲ ಆರಂಭಕ್ಕೆ 3:40:10</string>
+</resources>

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="widget_description">ഇന്നത്തെ പഞ്ചാംഗവും നിങ്ങളുടെ ദിനഫലവും</string>
+    <string name="timings_widget_label">ദൃഷ്ടി · സമയങ്ങൾ</string>
+    <string name="timings_widget_description">ഇപ്പോഴത്തെ ചോഘഡിയ, അടുത്തത്, രാഹുകാലം, തത്സമയ കൗണ്ട്ഡൗണോടെ</string>
+    <string name="timings_preview_title">ചോഘഡിയ · ന്യൂഡൽഹി</string>
+    <string name="timings_preview_now">അമൃതം</string>
+    <string name="timings_preview_good">ശുഭം</string>
+    <string name="timings_preview_next">അടുത്ത കാലം തുടങ്ങാൻ 1:12:05</string>
+    <string name="timings_preview_rahu">രാഹുകാലം തുടങ്ങാൻ 3:40:10</string>
+</resources>

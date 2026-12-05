@@ -121,28 +121,33 @@ class AppLocalizationsMl extends AppLocalizations {
   String get systemVedic => 'വൈദിക (ജ്യോതിഷം)';
 
   @override
-  String get systemVedicInfo => 'ഭാരതീയ നിരയന ജ്യോതിഷം: ജാതകം, രാശി, നക്ഷത്രം, ദശ, പഞ്ചാംഗം, പൊരുത്തം.';
+  String get systemVedicInfo =>
+      'ഭാരതീയ നിരയന ജ്യോതിഷം: ജാതകം, രാശി, നക്ഷത്രം, ദശ, പഞ്ചാംഗം, പൊരുത്തം.';
 
   @override
   String get systemWestern => 'പാശ്ചാത്യ';
 
   @override
-  String get systemWesternInfo => 'സായന രാശിചക്ര ജ്യോതിഷം: സൂര്യ രാശി, ജനന ചക്രം, ദൃഷ്ടികൾ, ഗോചരം.';
+  String get systemWesternInfo =>
+      'സായന രാശിചക്ര ജ്യോതിഷം: സൂര്യ രാശി, ജനന ചക്രം, ദൃഷ്ടികൾ, ഗോചരം.';
 
   @override
-  String get changeLaterHint => 'ഓരോ ക്രമീകരണവും പിന്നീട് ക്രമീകരണങ്ങളിൽ മാറ്റാം.';
+  String get changeLaterHint =>
+      'ഓരോ ക്രമീകരണവും പിന്നീട് ക്രമീകരണങ്ങളിൽ മാറ്റാം.';
 
   @override
   String get themeTitle => 'ഒരു രൂപം തിരഞ്ഞെടുക്കുക';
 
   @override
-  String get themeBody => 'നിങ്ങൾക്കിഷ്ടമുള്ള തീം തിരഞ്ഞെടുക്കുക. എപ്പോൾ വേണമെങ്കിലും മാറ്റാം.';
+  String get themeBody =>
+      'നിങ്ങൾക്കിഷ്ടമുള്ള തീം തിരഞ്ഞെടുക്കുക. എപ്പോൾ വേണമെങ്കിലും മാറ്റാം.';
 
   @override
   String get profileIntroTitle => 'നിങ്ങളുടെ പ്രൊഫൈൽ സൃഷ്ടിക്കുക';
 
   @override
-  String get profileIntroBody => 'അറിയാവുന്നത് മാത്രം ചേർക്കുക. ഓരോ വിവരവും കൂടുതൽ ഫലങ്ങൾ തുറക്കും.';
+  String get profileIntroBody =>
+      'അറിയാവുന്നത് മാത്രം ചേർക്കുക. ഓരോ വിവരവും കൂടുതൽ ഫലങ്ങൾ തുറക്കും.';
 
   @override
   String get profileIntroName => 'പേര്: സംഖ്യാശാസ്ത്രം';
@@ -161,7 +166,7 @@ class AppLocalizationsMl extends AppLocalizations {
 
   @override
   String get privacyPromise =>
-      'എല്ലാം ഈ ഫോണിൽ മാത്രം സൂക്ഷിക്കുന്നു. നിങ്ങൾ പങ്കിടാൻ തീരുമാനിക്കാത്തിടത്തോളം ഒന്നും അപ്‌ലോഡ് ചെയ്യില്ല.';
+      'പേരുകൾ, ജനന വിവരങ്ങൾ, ജാതകങ്ങൾ, ഫലങ്ങൾ എന്നിവ ഈ ഫോണിൽ മാത്രം സൂക്ഷിക്കുന്നു. നിങ്ങൾ പങ്കിടാൻ തീരുമാനിക്കാത്തിടത്തോളം അവ ഒരിക്കലും അപ്‌ലോഡ് ചെയ്യില്ല.';
 
   @override
   String get createMyProfile => 'എന്റെ പ്രൊഫൈൽ സൃഷ്ടിക്കുക';
@@ -179,7 +184,8 @@ class AppLocalizationsMl extends AppLocalizations {
   String get scanProfile => 'പ്രൊഫൈൽ സ്കാൻ ചെയ്യുക';
 
   @override
-  String get scanProfileSubtitle => 'സുഹൃത്തിന്റെ QR കോഡിൽ നിന്ന് അവരുടെ പ്രൊഫൈൽ ചേർക്കുക';
+  String get scanProfileSubtitle =>
+      'സുഹൃത്തിന്റെ QR കോഡിൽ നിന്ന് അവരുടെ പ്രൊഫൈൽ ചേർക്കുക';
 
   @override
   String get noProfilesTitle => 'ഇതുവരെ പ്രൊഫൈലുകളില്ല';
@@ -233,7 +239,8 @@ class AppLocalizationsMl extends AppLocalizations {
   String get otherGender => 'മറ്റുള്ളവ';
 
   @override
-  String get optionalDetailsHint => 'താഴെയുള്ള എല്ലാ വിവരങ്ങളും ഐച്ഛികമാണ്. കൈയിലുള്ളത് ചേർക്കുക.';
+  String get optionalDetailsHint =>
+      'താഴെയുള്ള എല്ലാ വിവരങ്ങളും ഐച്ഛികമാണ്. കൈയിലുള്ളത് ചേർക്കുക.';
 
   @override
   String get birthDate => 'ജനനത്തീയതി';
@@ -276,14 +283,16 @@ class AppLocalizationsMl extends AppLocalizations {
   String get unlockPlace => 'നിങ്ങളുടെ ജനനത്തീയതിക്ക് ശരിയായ സമയമേഖല';
 
   @override
-  String get unlockFullChart => 'പൂർണ്ണ ജാതകം: ലഗ്നം, ഭാവങ്ങൾ, വർഗ്ഗ ചക്രങ്ങൾ, KP';
+  String get unlockFullChart =>
+      'പൂർണ്ണ ജാതകം: ലഗ്നം, ഭാവങ്ങൾ, വർഗ്ഗ ചക്രങ്ങൾ, KP';
 
   @override
   String get unknownTimeNote =>
       'ജനനസമയം ഇല്ലെങ്കിൽ ഉച്ചയ്ക്ക് 12 മണിക്കുള്ള ചന്ദ്ര അധിഷ്ഠിത ചക്രം ഉപയോഗിക്കുന്നു. ലഗ്നവും ഭാവങ്ങളും കാണിക്കില്ല; ചന്ദ്രന്റെ സ്ഥാനം ഏതാനും ഡിഗ്രി വ്യത്യാസപ്പെടാം.';
 
   @override
-  String get noPlaceNote => 'ജനനസ്ഥലം ഇല്ലാതെ ലഗ്നവും ഭാവങ്ങളും കണക്കാക്കാൻ കഴിയില്ല.';
+  String get noPlaceNote =>
+      'ജനനസ്ഥലം ഇല്ലാതെ ലഗ്നവും ഭാവങ്ങളും കണക്കാക്കാൻ കഴിയില്ല.';
 
   @override
   String get searchPlaceHint => 'നഗരം, പട്ടണം അല്ലെങ്കിൽ ഗ്രാമം തിരയുക';
@@ -327,7 +336,8 @@ class AppLocalizationsMl extends AppLocalizations {
   String get needBirthDateTitle => 'ജനനത്തീയതി ചേർക്കുക';
 
   @override
-  String get needBirthDateBody => 'ചക്രം തയ്യാറാക്കാൻ ജനനത്തീയതി ആവശ്യമാണ്. പൂർണ്ണ ജാതകത്തിന് സമയവും സ്ഥലവും ചേർക്കുക.';
+  String get needBirthDateBody =>
+      'ചക്രം തയ്യാറാക്കാൻ ജനനത്തീയതി ആവശ്യമാണ്. പൂർണ്ണ ജാതകത്തിന് സമയവും സ്ഥലവും ചേർക്കുക.';
 
   @override
   String get addBirthDetails => 'ജനന വിവരങ്ങൾ ചേർക്കുക';
@@ -464,7 +474,8 @@ class AppLocalizationsMl extends AppLocalizations {
       'യോഗങ്ങൾ ശാസ്ത്രീയ ഗ്രന്ഥങ്ങളിൽ വിവരിക്കുന്ന ഗ്രഹസംയോഗങ്ങളാണ്. അവയുടെ ഫലം ബന്ധപ്പെട്ട ഗ്രഹങ്ങളുടെ ബലത്തെയും മുഴുവൻ ജാതകത്തെയും ആശ്രയിച്ചിരിക്കുന്നു.';
 
   @override
-  String get noYogasFound => 'ഞങ്ങൾ പരിശോധിക്കുന്ന യോഗങ്ങളിൽ ഒന്നും ഈ ജാതകത്തിൽ കണ്ടെത്തിയില്ല.';
+  String get noYogasFound =>
+      'ഞങ്ങൾ പരിശോധിക്കുന്ന യോഗങ്ങളിൽ ഒന്നും ഈ ജാതകത്തിൽ കണ്ടെത്തിയില്ല.';
 
   @override
   String get kpIntro =>
@@ -570,7 +581,8 @@ class AppLocalizationsMl extends AppLocalizations {
   String get matchTitle => 'ജാതക പൊരുത്തം';
 
   @override
-  String get matchIntro => 'രണ്ട് പ്രൊഫൈലുകൾ തിരഞ്ഞെടുക്കുക. പൊരുത്തം ഇരുവരുടെയും ചന്ദ്ര സ്ഥാനങ്ങൾ നോക്കിയാണ്.';
+  String get matchIntro =>
+      'രണ്ട് പ്രൊഫൈലുകൾ തിരഞ്ഞെടുക്കുക. പൊരുത്തം ഇരുവരുടെയും ചന്ദ്ര സ്ഥാനങ്ങൾ നോക്കിയാണ്.';
 
   @override
   String get groom => 'വരൻ';
@@ -582,7 +594,8 @@ class AppLocalizationsMl extends AppLocalizations {
   String get matchNeedProfilesTitle => 'രണ്ട് പ്രൊഫൈലുകൾ ചേർക്കുക';
 
   @override
-  String get matchNeedProfilesBody => 'പൊരുത്തത്തിന് ജനനത്തീയതിയുള്ള കുറഞ്ഞത് രണ്ട് പ്രൊഫൈലുകൾ ആവശ്യമാണ്.';
+  String get matchNeedProfilesBody =>
+      'പൊരുത്തത്തിന് ജനനത്തീയതിയുള്ള കുറഞ്ഞത് രണ്ട് പ്രൊഫൈലുകൾ ആവശ്യമാണ്.';
 
   @override
   String get matchTeenTitle => '18+ പേർക്ക് ലഭ്യം';
@@ -613,7 +626,8 @@ class AppLocalizationsMl extends AppLocalizations {
       'പൊരുത്ത പരിശോധന ഒരു പാരമ്പര്യ ഉപാധിയാണ്; പഞ്ചാംഗങ്ങൾക്കിടയിൽ പോയിന്റ് പട്ടികകൾ അല്പം വ്യത്യാസപ്പെടുന്നു. ഒരു ബന്ധത്തിന്റെ വിജയം പ്രവചിക്കാൻ ഇതിന് കഴിയില്ല. പരസ്പര ബഹുമാനം, മൂല്യങ്ങൾ, സംസാരം എന്നിവയാണ് ഏറ്റവും പ്രധാനം.';
 
   @override
-  String get matchApproxNote => 'ഒരാളുടെയോ ഇരുവരുടെയോ ജനനസമയം അറിയില്ല, അതിനാൽ ഫലം ഏകദേശമാണ്.';
+  String get matchApproxNote =>
+      'ഒരാളുടെയോ ഇരുവരുടെയോ ജനനസമയം അറിയില്ല, അതിനാൽ ഫലം ഏകദേശമാണ്.';
 
   @override
   String get synastry => 'സിനാസ്ട്രി';
@@ -668,7 +682,8 @@ class AppLocalizationsMl extends AppLocalizations {
   String get notifications => 'അറിയിപ്പുകൾ';
 
   @override
-  String get notificationsInfo => 'എല്ലാ അറിയിപ്പുകളും തുടക്കത്തിൽ ഓഫാണ്. നിങ്ങൾക്ക് വേണ്ടത് മാത്രം ഓണാക്കുക.';
+  String get notificationsInfo =>
+      'എല്ലാ അറിയിപ്പുകളും തുടക്കത്തിൽ ഓഫാണ്. നിങ്ങൾക്ക് വേണ്ടത് മാത്രം ഓണാക്കുക.';
 
   @override
   String get privacyData => 'സ്വകാര്യതയും ഡാറ്റയും';
@@ -677,7 +692,8 @@ class AppLocalizationsMl extends AppLocalizations {
   String get exportData => 'എന്റെ ഡാറ്റ കയറ്റുമതി ചെയ്യുക';
 
   @override
-  String get exportDataInfo => 'എല്ലാ പ്രൊഫൈലുകളുടെയും ക്രമീകരണങ്ങളുടെയും ബാക്കപ്പ് ടെക്സ്റ്റായി പങ്കിടുക';
+  String get exportDataInfo =>
+      'എല്ലാ പ്രൊഫൈലുകളുടെയും ക്രമീകരണങ്ങളുടെയും ബാക്കപ്പ് ടെക്സ്റ്റായി പങ്കിടുക';
 
   @override
   String get importData => 'ക്ലിപ്പ്ബോർഡിൽ നിന്ന് ഇറക്കുമതി ചെയ്യുക';
@@ -688,13 +704,15 @@ class AppLocalizationsMl extends AppLocalizations {
   }
 
   @override
-  String get importFailed => 'ക്ലിപ്പ്ബോർഡിൽ നിന്ന് ബാക്കപ്പ് വായിക്കാൻ കഴിഞ്ഞില്ല.';
+  String get importFailed =>
+      'ക്ലിപ്പ്ബോർഡിൽ നിന്ന് ബാക്കപ്പ് വായിക്കാൻ കഴിഞ്ഞില്ല.';
 
   @override
   String get deleteAllData => 'എല്ലാ ഡാറ്റയും ഇല്ലാതാക്കുക';
 
   @override
-  String get deleteAllDataConfirm => 'ഇത് ഈ ഫോണിൽ നിന്ന് എല്ലാ പ്രൊഫൈലുകളും ക്രമീകരണങ്ങളും ശാശ്വതമായി ഇല്ലാതാക്കും.';
+  String get deleteAllDataConfirm =>
+      'ഇത് ഈ ഫോണിൽ നിന്ന് എല്ലാ പ്രൊഫൈലുകളും ക്രമീകരണങ്ങളും ശാശ്വതമായി ഇല്ലാതാക്കും.';
 
   @override
   String get about => 'ദൃഷ്ടിയെക്കുറിച്ച്';
@@ -737,7 +755,8 @@ class AppLocalizationsMl extends AppLocalizations {
   String get welcome => 'സ്വാഗതം';
 
   @override
-  String get homeNoProfile => 'നിങ്ങളുടെ വ്യക്തിഗത ദിനഫലം, ജാതകം, ദശകൾ കാണാൻ നിങ്ങളുടെ പ്രൊഫൈൽ സൃഷ്ടിക്കുക.';
+  String get homeNoProfile =>
+      'നിങ്ങളുടെ വ്യക്തിഗത ദിനഫലം, ജാതകം, ദശകൾ കാണാൻ നിങ്ങളുടെ പ്രൊഫൈൽ സൃഷ്ടിക്കുക.';
 
   @override
   String hello(String name) {
@@ -773,7 +792,8 @@ class AppLocalizationsMl extends AppLocalizations {
   String get periodYear => 'വർഷം';
 
   @override
-  String get horoscopeUnavailable => 'ലഭ്യമായ വിവരങ്ങൾ കൊണ്ട് ഫലം തയ്യാറാക്കാൻ കഴിയില്ല.';
+  String get horoscopeUnavailable =>
+      'ലഭ്യമായ വിവരങ്ങൾ കൊണ്ട് ഫലം തയ്യാറാക്കാൻ കഴിയില്ല.';
 
   @override
   String get keyEvents => 'പ്രധാന ആകാശ സംഭവങ്ങൾ';
@@ -782,7 +802,8 @@ class AppLocalizationsMl extends AppLocalizations {
   String get whyThisReading => 'എന്തുകൊണ്ട് ഈ ഫലം?';
 
   @override
-  String get horoscopeApproxNote => 'ചില ജനന വിവരങ്ങൾ ഏകദേശമാണ്, അതിനാൽ ഈ ഫലത്തിന്റെ ചില ഭാഗങ്ങളും ഏകദേശമാണ്.';
+  String get horoscopeApproxNote =>
+      'ചില ജനന വിവരങ്ങൾ ഏകദേശമാണ്, അതിനാൽ ഈ ഫലത്തിന്റെ ചില ഭാഗങ്ങളും ഏകദേശമാണ്.';
 
   @override
   String get changeSign => 'രാശി മാറ്റുക';
@@ -835,7 +856,8 @@ class AppLocalizationsMl extends AppLocalizations {
   String get widgetOpenApp => 'പുതുക്കാൻ ദൃഷ്ടി തുറക്കുക';
 
   @override
-  String get notificationsDenied => 'ദൃഷ്ടിക്കുള്ള അറിയിപ്പുകൾ തടഞ്ഞിരിക്കുന്നു. ഫോൺ ക്രമീകരണങ്ങളിൽ അവ അനുവദിക്കാം.';
+  String get notificationsDenied =>
+      'ദൃഷ്ടിക്കുള്ള അറിയിപ്പുകൾ തടഞ്ഞിരിക്കുന്നു. ഫോൺ ക്രമീകരണങ്ങളിൽ അവ അനുവദിക്കാം.';
 
   @override
   String get skyNewsTitle => 'ദൃഷ്ടി ടീമിൽ നിന്ന്';
@@ -849,7 +871,8 @@ class AppLocalizationsMl extends AppLocalizations {
   String get remedyTitle => 'പരിഹാരങ്ങൾ';
 
   @override
-  String get remedySubtitle => 'മന്ത്രങ്ങൾ, ദാനം, വ്രതം, മറ്റ് പാരമ്പര്യ ആചാരങ്ങൾ';
+  String get remedySubtitle =>
+      'മന്ത്രങ്ങൾ, ദാനം, വ്രതം, മറ്റ് പാരമ്പര്യ ആചാരങ്ങൾ';
 
   @override
   String get remedyTabForYou => 'നിങ്ങൾക്കായി';
@@ -973,19 +996,22 @@ class AppLocalizationsMl extends AppLocalizations {
   String get tarotSpreadThree => 'ഭൂതം, വർത്തമാനം, ഭാവി';
 
   @override
-  String get tarotSpreadThreeInfo => 'ഒരു സാഹചര്യം എങ്ങനെ വികസിച്ചുവെന്ന് ചിന്തിക്കാൻ മൂന്ന് കാർഡുകൾ.';
+  String get tarotSpreadThreeInfo =>
+      'ഒരു സാഹചര്യം എങ്ങനെ വികസിച്ചുവെന്ന് ചിന്തിക്കാൻ മൂന്ന് കാർഡുകൾ.';
 
   @override
   String get tarotSpreadCeltic => 'കെൽറ്റിക് ക്രോസ്';
 
   @override
-  String get tarotSpreadCelticInfo => 'ഒരു ചോദ്യം ആഴത്തിൽ നോക്കാൻ പത്ത് കാർഡ് സ്പ്രെഡ്.';
+  String get tarotSpreadCelticInfo =>
+      'ഒരു ചോദ്യം ആഴത്തിൽ നോക്കാൻ പത്ത് കാർഡ് സ്പ്രെഡ്.';
 
   @override
   String get tarotSpreadRelationship => 'ബന്ധം';
 
   @override
-  String get tarotSpreadRelationshipInfo => 'നിങ്ങൾ, മറ്റേയാൾ, നിങ്ങൾക്കിടയിലെ ബന്ധം എന്നിവയെക്കുറിച്ച് അഞ്ച് കാർഡുകൾ.';
+  String get tarotSpreadRelationshipInfo =>
+      'നിങ്ങൾ, മറ്റേയാൾ, നിങ്ങൾക്കിടയിലെ ബന്ധം എന്നിവയെക്കുറിച്ച് അഞ്ച് കാർഡുകൾ.';
 
   @override
   String get tarotQuestionHint => 'നിങ്ങളുടെ ചോദ്യം (ഐച്ഛികം)';
@@ -997,7 +1023,8 @@ class AppLocalizationsMl extends AppLocalizations {
   String get tarotHistory => 'മുൻ വായനകൾ';
 
   @override
-  String get tarotNoHistory => 'നിങ്ങളുടെ വായനകൾ ഇവിടെ ഈ ഫോണിൽ മാത്രം സൂക്ഷിക്കും.';
+  String get tarotNoHistory =>
+      'നിങ്ങളുടെ വായനകൾ ഇവിടെ ഈ ഫോണിൽ മാത്രം സൂക്ഷിക്കും.';
 
   @override
   String get tarotClearHistory => 'ചരിത്രം മായ്ക്കുക';
@@ -1063,7 +1090,8 @@ class AppLocalizationsMl extends AppLocalizations {
   String get journalTitle => 'ഡയറിയും മാനസികാവസ്ഥയും';
 
   @override
-  String get journalSubtitle => 'ചന്ദ്രചക്രത്തോടൊപ്പം നിങ്ങളുടെ മാനസികാവസ്ഥ ശ്രദ്ധിക്കുക';
+  String get journalSubtitle =>
+      'ചന്ദ്രചക്രത്തോടൊപ്പം നിങ്ങളുടെ മാനസികാവസ്ഥ ശ്രദ്ധിക്കുക';
 
   @override
   String get journalToday => 'ഇന്ന് നിങ്ങൾക്ക് എങ്ങനെയുണ്ട്?';
@@ -1090,7 +1118,8 @@ class AppLocalizationsMl extends AppLocalizations {
   String get journalSaved => 'സേവ് ചെയ്തു';
 
   @override
-  String get journalEmpty => 'ഇതുവരെ എൻട്രികളില്ല. കാലക്രമേണയുള്ള രീതികൾ കാണാൻ ദിവസം ഒന്ന് ചേർക്കുക.';
+  String get journalEmpty =>
+      'ഇതുവരെ എൻട്രികളില്ല. കാലക്രമേണയുള്ള രീതികൾ കാണാൻ ദിവസം ഒന്ന് ചേർക്കുക.';
 
   @override
   String get journalHistory => 'ചരിത്രം';
@@ -1111,13 +1140,16 @@ class AppLocalizationsMl extends AppLocalizations {
       'ഇവ നിങ്ങളുടെ സ്വന്തം എൻട്രികളുടെ ലളിതമായ ശരാശരികളാണ്. ഇവിടെ കാണുന്ന രീതി ഒരു പരസ്പരബന്ധം മാത്രമാണ്; ചന്ദ്രനോ മറ്റെന്തെങ്കിലുമോ അതിന് കാരണമാണെന്നതിന്റെ തെളിവല്ല.';
 
   @override
-  String get journalAvgShukla => 'ശുക്ലപക്ഷത്തിലെ (വളരുന്ന ചന്ദ്രൻ) ശരാശരി മാനസികാവസ്ഥ';
+  String get journalAvgShukla =>
+      'ശുക്ലപക്ഷത്തിലെ (വളരുന്ന ചന്ദ്രൻ) ശരാശരി മാനസികാവസ്ഥ';
 
   @override
-  String get journalAvgKrishna => 'കൃഷ്ണപക്ഷത്തിലെ (ക്ഷയിക്കുന്ന ചന്ദ്രൻ) ശരാശരി മാനസികാവസ്ഥ';
+  String get journalAvgKrishna =>
+      'കൃഷ്ണപക്ഷത്തിലെ (ക്ഷയിക്കുന്ന ചന്ദ്രൻ) ശരാശരി മാനസികാവസ്ഥ';
 
   @override
-  String get journalAvgByElement => 'ചന്ദ്രന്റെ തത്ത്വമനുസരിച്ച് ശരാശരി മാനസികാവസ്ഥ';
+  String get journalAvgByElement =>
+      'ചന്ദ്രന്റെ തത്ത്വമനുസരിച്ച് ശരാശരി മാനസികാവസ്ഥ';
 
   @override
   String get journalAvgByWeekday => 'ആഴ്ചദിവസമനുസരിച്ച് ശരാശരി മാനസികാവസ്ഥ';
@@ -1129,7 +1161,8 @@ class AppLocalizationsMl extends AppLocalizations {
   String get journalDeleteAll => 'എല്ലാ എൻട്രികളും ഇല്ലാതാക്കുക';
 
   @override
-  String get journalDeleteAllConfirm => 'ഇത് ഈ ഫോണിൽ നിന്ന് എല്ലാ ഡയറി എൻട്രികളും ശാശ്വതമായി ഇല്ലാതാക്കും.';
+  String get journalDeleteAllConfirm =>
+      'ഇത് ഈ ഫോണിൽ നിന്ന് എല്ലാ ഡയറി എൻട്രികളും ശാശ്വതമായി ഇല്ലാതാക്കും.';
 
   @override
   String get journalDeleteEntry => 'എൻട്രി ഇല്ലാതാക്കുക';
@@ -1138,13 +1171,15 @@ class AppLocalizationsMl extends AppLocalizations {
   String get journalSky => 'അന്നത്തെ ആകാശം';
 
   @override
-  String get journalPrivacy => 'നിങ്ങൾ കയറ്റുമതി ചെയ്യാത്തിടത്തോളം നിങ്ങളുടെ ഡയറി ഈ ഫോൺ വിട്ടുപോകില്ല.';
+  String get journalPrivacy =>
+      'നിങ്ങൾ കയറ്റുമതി ചെയ്യാത്തിടത്തോളം നിങ്ങളുടെ ഡയറി ഈ ഫോൺ വിട്ടുപോകില്ല.';
 
   @override
   String get wellnessMeditationTitle => 'ധ്യാനവും ശ്വസനവും';
 
   @override
-  String get wellnessMeditationSubtitle => 'മാർഗ്ഗനിർദ്ദേശമുള്ള ശ്വസനം, നാഡീശോധനം, ഓം ജപം';
+  String get wellnessMeditationSubtitle =>
+      'മാർഗ്ഗനിർദ്ദേശമുള്ള ശ്വസനം, നാഡീശോധനം, ഓം ജപം';
 
   @override
   String get wellnessBreathIn => 'ശ്വാസം ഉള്ളിലേക്ക്';
@@ -1182,7 +1217,8 @@ class AppLocalizationsMl extends AppLocalizations {
   }
 
   @override
-  String get wellnessSessionDone => 'സെഷൻ പൂർത്തിയായി. നിങ്ങൾക്ക് എങ്ങനെ തോന്നുന്നുവെന്ന് ശ്രദ്ധിക്കുക.';
+  String get wellnessSessionDone =>
+      'സെഷൻ പൂർത്തിയായി. നിങ്ങൾക്ക് എങ്ങനെ തോന്നുന്നുവെന്ന് ശ്രദ്ധിക്കുക.';
 
   @override
   String get wellnessPatternBox => 'ബോക്സ് ശ്വസനം (4-4-4-4)';
@@ -1209,7 +1245,8 @@ class AppLocalizationsMl extends AppLocalizations {
   String get wellnessPatternOm => 'ഓം ജപം';
 
   @override
-  String get wellnessPatternOmInfo => 'ആഴത്തിൽ ശ്വാസമെടുത്ത്, വിടുമ്പോൾ നീണ്ട \"ഓംംം\" ഉച്ചരിച്ച് കമ്പനം അനുഭവിക്കുക.';
+  String get wellnessPatternOmInfo =>
+      'ആഴത്തിൽ ശ്വാസമെടുത്ത്, വിടുമ്പോൾ നീണ്ട \"ഓംംം\" ഉച്ചരിച്ച് കമ്പനം അനുഭവിക്കുക.';
 
   @override
   String wellnessDayTheme(String planet, String theme) {
@@ -1224,10 +1261,12 @@ class AppLocalizationsMl extends AppLocalizations {
   String get palmTitle => 'ഹസ്തരേഖാ വഴികാട്ടി';
 
   @override
-  String get palmSubtitle => 'സ്വന്തം കൈ സ്വയം വായിക്കാനുള്ള മാർഗ്ഗനിർദ്ദേശമുള്ള, സത്യസന്ധമായ രീതി';
+  String get palmSubtitle =>
+      'സ്വന്തം കൈ സ്വയം വായിക്കാനുള്ള മാർഗ്ഗനിർദ്ദേശമുള്ള, സത്യസന്ധമായ രീതി';
 
   @override
-  String get palmAddPhoto => 'നിങ്ങളുടെ കൈപ്പത്തിയുടെ ഫോട്ടോ ചേർക്കുക (ഐച്ഛികം)';
+  String get palmAddPhoto =>
+      'നിങ്ങളുടെ കൈപ്പത്തിയുടെ ഫോട്ടോ ചേർക്കുക (ഐച്ഛികം)';
 
   @override
   String get palmTakePhoto => 'ക്യാമറ';
@@ -1294,7 +1333,14 @@ class AppLocalizationsMl extends AppLocalizations {
   }
 
   @override
-  String advShadbalaParts(String sthana, String dig, String kala, String chesta, String nai, String drik) {
+  String advShadbalaParts(
+    String sthana,
+    String dig,
+    String kala,
+    String chesta,
+    String nai,
+    String drik,
+  ) {
     return 'സ്ഥാന $sthana · ദിക് $dig · കാല $kala · ചേഷ്ടാ $chesta · നൈസർഗിക $nai · ദൃക് $drik';
   }
 
@@ -1316,7 +1362,8 @@ class AppLocalizationsMl extends AppLocalizations {
   String get advBav => 'ഭിന്നാഷ്ടകവർഗ്ഗം';
 
   @override
-  String get advJaiminiIntro => 'ജൈമിനി ജ്യോതിഷം ചരകാരകന്മാർ, ആരൂഢ പദങ്ങൾ, രാശി അധിഷ്ഠിത ദശകൾ എന്നിവ ഉപയോഗിക്കുന്നു.';
+  String get advJaiminiIntro =>
+      'ജൈമിനി ജ്യോതിഷം ചരകാരകന്മാർ, ആരൂഢ പദങ്ങൾ, രാശി അധിഷ്ഠിത ദശകൾ എന്നിവ ഉപയോഗിക്കുന്നു.';
 
   @override
   String get advKarakas => 'ചരകാരകന്മാർ';
@@ -1416,7 +1463,8 @@ class AppLocalizationsMl extends AppLocalizations {
   String get advPersonB => 'രണ്ടാമത്തെ വ്യക്തി';
 
   @override
-  String get advCompositeNeedProfiles => 'കോമ്പോസിറ്റ് ചക്രത്തിന് ജനനത്തീയതിയുള്ള കുറഞ്ഞത് രണ്ട് പ്രൊഫൈലുകൾ ചേർക്കുക.';
+  String get advCompositeNeedProfiles =>
+      'കോമ്പോസിറ്റ് ചക്രത്തിന് ജനനത്തീയതിയുള്ള കുറഞ്ഞത് രണ്ട് പ്രൊഫൈലുകൾ ചേർക്കുക.';
 
   @override
   String get advPositions => 'സ്ഥാനങ്ങൾ';
@@ -1425,7 +1473,8 @@ class AppLocalizationsMl extends AppLocalizations {
   String get aiAskTitle => 'ദൃഷ്ടിയോട് ചോദിക്കുക';
 
   @override
-  String get aiAskSubtitle => 'നിങ്ങളുടെ ജാതകത്തെക്കുറിച്ചുള്ള ചോദ്യങ്ങൾ, അതിന്റെ കണക്കുകളിൽ നിന്നുള്ള ഉത്തരങ്ങൾ';
+  String get aiAskSubtitle =>
+      'നിങ്ങളുടെ ജാതകത്തെക്കുറിച്ചുള്ള ചോദ്യങ്ങൾ, അതിന്റെ കണക്കുകളിൽ നിന്നുള്ള ഉത്തരങ്ങൾ';
 
   @override
   String get aiAskHint => 'ജോലി, പഠനം, ബന്ധങ്ങൾ എന്നിവയെക്കുറിച്ച് ചോദിക്കുക…';
@@ -1446,7 +1495,8 @@ class AppLocalizationsMl extends AppLocalizations {
   String get aiImproveWith => 'ഇത് കൂടുതൽ കൃത്യമാക്കാൻ';
 
   @override
-  String get aiNoProfile => 'ജാതകത്തെക്കുറിച്ച് ചോദ്യങ്ങൾ ചോദിക്കാൻ ജനനത്തീയതിയുള്ള ഒരു പ്രൊഫൈൽ സൃഷ്ടിക്കുക.';
+  String get aiNoProfile =>
+      'ജാതകത്തെക്കുറിച്ച് ചോദ്യങ്ങൾ ചോദിക്കാൻ ജനനത്തീയതിയുള്ള ഒരു പ്രൊഫൈൽ സൃഷ്ടിക്കുക.';
 
   @override
   String aiProfileFor(String name) {
@@ -1466,7 +1516,8 @@ class AppLocalizationsMl extends AppLocalizations {
       'AI-യുടെ കരട് ദൃഷ്ടിയുടെ സുരക്ഷാ, കൃത്യതാ പരിശോധനയിൽ വിജയിച്ചില്ല, അതിനാൽ നിയമാധിഷ്ഠിത ഉത്തരം കാണിക്കുന്നു.';
 
   @override
-  String get aiLoadFailed => 'ഈ ഫോണിൽ AI മോഡൽ ലോഡ് ചെയ്യാനായില്ല, അതിനാൽ നിയമാധിഷ്ഠിത ഉത്തരങ്ങൾ ഉപയോഗിക്കുന്നു.';
+  String get aiLoadFailed =>
+      'ഈ ഫോണിൽ AI മോഡൽ ലോഡ് ചെയ്യാനായില്ല, അതിനാൽ നിയമാധിഷ്ഠിത ഉത്തരങ്ങൾ ഉപയോഗിക്കുന്നു.';
 
   @override
   String get aiExplain => 'വിശദീകരിക്കുക';
@@ -1484,7 +1535,8 @@ class AppLocalizationsMl extends AppLocalizations {
   String get aiSuggestCareer => 'ജോലിക്ക് എന്റെ ജാതകം എങ്ങനെയാണ്?';
 
   @override
-  String get aiSuggestPersonality => 'എന്റെ ജാതകം എന്റെ സ്വഭാവത്തെക്കുറിച്ച് എന്ത് പറയുന്നു?';
+  String get aiSuggestPersonality =>
+      'എന്റെ ജാതകം എന്റെ സ്വഭാവത്തെക്കുറിച്ച് എന്ത് പറയുന്നു?';
 
   @override
   String get aiSuggestPeriod => 'എന്റെ നിലവിലെ ദശയുടെ അർത്ഥമെന്ത്?';
@@ -1499,7 +1551,8 @@ class AppLocalizationsMl extends AppLocalizations {
   String get aiModelTitle => 'ഫോണിൽ പ്രവർത്തിക്കുന്ന AI മോഡൽ';
 
   @override
-  String get aiModelSubtitle => 'AI മോഡൽ ഡൗൺലോഡ് ചെയ്യുക, ഉപയോഗിക്കുക അല്ലെങ്കിൽ നീക്കുക';
+  String get aiModelSubtitle =>
+      'AI മോഡൽ ഡൗൺലോഡ് ചെയ്യുക, ഉപയോഗിക്കുക അല്ലെങ്കിൽ നീക്കുക';
 
   @override
   String get aiModelIntro =>
@@ -1554,7 +1607,8 @@ class AppLocalizationsMl extends AppLocalizations {
   String get aiMemoryTitle => 'AI ഓർമ്മ';
 
   @override
-  String get aiMemorySubtitle => 'ദൃഷ്ടി എന്ത് ഓർക്കുന്നുവെന്ന് കാണുക അല്ലെങ്കിൽ ഇല്ലാതാക്കുക';
+  String get aiMemorySubtitle =>
+      'ദൃഷ്ടി എന്ത് ഓർക്കുന്നുവെന്ന് കാണുക അല്ലെങ്കിൽ ഇല്ലാതാക്കുക';
 
   @override
   String get aiMemoryEmpty => 'ഇതുവരെ ഒന്നും ഓർത്തുവച്ചിട്ടില്ല.';
@@ -1579,7 +1633,8 @@ class AppLocalizationsMl extends AppLocalizations {
   String get aiClearAll => 'എല്ലാ AI ഓർമ്മയും മായ്ക്കുക';
 
   @override
-  String get aiClearConfirm => 'ഇത് ഓർത്തുവച്ച ചോദ്യങ്ങളും കുറിപ്പുകളും ഈ ഫോണിൽ നിന്ന് ഇല്ലാതാക്കും.';
+  String get aiClearConfirm =>
+      'ഇത് ഓർത്തുവച്ച ചോദ്യങ്ങളും കുറിപ്പുകളും ഈ ഫോണിൽ നിന്ന് ഇല്ലാതാക്കും.';
 
   @override
   String get aiCancel => 'റദ്ദാക്കുക';
@@ -1594,14 +1649,16 @@ class AppLocalizationsMl extends AppLocalizations {
   String get rectTitle => 'ജനനസമയ ശോധനം';
 
   @override
-  String get rectSubtitle => 'ജീവിത സംഭവങ്ങളിൽ നിന്ന് അനിശ്ചിതമായ ജനനസമയം കണക്കാക്കൽ';
+  String get rectSubtitle =>
+      'ജീവിത സംഭവങ്ങളിൽ നിന്ന് അനിശ്ചിതമായ ജനനസമയം കണക്കാക്കൽ';
 
   @override
   String get rectIntro =>
       'നിങ്ങളുടെ ജനനസമയം ഏകദേശം മാത്രമേ അറിയൂ എങ്കിൽ, പാരമ്പര്യ ദശാ, ഗോചര നിയമങ്ങൾ ഉപയോഗിച്ച് ഒരു പരിധിയിലെ ഏത് സമയങ്ങളാണ് നിങ്ങളുടെ പ്രധാന ജീവിത സംഭവങ്ങളുമായി ഏറ്റവും നന്നായി യോജിക്കുന്നതെന്ന് ദൃഷ്ടിക്ക് പരിശോധിക്കാം.';
 
   @override
-  String get rectNeedsDatePlace => 'ശോധനത്തിന് ഈ പ്രൊഫൈലിൽ ജനനത്തീയതിയും ജനനസ്ഥലവും ആവശ്യമാണ്.';
+  String get rectNeedsDatePlace =>
+      'ശോധനത്തിന് ഈ പ്രൊഫൈലിൽ ജനനത്തീയതിയും ജനനസ്ഥലവും ആവശ്യമാണ്.';
 
   @override
   String get rectChooseProfile => 'പ്രൊഫൈൽ';
@@ -1674,7 +1731,8 @@ class AppLocalizationsMl extends AppLocalizations {
       'ശോധനം പാരമ്പര്യ നിയമങ്ങളെ അടിസ്ഥാനമാക്കിയുള്ള ഒരു അനുമാനമാണ്, അളവല്ല. വ്യത്യസ്ത ജ്യോതിഷികൾ വ്യത്യസ്ത രീതികൾ ഉപയോഗിച്ച് വ്യത്യസ്ത സമയങ്ങളിലെത്താം. ലഭ്യമെങ്കിൽ രേഖപ്പെടുത്തിയ ജനനസമയത്തിന് (ആശുപത്രി അല്ലെങ്കിൽ കുടുംബ രേഖകൾ) മുൻഗണന നൽകുക.';
 
   @override
-  String get rectNoMatch => 'ഈ സമയത്ത് ഈ സംഭവത്തിന് കാരണങ്ങളൊന്നും കണ്ടെത്തിയില്ല.';
+  String get rectNoMatch =>
+      'ഈ സമയത്ത് ഈ സംഭവത്തിന് കാരണങ്ങളൊന്നും കണ്ടെത്തിയില്ല.';
 
   @override
   String get rectEventMarriage => 'വിവാഹം';
@@ -1710,7 +1768,8 @@ class AppLocalizationsMl extends AppLocalizations {
   String get festTitle => 'ഉത്സവങ്ങളും വ്രതങ്ങളും';
 
   @override
-  String get festSubtitle => 'നിങ്ങളുടെ സ്ഥലത്തിനുള്ള ഉത്സവങ്ങൾ, ഏകാദശികൾ, സംക്രാന്തികൾ, ഗ്രഹണങ്ങൾ';
+  String get festSubtitle =>
+      'നിങ്ങളുടെ സ്ഥലത്തിനുള്ള ഉത്സവങ്ങൾ, ഏകാദശികൾ, സംക്രാന്തികൾ, ഗ്രഹണങ്ങൾ';
 
   @override
   String get festAll => 'എല്ലാം';
@@ -1731,7 +1790,8 @@ class AppLocalizationsMl extends AppLocalizations {
   String get festNoEventsDay => 'ഈ ദിവസം ഉത്സവങ്ങളോ വ്രതങ്ങളോ ഇല്ല.';
 
   @override
-  String get festNoEventsMonth => 'ഈ മാസം ഈ ഫിൽട്ടറുമായി ഒന്നും യോജിക്കുന്നില്ല.';
+  String get festNoEventsMonth =>
+      'ഈ മാസം ഈ ഫിൽട്ടറുമായി ഒന്നും യോജിക്കുന്നില്ല.';
 
   @override
   String get festHowDecided => 'ഈ തീയതി എങ്ങനെ നിശ്ചയിച്ചു';
@@ -1827,7 +1887,8 @@ class AppLocalizationsMl extends AppLocalizations {
   }
 
   @override
-  String get muhuratRangeTooLong => 'ദയവായി പരമാവധി 180 ദിവസത്തെ പരിധി തിരഞ്ഞെടുക്കുക.';
+  String get muhuratRangeTooLong =>
+      'ദയവായി പരമാവധി 180 ദിവസത്തെ പരിധി തിരഞ്ഞെടുക്കുക.';
 
   @override
   String get muhuratRulesMet => 'പാലിച്ച നിയമങ്ങൾ';
@@ -1948,16 +2009,19 @@ class AppLocalizationsMl extends AppLocalizations {
   }
 
   @override
-  String get wellnessThemeSun => 'സ്ഥിരമായ ആത്മവിശ്വാസം; സൂര്യോദയ സമയത്തെ പരിശീലനം ശ്രമിക്കുക';
+  String get wellnessThemeSun =>
+      'സ്ഥിരമായ ആത്മവിശ്വാസം; സൂര്യോദയ സമയത്തെ പരിശീലനം ശ്രമിക്കുക';
 
   @override
-  String get wellnessThemeMoon => 'ശാന്തവും ആശ്വാസകരവും; 4-7-8 ശ്വസനം ശ്രമിക്കുക';
+  String get wellnessThemeMoon =>
+      'ശാന്തവും ആശ്വാസകരവും; 4-7-8 ശ്വസനം ശ്രമിക്കുക';
 
   @override
   String get wellnessThemeMars => 'ഊർജ്ജവും ധൈര്യവും; ബോക്സ് ശ്വസനം ശ്രമിക്കുക';
 
   @override
-  String get wellnessThemeMercury => 'വ്യക്തതയും ശ്രദ്ധയും; നാഡീശോധനം ശ്രമിക്കുക';
+  String get wellnessThemeMercury =>
+      'വ്യക്തതയും ശ്രദ്ധയും; നാഡീശോധനം ശ്രമിക്കുക';
 
   @override
   String get wellnessThemeJupiter => 'കൃതജ്ഞതയും ജ്ഞാനവും; ഓം ജപം ശ്രമിക്കുക';
@@ -1966,7 +2030,8 @@ class AppLocalizationsMl extends AppLocalizations {
   String get wellnessThemeVenus => 'സൗമ്യതയും ഐക്യവും; 4-7-8 ശ്വസനം ശ്രമിക്കുക';
 
   @override
-  String get wellnessThemeSaturn => 'ക്ഷമയും സ്ഥിരതയും; അല്പം ദൈർഘ്യമേറിയ ബോക്സ് ശ്വസന സെഷൻ ശ്രമിക്കുക';
+  String get wellnessThemeSaturn =>
+      'ക്ഷമയും സ്ഥിരതയും; അല്പം ദൈർഘ്യമേറിയ ബോക്സ് ശ്വസന സെഷൻ ശ്രമിക്കുക';
 
   @override
   String untilDate(String date) {
@@ -2032,7 +2097,7 @@ class AppLocalizationsMl extends AppLocalizations {
 
   @override
   String get rewardBody =>
-      'പരസ്യങ്ങൾ കാരണമാണ് ദൃഷ്ടി എല്ലാവർക്കും സൗജന്യമായത്. തുടരാൻ ഒരു ചെറിയ പരസ്യം കാണുക. അതിനുശേഷം 10 മിനിറ്റ് ഇത് ചോദിക്കില്ല.';
+      'പരസ്യങ്ങൾ കാരണമാണ് ദൃഷ്ടി എല്ലാവർക്കും സൗജന്യമായത്. തുടരാൻ ഒരു ചെറിയ പരസ്യം കാണുക. അതിനുശേഷം 5 മിനിറ്റ് ഇത് ചോദിക്കില്ല.';
 
   @override
   String get rewardWatch => 'പരസ്യം കാണുക';
@@ -2107,7 +2172,8 @@ class AppLocalizationsMl extends AppLocalizations {
   }
 
   @override
-  String get numeroTapForDetails => 'കണക്കുകൂട്ടലും അർത്ഥവും കാണാൻ ടാപ്പ് ചെയ്യുക';
+  String get numeroTapForDetails =>
+      'കണക്കുകൂട്ടലും അർത്ഥവും കാണാൻ ടാപ്പ് ചെയ്യുക';
 
   @override
   String get numeroHowCalculated => 'എങ്ങനെ കണക്കാക്കുന്നു';
@@ -2157,7 +2223,8 @@ class AppLocalizationsMl extends AppLocalizations {
   String get numeroPartVowels => 'സ്വരാക്ഷരങ്ങൾ (A, E, I, O, U)';
 
   @override
-  String get numeroPartConsonants => 'വ്യഞ്ജനാക്ഷരങ്ങൾ (Y വ്യഞ്ജനമായി കണക്കാക്കുന്നു)';
+  String get numeroPartConsonants =>
+      'വ്യഞ്ജനാക്ഷരങ്ങൾ (Y വ്യഞ്ജനമായി കണക്കാക്കുന്നു)';
 
   @override
   String get numeroLetterTablePy => 'പൈതഗോറിയൻ അക്ഷരമൂല്യങ്ങൾ';
@@ -2186,7 +2253,12 @@ class AppLocalizationsMl extends AppLocalizations {
   String get numeroPairTitle => 'മൂലാങ്കം-ഭാഗ്യാങ്കം ജോടി';
 
   @override
-  String numeroPairNumbers(int mulank, String mulankPlanet, int bhagyank, String bhagyankPlanet) {
+  String numeroPairNumbers(
+    int mulank,
+    String mulankPlanet,
+    int bhagyank,
+    String bhagyankPlanet,
+  ) {
     return 'മൂലാങ്കം $mulank ($mulankPlanet), ഭാഗ്യാങ്കം $bhagyank ($bhagyankPlanet)';
   }
 
@@ -2220,7 +2292,8 @@ class AppLocalizationsMl extends AppLocalizations {
   String get numeroLoShuTitle => 'ലോ ഷു ചതുരം';
 
   @override
-  String get numeroLoShuAddMB => 'മൂലാങ്കവും ഭാഗ്യാങ്കവും ചേർക്കുക (സാധാരണ ഭാരതീയ രീതി)';
+  String get numeroLoShuAddMB =>
+      'മൂലാങ്കവും ഭാഗ്യാങ്കവും ചേർക്കുക (സാധാരണ ഭാരതീയ രീതി)';
 
   @override
   String numeroLoShuDigits(String digits) {
@@ -2243,7 +2316,8 @@ class AppLocalizationsMl extends AppLocalizations {
   String get numeroLoShuNoMissing => '1 മുതൽ 9 വരെയുള്ള എല്ലാ സംഖ്യകളും ഉണ്ട്.';
 
   @override
-  String get numeroLoShuNoPlanes => 'ഒരു വരിയോ നിരയോ കോണോടുകോൺ രേഖയോ പൂർണ്ണമല്ല.';
+  String get numeroLoShuNoPlanes =>
+      'ഒരു വരിയോ നിരയോ കോണോടുകോൺ രേഖയോ പൂർണ്ണമല്ല.';
 
   @override
   String get numeroCompoundTitle => 'കാൽഡിയൻ സംയുക്ത സംഖ്യ';
@@ -2319,7 +2393,8 @@ class AppLocalizationsMl extends AppLocalizations {
   String get kootaNotApplies => 'ബാധകമല്ല';
 
   @override
-  String get kootaTapHint => 'ഇത് എന്താണ്, നിങ്ങളുടെ ഫലം, എന്തുകൊണ്ട് എന്നിവ കാണാൻ ഏതെങ്കിലും വരിയിൽ ടാപ്പ് ചെയ്യുക.';
+  String get kootaTapHint =>
+      'ഇത് എന്താണ്, നിങ്ങളുടെ ഫലം, എന്തുകൊണ്ട് എന്നിവ കാണാൻ ഏതെങ്കിലും വരിയിൽ ടാപ്പ് ചെയ്യുക.';
 
   @override
   String get compConclusion => 'നിങ്ങൾക്ക് ഇതിന്റെ അർത്ഥം';
@@ -2350,10 +2425,12 @@ class AppLocalizationsMl extends AppLocalizations {
       'ഘട്ടം 1/3: നിങ്ങളുടെ ചൂണ്ടുവിരലിന്റെ ചുവട്ടിൽ ടാപ്പ് ചെയ്യുക (അത് ഉള്ളംകൈയുമായി ചേരുന്നിടം).';
 
   @override
-  String get palmTapLittle => 'ഘട്ടം 2/3: നിങ്ങളുടെ ചെറുവിരലിന്റെ ചുവട്ടിൽ ടാപ്പ് ചെയ്യുക.';
+  String get palmTapLittle =>
+      'ഘട്ടം 2/3: നിങ്ങളുടെ ചെറുവിരലിന്റെ ചുവട്ടിൽ ടാപ്പ് ചെയ്യുക.';
 
   @override
-  String get palmTapWrist => 'ഘട്ടം 3/3: നിങ്ങളുടെ മണിബന്ധത്തിന്റെ നടുവിൽ ടാപ്പ് ചെയ്യുക.';
+  String get palmTapWrist =>
+      'ഘട്ടം 3/3: നിങ്ങളുടെ മണിബന്ധത്തിന്റെ നടുവിൽ ടാപ്പ് ചെയ്യുക.';
 
   @override
   String palmTraceLine(String line) {
@@ -2398,7 +2475,8 @@ class AppLocalizationsMl extends AppLocalizations {
   String get childrenTitle => 'സന്താനം (സന്താന ഭാവം)';
 
   @override
-  String get childrenSubtitle => 'ഒരാൾക്കോ ദമ്പതികൾക്കോ വേണ്ടി സന്താനത്തിനുള്ള സൂചനകളും സമയവും';
+  String get childrenSubtitle =>
+      'ഒരാൾക്കോ ദമ്പതികൾക്കോ വേണ്ടി സന്താനത്തിനുള്ള സൂചനകളും സമയവും';
 
   @override
   String get childrenIntro =>
@@ -2420,19 +2498,23 @@ class AppLocalizationsMl extends AppLocalizations {
   String get childrenMother => 'ഭാവി മാതാവ്';
 
   @override
-  String get childrenNeedProfiles => 'ആദ്യം ജനനത്തീയതിയുള്ള ഒരു പ്രൊഫൈൽ ചേർക്കുക.';
+  String get childrenNeedProfiles =>
+      'ആദ്യം ജനനത്തീയതിയുള്ള ഒരു പ്രൊഫൈൽ ചേർക്കുക.';
 
   @override
-  String get childrenNeedTwo => 'ദമ്പതികളെ വായിക്കാൻ രണ്ടാമത്തെ പ്രൊഫൈൽ ചേർക്കുക.';
+  String get childrenNeedTwo =>
+      'ദമ്പതികളെ വായിക്കാൻ രണ്ടാമത്തെ പ്രൊഫൈൽ ചേർക്കുക.';
 
   @override
   String get childrenAdultsOnly => 'ഈ വായന മുതിർന്നവർക്ക് മാത്രമാണ്.';
 
   @override
-  String get childrenWindows => 'സന്താനത്തിനായി ഈ രീതി അടയാളപ്പെടുത്തുന്ന കാലഘട്ടങ്ങൾ';
+  String get childrenWindows =>
+      'സന്താനത്തിനായി ഈ രീതി അടയാളപ്പെടുത്തുന്ന കാലഘട്ടങ്ങൾ';
 
   @override
-  String get childrenSharedWindows => 'നിങ്ങൾ ഇരുവർക്കും അടയാളപ്പെടുത്തിയ കാലഘട്ടങ്ങൾ';
+  String get childrenSharedWindows =>
+      'നിങ്ങൾ ഇരുവർക്കും അടയാളപ്പെടുത്തിയ കാലഘട്ടങ്ങൾ';
 
   @override
   String get childrenApproxNote =>
@@ -2442,7 +2524,8 @@ class AppLocalizationsMl extends AppLocalizations {
   String get childrenTradTitle => 'പ്രാചീന ഗ്രന്ഥങ്ങളിലെ പുത്രനും പുത്രിയും';
 
   @override
-  String get childrenTradSubtitle => 'ചരിത്രം, ശാസ്ത്രം, നിയമം. Drishti ഒരിക്കലും കുഞ്ഞിന്റെ ലിംഗം പ്രവചിക്കുന്നില്ല.';
+  String get childrenTradSubtitle =>
+      'ചരിത്രം, ശാസ്ത്രം, നിയമം. Drishti ഒരിക്കലും കുഞ്ഞിന്റെ ലിംഗം പ്രവചിക്കുന്നില്ല.';
 
   @override
   String get matchAdviceTitle => 'മൊത്തത്തിലുള്ള ഉപദേശം';
@@ -2506,5 +2589,1507 @@ class AppLocalizationsMl extends AppLocalizations {
   String get adPrivacyChoices => 'പരസ്യ സ്വകാര്യതാ ഓപ്ഷനുകൾ';
 
   @override
-  String get adPrivacyChoicesInfo => 'വ്യക്തിഗതമാക്കിയ പരസ്യങ്ങൾക്കുള്ള നിങ്ങളുടെ സമ്മതം കാണുക അല്ലെങ്കിൽ മാറ്റുക.';
+  String get adPrivacyChoicesInfo =>
+      'വ്യക്തിഗതമാക്കിയ പരസ്യങ്ങൾക്കുള്ള നിങ്ങളുടെ സമ്മതം കാണുക അല്ലെങ്കിൽ മാറ്റുക.';
+
+  @override
+  String get selectProfile => 'പ്രൊഫൈൽ തിരഞ്ഞെടുക്കുക';
+
+  @override
+  String get selectProfileInfo =>
+      'ഇന്ന്, സംഖ്യാശാസ്ത്രം, പരിഹാരങ്ങൾ, ടാരോ, AI ഗൈഡ് — എല്ലാം തിരഞ്ഞെടുത്ത പ്രൊഫൈലിനെ പിന്തുടരുന്നു.';
+
+  @override
+  String get selectedProfile => 'തിരഞ്ഞെടുത്തത്';
+
+  @override
+  String get manageProfiles => 'പ്രൊഫൈലുകൾ നിയന്ത്രിക്കുക';
+
+  @override
+  String get updateReady => 'ദൃഷ്ടിയുടെ പുതിയ പതിപ്പ് തയ്യാറാണ്.';
+
+  @override
+  String get updateRestart => 'വീണ്ടും തുടങ്ങുക';
+
+  @override
+  String get helpImprove => 'ദൃഷ്ടി മെച്ചപ്പെടുത്താൻ സഹായിക്കുക';
+
+  @override
+  String get helpImproveInfo =>
+      'പേരില്ലാത്ത ക്രാഷ് റിപ്പോർട്ടുകളും (മുതിർന്നവർക്ക്) ഉപയോഗ സ്ഥിതിവിവരങ്ങളും അയയ്ക്കുക. പേരുകൾ, ജനന വിവരങ്ങൾ, ജാതകങ്ങൾ, ഫലങ്ങൾ എന്നിവ ഒരിക്കലും അയയ്ക്കില്ല.';
+
+  @override
+  String get skyAlerts => 'ആകാശ സംഭവ അറിയിപ്പുകൾ';
+
+  @override
+  String skyAlertsCount(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count ഓൺ',
+      one: '1 ഓൺ',
+      zero: 'എല്ലാം ഓഫ്',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String skyAlertsIntro(String place) {
+    return 'നിങ്ങൾ ഓൺ ചെയ്യുന്നതുവരെ ഓരോ അറിയിപ്പും ഓഫായിരിക്കും. സമയങ്ങൾ ഈ ഫോണിൽത്തന്നെ നിങ്ങളുടെ പഞ്ചാംഗ സ്ഥലമായ $place-നായി കണക്കാക്കുന്നു.';
+  }
+
+  @override
+  String get skyAlertsSky => 'ആകാശത്ത്';
+
+  @override
+  String get skyAlertsVrats => 'വ്രതങ്ങൾ';
+
+  @override
+  String skyAlertsFor(String name) {
+    return '$name-ന്';
+  }
+
+  @override
+  String get skyAlertsNoProfile =>
+      'ഈ അറിയിപ്പുകൾക്കായി ജനനത്തീയതിയുള്ള ഒരു പ്രൊഫൈൽ ചേർക്കുക.';
+
+  @override
+  String skyAlertsNoBirthDate(String name) {
+    return '$name-ന്റെ പ്രൊഫൈലിൽ ജനനത്തീയതി ഇല്ല, അതിനാൽ ഈ അറിയിപ്പുകൾ കണക്കാക്കാനാവില്ല.';
+  }
+
+  @override
+  String get alertEclipses => 'ഗ്രഹണങ്ങൾ';
+
+  @override
+  String get alertEclipsesDesc =>
+      'സൂര്യ, ചന്ദ്ര ഗ്രഹണങ്ങൾ, തലേന്ന് വൈകുന്നേരം, നിങ്ങളുടെ പഞ്ചാംഗ സ്ഥലത്തുനിന്ന് കാണാനാകുമോ എന്നതും.';
+
+  @override
+  String get alertTransits => 'രാശിമാറ്റവും വക്രവും';
+
+  @override
+  String get alertTransitsDesc =>
+      'തിരഞ്ഞെടുത്ത ഗ്രഹം രാശി മാറുകയോ വക്രമോ നേർഗതിയോ ആകുകയോ ചെയ്യുന്ന ദിവസം.';
+
+  @override
+  String get alertPlanets => 'ഗ്രഹങ്ങൾ';
+
+  @override
+  String get alertPlanetsRecommended => 'ശുപാർശ: ചൊവ്വയും മന്ദഗതി ഗ്രഹങ്ങളും';
+
+  @override
+  String get alertPlanetsReset => 'ശുപാർശ ചെയ്തത് ഉപയോഗിക്കുക';
+
+  @override
+  String get alertEkadashi => 'ഏകാദശി';
+
+  @override
+  String get alertEkadashiDesc => 'ഓരോ ഏകാദശിയുടെയും തലേന്ന് വൈകുന്നേരം.';
+
+  @override
+  String get alertPradosh => 'പ്രദോഷ വ്രതം';
+
+  @override
+  String get alertPradoshDesc =>
+      'ഓരോ പ്രദോഷ വ്രതത്തിന്റെയും തലേന്ന് വൈകുന്നേരം.';
+
+  @override
+  String get alertDasha => 'ദശാമാറ്റങ്ങൾ';
+
+  @override
+  String get alertDashaDesc => 'പുതിയ വിംശോത്തരി മഹാദശയോ അപഹാരമോ തുടങ്ങുമ്പോൾ.';
+
+  @override
+  String get alertSadeSati => 'ഏഴരശ്ശനി';
+
+  @override
+  String get alertSadeSatiDesc =>
+      'ഏഴരശ്ശനി തുടങ്ങുമ്പോഴും ഘട്ടം മാറുമ്പോഴും അവസാനിക്കുമ്പോഴും.';
+
+  @override
+  String alertZodiacSidereal(String ayanamsa) {
+    return 'നിരയന രാശിചക്രം, $ayanamsa അയനാംശം';
+  }
+
+  @override
+  String get alertZodiacTropical => 'സായന രാശിചക്രം';
+
+  @override
+  String alertTransitSource(String time, String zodiac) {
+    return 'കൃത്യ സമയം $time, ഈ ഫോണിൽത്തന്നെ സ്വിസ് എഫെമെറിസ് ഉപയോഗിച്ച് കണക്കാക്കിയത് ($zodiac).';
+  }
+
+  @override
+  String alertSolarEclipse(String kind) {
+    String _temp0 = intl.Intl.selectLogic(kind, {
+      'total': 'പൂർണ സൂര്യഗ്രഹണം',
+      'annular': 'വലയ സൂര്യഗ്രഹണം',
+      'hybrid': 'സങ്കര സൂര്യഗ്രഹണം',
+      'other': 'ഭാഗിക സൂര്യഗ്രഹണം',
+    });
+    return '$_temp0';
+  }
+
+  @override
+  String alertLunarEclipse(String kind) {
+    String _temp0 = intl.Intl.selectLogic(kind, {
+      'total': 'പൂർണ ചന്ദ്രഗ്രഹണം',
+      'penumbral': 'ഉപഛായ ചന്ദ്രഗ്രഹണം',
+      'other': 'ഭാഗിക ചന്ദ്രഗ്രഹണം',
+    });
+    return '$_temp0';
+  }
+
+  @override
+  String alertEclipseTitle(String eclipse) {
+    return 'നാളെ $eclipse';
+  }
+
+  @override
+  String alertEclipseSeen(
+    String place,
+    String kind,
+    String start,
+    String end,
+    String max,
+  ) {
+    String _temp0 = intl.Intl.selectLogic(kind, {
+      'total': 'പൂർണ ഗ്രഹണമായി',
+      'annular': 'വലയ ഗ്രഹണമായി',
+      'penumbral': 'ഉപഛായ ഗ്രഹണമായി',
+      'other': 'ഭാഗിക ഗ്രഹണമായി',
+    });
+    return '$place-ൽനിന്ന് $_temp0 കാണാം: $start മുതൽ $end വരെ, പരമാവധി $max-ന്.';
+  }
+
+  @override
+  String alertEclipseNotSeen(String place, String time) {
+    return '$place-ൽനിന്ന് കാണാനാവില്ല. ലോകത്ത് പരമാവധി ഗ്രഹണം $time-ന്.';
+  }
+
+  @override
+  String get alertPenumbralNote =>
+      'ഉപഛായ ഗ്രഹണത്തിൽ ചന്ദ്രൻ അൽപം മാത്രമേ മങ്ങുകയുള്ളൂ, അത് ശ്രദ്ധിക്കാൻ പ്രയാസമായേക്കാം.';
+
+  @override
+  String get alertEclipseSource =>
+      'സമയങ്ങൾ നിങ്ങളുടെ സമയമേഖലയിൽ, ഈ ഫോണിൽത്തന്നെ സ്വിസ് എഫെമെറിസ് ഉപയോഗിച്ച് കണക്കാക്കിയവ.';
+
+  @override
+  String alertVratTitle(String name) {
+    return 'നാളെ: $name';
+  }
+
+  @override
+  String alertEkadashiBody(String place) {
+    return '$place-നായി ഈ ആപ്പിന്റെ പഞ്ചാംഗപ്രകാരം തീയതി: സൂര്യോദയത്തിൽ ഏകാദശി തിഥി (സ്മാർത്ത നിയമം). ചില വൈഷ്ണവ പഞ്ചാംഗങ്ങൾ ഇത് ഒരു ദിവസം കഴിഞ്ഞ് ആചരിക്കുന്നു.';
+  }
+
+  @override
+  String alertPradoshBody(String place) {
+    return '$place-നായി ഈ ആപ്പിന്റെ പഞ്ചാംഗപ്രകാരം തീയതി: ത്രയോദശി തിഥി സന്ധ്യാസമയത്ത് (പ്രദോഷ കാലം) വരുന്ന ദിവസം.';
+  }
+
+  @override
+  String get alertDashaTitle => 'പുതിയ ദശാകാലം';
+
+  @override
+  String alertMahadashaBody(String name, String planet) {
+    return '$name: ഇന്നുമുതൽ $planet മഹാദശ തുടങ്ങുന്നു.';
+  }
+
+  @override
+  String alertAntardashaBody(String name, String maha, String antar) {
+    return '$name: ഇന്നുമുതൽ $maha മഹാദശയിൽ $antar അപഹാരം തുടങ്ങുന്നു.';
+  }
+
+  @override
+  String get alertDashaSource =>
+      'ജനനസമയത്തെ ചന്ദ്രനിൽനിന്നുള്ള വിംശോത്തരി ദശ, ഈ ഫോണിൽത്തന്നെ കണക്കാക്കിയത്. ജനനസമയം തെറ്റാണെങ്കിൽ ഈ തീയതിയും മാറും.';
+
+  @override
+  String get alertSadeSatiTitle => 'ഏഴരശ്ശനി';
+
+  @override
+  String alertSadeSatiPhase(String name, String sign, int phase) {
+    return '$name: ശനി $sign രാശിയിൽ പ്രവേശിക്കുന്നു. ഈ കണക്കുപ്രകാരം ഇന്നുമുതൽ ഏഴരശ്ശനിയുടെ $phase/3 ഘട്ടം തുടങ്ങുന്നു.';
+  }
+
+  @override
+  String alertSadeSatiEnd(String name, String sign) {
+    return '$name: ശനി $sign രാശിയിൽ പ്രവേശിച്ച് ഏഴരശ്ശനിയുടെ മൂന്ന് രാശികളിൽനിന്നും പുറത്തുകടക്കുന്നു. ഈ കണക്കുപ്രകാരം ഇന്നുമുതൽ ഏഴരശ്ശനി നടക്കുന്നില്ല.';
+  }
+
+  @override
+  String alertSadeSatiSource(String ayanamsa) {
+    return 'ശനിയുടെ രാശി (നിരയനം, $ayanamsa) ജന്മ ചന്ദ്രരാശിയിൽനിന്ന് എണ്ണിയത്, ഈ ഫോണിൽത്തന്നെ കണക്കാക്കിയത്.';
+  }
+
+  @override
+  String get calTitle => 'ഹിന്ദു കലണ്ടർ';
+
+  @override
+  String get calSubtitle =>
+      'തിഥി, നക്ഷത്രം, ഉത്സവങ്ങൾ, വ്രതങ്ങൾ എന്നിവയോടുകൂടിയ മാസക്കാഴ്ച';
+
+  @override
+  String get calMonthSystem => 'ചാന്ദ്രമാസ സമ്പ്രദായം';
+
+  @override
+  String get calMonthSystemNote =>
+      'രണ്ട് സമ്പ്രദായങ്ങളിലും ഉത്സവത്തീയതികൾ ഒന്നുതന്നെയാണ്. കൃഷ്ണപക്ഷത്തിന്റെ മാസപ്പേര് മാത്രമേ വ്യത്യാസപ്പെടുന്നുള്ളൂ.';
+
+  @override
+  String get calAmantaInfo =>
+      'അമാവാസിയിൽ മാസം അവസാനിക്കുന്നു. ഗുജറാത്ത്, മഹാരാഷ്ട്ര, ഗോവ, കർണാടക, ആന്ധ്രാപ്രദേശ്, തെലങ്കാന എന്നിവിടങ്ങളിലും, തമിഴ്നാട്, കേരളം, ബംഗാൾ, അസം എന്നിവിടങ്ങളിലെ ചാന്ദ്രമാസങ്ങൾക്കും ഇതാണ് പതിവ്.';
+
+  @override
+  String get calPurnimantaInfo =>
+      'പൗർണ്ണമിയിൽ മാസം അവസാനിക്കുന്നു. ഉത്തരേന്ത്യയിലും (ഉത്തർപ്രദേശ്, ബിഹാർ, മധ്യപ്രദേശ്, രാജസ്ഥാൻ, ഡൽഹി, പഞ്ചാബ്, ഹരിയാന, ഹിമാചൽ, ഉത്തരാഖണ്ഡ്, ജാർഖണ്ഡ്, ഛത്തീസ്ഗഢ്), ഒഡീഷയിലും നേപ്പാളിലും ഇതാണ് പതിവ്.';
+
+  @override
+  String get calShuklaShort => 'ശു';
+
+  @override
+  String get calKrishnaShort => 'കൃ';
+
+  @override
+  String get calLoading => 'മാസം കണക്കാക്കുന്നു…';
+
+  @override
+  String get calToday => 'ഇന്നത്തേക്ക് പോകുക';
+
+  @override
+  String get calMarkFestival => 'ഉത്സവം';
+
+  @override
+  String get calMarkEkadashi => 'ഏകാദശി';
+
+  @override
+  String get calMarkPradosh => 'പ്രദോഷം';
+
+  @override
+  String get calMarkPurnima => 'പൗർണ്ണമി';
+
+  @override
+  String get calMarkAmavasya => 'അമാവാസി';
+
+  @override
+  String get calMarkSankranti => 'സംക്രാന്തി';
+
+  @override
+  String get calMarkEclipse => 'ഗ്രഹണം';
+
+  @override
+  String get calMarkVrat => 'മറ്റ് വ്രതം';
+
+  @override
+  String get calThisMonth => 'ഈ മാസത്തെ ഉത്സവങ്ങളും വ്രതങ്ങളും';
+
+  @override
+  String get calThisDay => 'ഉത്സവങ്ങളും വ്രതങ്ങളും';
+
+  @override
+  String get calCellHint =>
+      'ഓരോ ദിവസവും പ്രാദേശിക സൂര്യോദയ സമയത്തെ തിഥിയും നക്ഷത്രവും കാണിക്കുന്നു. പൂർണ്ണ പഞ്ചാംഗം കാണാൻ ഒരു ദിവസത്തിൽ ടാപ്പ് ചെയ്യുക.';
+
+  @override
+  String get peSectionTitle => 'വിശേഷ യോഗങ്ങളും ശ്രദ്ധിക്കേണ്ടവയും';
+
+  @override
+  String get peNone => 'ഇന്ന് ഒന്നുമില്ല.';
+
+  @override
+  String peFromTo(String start, String end) {
+    return '$start മുതൽ $end വരെ';
+  }
+
+  @override
+  String get peWholeDay => 'ദിവസം മുഴുവൻ (സൂര്യോദയം മുതൽ അടുത്ത സൂര്യോദയം വരെ)';
+
+  @override
+  String get pePanchaka => 'പഞ്ചകം';
+
+  @override
+  String get pePanchakaRoga => 'രോഗ പഞ്ചകം';
+
+  @override
+  String get pePanchakaRaja => 'രാജ പഞ്ചകം';
+
+  @override
+  String get pePanchakaAgni => 'അഗ്നി പഞ്ചകം';
+
+  @override
+  String get pePanchakaChora => 'ചോര പഞ്ചകം';
+
+  @override
+  String get pePanchakaMrityu => 'മൃത്യു പഞ്ചകം';
+
+  @override
+  String get pePanchakaInfo =>
+      'ചന്ദ്രൻ അവിട്ടത്തിന്റെ രണ്ടാം പകുതി, ചതയം, പൂരുരുട്ടാതി, ഉത്രട്ടാതി, രേവതി എന്നീ നക്ഷത്രങ്ങളിലൂടെ കടന്നുപോകുന്ന, ഓരോ മാസവും ഏകദേശം അഞ്ച് ദിവസം നീളുന്ന കാലമാണ് പഞ്ചകം. വിറക് ശേഖരിക്കൽ, മേൽക്കൂര പണിയൽ, കട്ടിൽ വാങ്ങൽ, തെക്കോട്ടുള്ള യാത്ര തുടങ്ങിയ ചില കാര്യങ്ങൾ ആ സമയത്ത് പാരമ്പര്യമായി ഒഴിവാക്കാറുണ്ട്. തുടങ്ങുന്ന ആഴ്ചദിവസം അനുസരിച്ചാണ് പേര്: ഞായർ രോഗ, തിങ്കൾ രാജ, ചൊവ്വ അഗ്നി, വെള്ളി ചോര, ശനി മൃത്യു; ബുധനോ വ്യാഴമോ തുടങ്ങുന്ന പഞ്ചകത്തിന് പ്രത്യേക പേരില്ല, അത് ലഘുവായി കണക്കാക്കുന്നു. കാണിക്കുന്ന സമയങ്ങൾ മുഴുവൻ കാലയളവിനുമുള്ളതാണ്.';
+
+  @override
+  String get peGandaMoola => 'ഗണ്ഡമൂലം';
+
+  @override
+  String get peGandaMoolaInfo =>
+      'ജലരാശികളും അഗ്നിരാശികളും ചേരുന്ന സന്ധികളിലുള്ള ആറ് നക്ഷത്രങ്ങളാണ് ഗണ്ഡമൂലം: അശ്വതി, ആയില്യം, മകം, തൃക്കേട്ട, മൂലം, രേവതി. പാരമ്പര്യം ഇത് പ്രധാനമായും ജനനത്തിനാണ് നോക്കുന്നത്: ആ സമയത്ത് ജനിക്കുന്ന കുഞ്ഞിനായി പലപ്പോഴും ലളിതമായ ഒരു ശാന്തി പൂജ നടത്താറുണ്ട്, സാധാരണയായി ചന്ദ്രൻ അതേ നക്ഷത്രത്തിൽ തിരിച്ചെത്തുന്ന 27-ാം ദിവസം. ഇത് കുഞ്ഞിന്റെ സ്വഭാവത്തെക്കുറിച്ചോ ഭാവിയെക്കുറിച്ചോ ഒന്നും പറയുന്നില്ല; ഇതൊരു ആചാരം മാത്രമാണ്.';
+
+  @override
+  String get peSarvarthaSiddhi => 'സർവാർത്ഥസിദ്ധി യോഗം';
+
+  @override
+  String get peSarvarthaInfo =>
+      'ചില നക്ഷത്രങ്ങൾ ചില ആഴ്ചദിവസങ്ങളിൽ വരുമ്പോഴാണ് സർവാർത്ഥസിദ്ധി (\'എല്ലാ ലക്ഷ്യങ്ങളിലും വിജയം\') ഉണ്ടാകുന്നത്; ഉദാഹരണത്തിന് ഞായറാഴ്ച പൂയം അല്ലെങ്കിൽ അത്തം, തിങ്കളാഴ്ച രോഹിണി അല്ലെങ്കിൽ തിരുവോണം. കാര്യങ്ങൾ തുടങ്ങാൻ നല്ല സമയമായി പഞ്ചാംഗങ്ങൾ ഇത് രേഖപ്പെടുത്തുന്നു. പട്ടിക: മുഹൂർത്ത ചിന്താമണി.';
+
+  @override
+  String get peAmritaSiddhi => 'അമൃതസിദ്ധി യോഗം';
+
+  @override
+  String get peAmritaInfo =>
+      'അമൃതസിദ്ധിക്ക് ഓരോ ആഴ്ചദിവസത്തിനും ഒരു നക്ഷത്രമാണ്: ഞായർ അത്തം, തിങ്കൾ മകയിരം, ചൊവ്വ അശ്വതി, ബുധൻ അനിഴം, വ്യാഴം പൂയം, വെള്ളി രേവതി, ശനി രോഹിണി. ഓരോ ആഴ്ചദിവസത്തിനും ഒരു തിഥിയിൽ ഇത് പകരം വിഷയോഗമായി മാറുമെന്ന് മുഹൂർത്ത ചിന്താമണി കൂട്ടിച്ചേർക്കുന്നു; അങ്ങനെ വരുമ്പോൾ ആപ്പ് അത് സൂചിപ്പിക്കുന്നു, എന്നാൽ ജനപ്രിയ പഞ്ചാംഗങ്ങൾ പലപ്പോഴും അപ്പോഴും ഈ യോഗം രേഖപ്പെടുത്താറുണ്ട്.';
+
+  @override
+  String peVishaNote(String tithi) {
+    return '$tithi തിഥിയുമായി ഒത്തുവരുന്നു: ഈ ചേർച്ചയെ മുഹൂർത്ത ചിന്താമണി വിഷയോഗം എന്ന് വിളിക്കുന്നു.';
+  }
+
+  @override
+  String get peRaviPushya => 'രവിപുഷ്യ യോഗം';
+
+  @override
+  String get peGuruPushya => 'ഗുരുപുഷ്യ യോഗം';
+
+  @override
+  String get pePushyaInfo =>
+      'ഞായറാഴ്ച (രവിപുഷ്യം) അല്ലെങ്കിൽ വ്യാഴാഴ്ച (ഗുരുപുഷ്യം) ചന്ദ്രൻ പൂയം (പുഷ്യം) നക്ഷത്രത്തിൽ നിൽക്കുമ്പോൾ. പൂയം ഏറ്റവും അനുകൂലമായ നക്ഷത്രമെന്ന് പറയപ്പെടുന്നു; സ്വർണം വാങ്ങാനും പഠനമോ പുതിയ ജോലിയോ തുടങ്ങാനും ഈ ദിവസങ്ങൾ പ്രിയപ്പെട്ടതാണ്.';
+
+  @override
+  String get peDwipushkara => 'ദ്വിപുഷ്കര യോഗം';
+
+  @override
+  String get peTripushkara => 'ത്രിപുഷ്കര യോഗം';
+
+  @override
+  String get pePushkaraInfo =>
+      'ദ്വിപുഷ്കരത്തിനും ത്രിപുഷ്കരത്തിനും മൂന്ന് കാര്യങ്ങൾ ഒരുമിച്ച് വേണം: ഞായർ, ചൊവ്വ അല്ലെങ്കിൽ ശനി; ഒരു ഭദ്രാ തിഥി (ദ്വിതീയ, സപ്തമി അല്ലെങ്കിൽ ദ്വാദശി); ഒരു പ്രത്യേക നക്ഷത്രം (ദ്വിപുഷ്കരത്തിന് മകയിരം, ചിത്തിര അല്ലെങ്കിൽ അവിട്ടം; ത്രിപുഷ്കരത്തിന് കാർത്തിക, പുണർതം, ഉത്രം, വിശാഖം, ഉത്രാടം അല്ലെങ്കിൽ പൂരുരുട്ടാതി). അപ്പോൾ ചെയ്യുന്നത് രണ്ടോ മൂന്നോ തവണ ആവർത്തിക്കുമെന്നാണ് പാരമ്പര്യം; അതിനാൽ വാങ്ങലിനും നിക്ഷേപത്തിനും ഇത് തിരഞ്ഞെടുക്കുന്നു, നഷ്ടം, കടം, അന്ത്യകർമ്മങ്ങൾ എന്നിവയ്ക്ക് ഒഴിവാക്കുന്നു.';
+
+  @override
+  String get peUdayaLagna => 'ഉദയലഗ്നം (ഉദിക്കുന്ന രാശി)';
+
+  @override
+  String get peLagnaInfo =>
+      'നിങ്ങളുടെ പഞ്ചാംഗ സ്ഥലത്ത് സൂര്യോദയം മുതൽ അടുത്ത സൂര്യോദയം വരെ കിഴക്കൻ ചക്രവാളത്തിൽ ഉദിക്കുന്ന നിരയന രാശി. രാശിയും നിങ്ങളുടെ അക്ഷാംശവും അനുസരിച്ച് ഓരോ രാശിയും ഏകദേശം ഒന്നര മുതൽ മൂന്ന് മണിക്കൂർ വരെ ഉദിച്ചുനിൽക്കുന്നു. മുഹൂർത്തങ്ങൾ പലപ്പോഴും സ്ഥിര രാശിയിലോ അനുകൂലമായ ലഗ്നത്തിലോ തിരഞ്ഞെടുക്കുന്നു. ഇപ്പോഴത്തേത് കട്ടിയുള്ള അക്ഷരത്തിൽ കാണിച്ചിരിക്കുന്നു.';
+
+  @override
+  String get poruMethod => 'പൊരുത്തം നോക്കുന്ന രീതി';
+
+  @override
+  String get poruMethodAshtakoot => 'അഷ്ടകൂടം (ഗുണ മിലൻ)';
+
+  @override
+  String get poruMethodAshtakootDesc =>
+      'ഉത്തരേന്ത്യയിൽ പ്രചാരമുള്ള 36 പോയിന്റ് രീതി: രണ്ടുപേരുടെയും ചന്ദ്രരാശിയിൽ നിന്നും ജന്മനക്ഷത്രത്തിൽ നിന്നും എട്ട് കൂടങ്ങൾ.';
+
+  @override
+  String get poruMethodPorutham => '10 പൊരുത്തം';
+
+  @override
+  String get poruMethodPoruthamDesc =>
+      'ദക്ഷിണേന്ത്യൻ രീതി: വധുവിന്റെ ജന്മനക്ഷത്രത്തിൽ നിന്ന് വരന്റേതിലേക്ക് എണ്ണി നോക്കുന്ന പത്ത് പൊരുത്തങ്ങൾ.';
+
+  @override
+  String poruScore(String score) {
+    return '10-ൽ $score പൊരുത്തങ്ങൾ ചേരുന്നു';
+  }
+
+  @override
+  String get poruPartialNote => 'ഭാഗികമായ പൊരുത്തം പകുതിയായി എണ്ണുന്നു.';
+
+  @override
+  String get poruKeyOk =>
+      'രജ്ജുവും വേധവും രണ്ടും ചേരുന്നു. ഇവ രണ്ടുമാണ് പ്രധാനപ്പെട്ടവയായി പാരമ്പര്യം കണക്കാക്കുന്നത്.';
+
+  @override
+  String poruKeyFail(String which) {
+    String _temp0 = intl.Intl.selectLogic(which, {
+      'rajju': 'രജ്ജുപ്പൊരുത്തം',
+      'vedha': 'വേധപ്പൊരുത്തം',
+      'other': 'ഇവ രണ്ടും',
+    });
+    return 'പാരമ്പര്യം രജ്ജുവിനെയും വേധത്തെയും പ്രധാനപ്പെട്ടവയായി കണക്കാക്കുന്നു; ഇവിടെ $_temp0 ചേരുന്നില്ല. കുടുംബങ്ങൾ പലപ്പോഴും ശാസ്ത്രീയ അപവാദങ്ങളും ജാതകം മുഴുവനും നോക്കാറുണ്ട്; ഇത് ഒരു പാരമ്പര്യ ഘടകം മാത്രമാണ്, ബന്ധത്തെക്കുറിച്ചുള്ള വിധിയല്ല.';
+  }
+
+  @override
+  String get poruTen => 'പത്ത് പൊരുത്തങ്ങൾ';
+
+  @override
+  String get poruTapHint =>
+      'ഓരോ പൊരുത്തവും എന്തിനെക്കുറിച്ചാണെന്നും ഗ്രന്ഥങ്ങൾ അനുവദിക്കുന്ന അപവാദങ്ങളും കാണാൻ അതിൽ ടാപ്പ് ചെയ്യുക.';
+
+  @override
+  String get poruLevelMatch => 'ചേരുന്നു';
+
+  @override
+  String get poruLevelPartial => 'ഭാഗികം';
+
+  @override
+  String get poruLevelNone => 'ചേരുന്നില്ല';
+
+  @override
+  String get poruKeyTag => 'പ്രധാനം';
+
+  @override
+  String get poruNameDina => 'ദിനപ്പൊരുത്തം';
+
+  @override
+  String get poruNameGana => 'ഗണപ്പൊരുത്തം';
+
+  @override
+  String get poruNameMahendra => 'മാഹേന്ദ്രം';
+
+  @override
+  String get poruNameStree => 'സ്ത്രീദീർഘം';
+
+  @override
+  String get poruNameYoni => 'യോനിപ്പൊരുത്തം';
+
+  @override
+  String get poruNameRasi => 'രാശിപ്പൊരുത്തം';
+
+  @override
+  String get poruNameRasiAdhipati => 'രാശ്യധിപപ്പൊരുത്തം';
+
+  @override
+  String get poruNameVasya => 'വശ്യം';
+
+  @override
+  String get poruNameRajju => 'രജ്ജു';
+
+  @override
+  String get poruNameVedha => 'വേധം';
+
+  @override
+  String get poruAboutDina =>
+      'ആരോഗ്യവും ദൈനംദിന ഐക്യവും, രണ്ട് ജന്മനക്ഷത്രങ്ങൾ തമ്മിലുള്ള എണ്ണത്തിൽ നിന്ന്.';
+
+  @override
+  String get poruAboutGana =>
+      'സ്വഭാവം: ജന്മനക്ഷത്രമനുസരിച്ച് ദേവ (സൗമ്യം), മനുഷ്യ (മാനുഷികം) അല്ലെങ്കിൽ രാക്ഷസ (ഉഗ്രം) ഗണം.';
+
+  @override
+  String get poruAboutMahendra =>
+      'ഐശ്വര്യവും സന്താനവും, ജന്മനക്ഷത്രങ്ങൾ തമ്മിലുള്ള എണ്ണത്തിൽ നിന്ന്.';
+
+  @override
+  String get poruAboutStree =>
+      'ഗ്രന്ഥങ്ങളിൽ, ദീർഘമായ ദാമ്പത്യജീവിതത്തിലുടനീളം വധുവിന്റെ ക്ഷേമം.';
+
+  @override
+  String get poruAboutYoni =>
+      'ശാരീരിക പൊരുത്തം, ഓരോ ജന്മനക്ഷത്രത്തിന്റെയും മൃഗത്തിൽ (യോനി) നിന്ന്.';
+
+  @override
+  String get poruAboutRasi =>
+      'കുടുംബത്തിന്റെ വളർച്ച, രണ്ട് ചന്ദ്രരാശികൾ തമ്മിലുള്ള അകലത്തിൽ നിന്ന്.';
+
+  @override
+  String get poruAboutRasiAdhipati =>
+      'രണ്ട് ചന്ദ്രരാശികളുടെയും അധിപഗ്രഹങ്ങൾ തമ്മിലുള്ള സൗഹൃദം.';
+
+  @override
+  String get poruAboutVasya =>
+      'പരസ്പര ആകർഷണം, ചന്ദ്രരാശികളുടെ ഒരു ശാസ്ത്രീയ പട്ടികയിൽ നിന്ന്.';
+
+  @override
+  String get poruAboutRajju =>
+      'ഗ്രന്ഥങ്ങൾ രജ്ജുവിനെ ഒരുമിച്ചുള്ള ദീർഘായുസ്സുമായി ബന്ധപ്പെടുത്തുന്നു. 27 നക്ഷത്രങ്ങൾ അഞ്ച് വിഭാഗങ്ങളിലായി (പാദം, കടി, നാഭി, കണ്ഠം, ശിരസ്സ്) വരുന്നു; രണ്ട് നക്ഷത്രങ്ങളും ഒരേ വിഭാഗത്തിലായാൽ രജ്ജുദോഷം.';
+
+  @override
+  String get poruAboutVedha =>
+      'ചില നക്ഷത്രജോഡികൾ പരസ്പരം \'വേധിക്കുന്നു\' (ബാധിക്കുന്നു). അത്തരമൊരു ജോഡിയായാൽ വേധദോഷം.';
+
+  @override
+  String poruDinaGood(String n) {
+    return 'വധുവിന്റെ നക്ഷത്രത്തിൽ നിന്ന് എണ്ണുമ്പോൾ വരന്റെ നക്ഷത്രം $n-ാമത്തേതാണ്; ഈ എണ്ണം ചേരുന്നു.';
+  }
+
+  @override
+  String poruDinaBad(String n) {
+    return 'വധുവിന്റെ നക്ഷത്രത്തിൽ നിന്ന് എണ്ണുമ്പോൾ വരന്റെ നക്ഷത്രം $n-ാമത്തേതാണ്; ഈ എണ്ണം ചേരുന്നില്ല.';
+  }
+
+  @override
+  String poruDinaSameGood(String star) {
+    return 'രണ്ടുപേർക്കും ഒരേ ജന്മനക്ഷത്രം ($star); ഈ നക്ഷത്രത്തിന് ഗ്രന്ഥങ്ങൾ ഇത് സ്വീകരിക്കുന്നു.';
+  }
+
+  @override
+  String poruDinaSamePartial(String star) {
+    return 'രണ്ടുപേർക്കും ഒരേ ജന്മനക്ഷത്രം ($star); ഗ്രന്ഥങ്ങൾ ഇത് രണ്ടാം തരമായി മാത്രം സ്വീകരിക്കുന്നു.';
+  }
+
+  @override
+  String poruDinaSameBad(String star) {
+    return 'രണ്ടുപേർക്കും ഒരേ ജന്മനക്ഷത്രം ($star); ഈ നക്ഷത്രത്തിന് ഗ്രന്ഥങ്ങൾ ഇത് സ്വീകരിക്കുന്നില്ല.';
+  }
+
+  @override
+  String poruGanaSame(String gana) {
+    return 'രണ്ടുപേരും $gana ഗണം.';
+  }
+
+  @override
+  String get poruGanaBothRakshasa =>
+      'രണ്ടുപേരും രാക്ഷസ ഗണം. ഈ ജോഡിയെക്കുറിച്ച് ഗ്രന്ഥങ്ങൾ ഭിന്നാഭിപ്രായത്തിലാണ്, അതിനാൽ ഭാഗികമായി എണ്ണുന്നു.';
+
+  @override
+  String poruGanaDevaManushya(String bride, String groom) {
+    return 'വധു $bride, വരൻ $groom: ദേവ ഗണവും മനുഷ്യ ഗണവും രണ്ടാം തരമായി സ്വീകരിക്കുന്നു.';
+  }
+
+  @override
+  String poruGanaRakshasa(String bride, String groom) {
+    return 'വധു $bride, വരൻ $groom: രാക്ഷസ ഗണം മറ്റൊരു ഗണവുമായി ചേരുന്നില്ല.';
+  }
+
+  @override
+  String poruMahendraGood(String n) {
+    return 'എണ്ണം $n, 4, 7, 10, 13, 16, 19, 22, 25 എന്നിവയിൽ ഒന്നാണ്.';
+  }
+
+  @override
+  String poruMahendraBad(String n) {
+    return 'എണ്ണം $n, 4, 7, 10, 13, 16, 19, 22, 25 എന്നിവയിൽ ഒന്നല്ല.';
+  }
+
+  @override
+  String poruStreeGood(String n) {
+    return 'എണ്ണം $n, 13-ൽ കൂടുതലാണ്.';
+  }
+
+  @override
+  String poruStreePartial(String n) {
+    return 'എണ്ണം $n, 10-നും 13-നും ഇടയിലാണ്; ചിലർ ഇത് മധ്യമമായി സ്വീകരിക്കുന്നു.';
+  }
+
+  @override
+  String poruStreeBad(String n) {
+    return 'എണ്ണം $n, 9 അല്ലെങ്കിൽ അതിൽ കുറവാണ്; ഗ്രന്ഥങ്ങൾ 13-ൽ കൂടുതൽ ആവശ്യപ്പെടുന്നു.';
+  }
+
+  @override
+  String poruYoniSame(String animal) {
+    return 'രണ്ടുപേർക്കും $animal യോനി.';
+  }
+
+  @override
+  String poruYoniOk(String bride, String groom) {
+    return 'വധുവിന്റെ $bride യോനിയും വരന്റെ $groom യോനിയും ശത്രുജോഡിയല്ല.';
+  }
+
+  @override
+  String poruYoniEnemy(String bride, String groom) {
+    return 'വധുവിന്റെ $bride യോനിയും വരന്റെ $groom യോനിയും ശത്രുജോഡിയാണ്.';
+  }
+
+  @override
+  String poruRasiSame(String sign) {
+    return 'രണ്ടുപേരുടെയും ചന്ദ്രൻ $sign രാശിയിലാണ്.';
+  }
+
+  @override
+  String get poruRasiSeventh =>
+      'രണ്ട് ചന്ദ്രരാശികളും പരസ്പരം അഭിമുഖമാണ് (7-ാം രാശി); ഇത് ചേരുന്നു.';
+
+  @override
+  String get poruRasiSeventhBad =>
+      'ചന്ദ്രരാശികൾ പരസ്പരം അഭിമുഖമാണ് (7-ാം രാശി), പക്ഷേ കർക്കടകം–മകരം, ചിങ്ങം–കുംഭം എന്നീ ജോഡികളിൽ ഇത് ചേരുന്നില്ല.';
+
+  @override
+  String poruRasiGood(String n) {
+    return 'വധുവിന്റെ ചന്ദ്രരാശിയിൽ നിന്ന് എണ്ണുമ്പോൾ വരന്റേത് $n-ാമത്തേതാണ്; ഇത് ചേരുന്നു.';
+  }
+
+  @override
+  String poruRasiPartial(String n) {
+    return 'വധുവിന്റെ ചന്ദ്രരാശിയിൽ നിന്ന് എണ്ണുമ്പോൾ വരന്റേത് $n-ാമത്തേതാണ്. 6-ൽ താഴെയുള്ള എണ്ണങ്ങൾ ഗ്രന്ഥങ്ങളിൽ ദുർബലമാണ്, എങ്കിലും പലപ്പോഴും സ്വീകരിക്കാറുണ്ട്.';
+  }
+
+  @override
+  String poruRasiSixEight(String n) {
+    return 'വധുവിന്റെ ചന്ദ്രരാശിയിൽ നിന്ന് എണ്ണുമ്പോൾ വരന്റേത് $n-ാമത്തേതാണ്: 6/8 ബന്ധം, ഇത് ചേരുന്നില്ല.';
+  }
+
+  @override
+  String poruRasiTwoTwelve(String n) {
+    return 'വധുവിന്റെ ചന്ദ്രരാശിയിൽ നിന്ന് എണ്ണുമ്പോൾ വരന്റേത് $n-ാമത്തേതാണ്: 2/12 ബന്ധം, ഇത് ചേരുന്നില്ല.';
+  }
+
+  @override
+  String poruLordSame(String planet) {
+    return 'രണ്ട് ചന്ദ്രരാശികളുടെയും അധിപൻ $planet ആണ്.';
+  }
+
+  @override
+  String poruLordFriends(String bride, String groom) {
+    return 'വധുവിന്റെ രാശ്യധിപൻ $bride, വരന്റെ രാശ്യധിപൻ $groom: ഇവർ മിത്രങ്ങളാണ്.';
+  }
+
+  @override
+  String poruLordNeutral(String bride, String groom) {
+    return 'വധുവിന്റെ രാശ്യധിപൻ $bride, വരന്റെ രാശ്യധിപൻ $groom: ഇവർ ഇരുവശത്തുനിന്നും മിത്രങ്ങളല്ല, ശത്രുക്കളുമല്ല.';
+  }
+
+  @override
+  String poruLordEnemies(String bride, String groom) {
+    return 'വധുവിന്റെ രാശ്യധിപൻ $bride, വരന്റെ രാശ്യധിപൻ $groom: ഇവർ ശത്രുക്കളാണ്.';
+  }
+
+  @override
+  String poruVasyaGood(String bride, String groom) {
+    return 'പട്ടികയിൽ വരന്റെ $groom രാശി വധുവിന്റെ $bride രാശിക്ക് വശ്യമാണ്.';
+  }
+
+  @override
+  String poruVasyaReverse(String bride, String groom) {
+    return 'തിരിച്ചുള്ളത് മാത്രം: വധുവിന്റെ $bride രാശി വരന്റെ $groom രാശിക്ക് വശ്യമാണ്. ചിലർ ഇത് സ്വീകരിക്കുന്നു.';
+  }
+
+  @override
+  String poruVasyaNone(String bride, String groom) {
+    return 'പട്ടികയിൽ വധുവിന്റെ $bride രാശിയും വരന്റെ $groom രാശിയും പരസ്പരം വശ്യമല്ല.';
+  }
+
+  @override
+  String poruRajjuDifferent(String bride, String groom) {
+    return 'വ്യത്യസ്ത രജ്ജുക്കൾ: വധു $bride, വരൻ $groom.';
+  }
+
+  @override
+  String poruRajjuSame(String rajju) {
+    return 'രണ്ട് നക്ഷത്രങ്ങളും $rajju രജ്ജുവിലാണ്.';
+  }
+
+  @override
+  String poruVedhaNone(String bride, String groom) {
+    return '$bride, $groom നക്ഷത്രങ്ങൾ വേധജോഡിയല്ല.';
+  }
+
+  @override
+  String poruVedhaPair(String bride, String groom) {
+    return '$bride, $groom നക്ഷത്രങ്ങൾ വേധജോഡിയാണ്.';
+  }
+
+  @override
+  String get poruRajju0 => 'പാദം (കാൽ)';
+
+  @override
+  String get poruRajju1 => 'കടി (അരക്കെട്ട്)';
+
+  @override
+  String get poruRajju2 => 'നാഭി (പൊക്കിൾ)';
+
+  @override
+  String get poruRajju3 => 'കണ്ഠം (കഴുത്ത്)';
+
+  @override
+  String get poruRajju4 => 'ശിരസ്സ് (തല)';
+
+  @override
+  String get poruExceptions => 'ശാസ്ത്രഗ്രന്ഥങ്ങൾ അനുവദിക്കുന്ന അപവാദങ്ങൾ';
+
+  @override
+  String get poruExcLordsFriendly =>
+      'രണ്ട് ചന്ദ്രരാശ്യധിപന്മാരും ഒരേ ഗ്രഹമോ മിത്രങ്ങളോ ആണ്';
+
+  @override
+  String get poruExcStarCountOver14 =>
+      'രാക്ഷസ ഗണത്തിലുള്ള വധുവും, വധുവിന്റെ നക്ഷത്രത്തിൽ നിന്ന് 14-ൽ കൂടുതൽ അകലെ നക്ഷത്രമുള്ള മനുഷ്യ ഗണത്തിലുള്ള വരനും';
+
+  @override
+  String get poruExcSameSign =>
+      'രണ്ട് ചന്ദ്രന്മാരും ഒരേ രാശിയിൽ, വ്യത്യസ്ത നക്ഷത്രങ്ങളിൽ';
+
+  @override
+  String get poruExcNote =>
+      'ഒരു അപവാദം മതിയോ എന്നതിൽ, പ്രത്യേകിച്ച് രജ്ജുവിന്റെ കാര്യത്തിൽ, കുടുംബങ്ങളും ജ്യോതിഷികളും ഭിന്നാഭിപ്രായത്തിലാണ്.';
+
+  @override
+  String get poruNoExceptions =>
+      'സാധാരണ പട്ടികകളിൽ ഇതിന് അപവാദമൊന്നും പറയുന്നില്ല.';
+
+  @override
+  String get poruPapaTitle => 'പാപസാമ്യം (പാപഗ്രഹങ്ങളുടെ സന്തുലനം)';
+
+  @override
+  String get poruPapaIntro =>
+      '1, 2, 4, 7, 8, 12 ഭാവങ്ങളിലുള്ള ചൊവ്വ, ശനി, സൂര്യൻ, രാഹു, കേതു എന്നിവയെ എണ്ണുന്നു: ലഗ്നത്തിൽ നിന്ന് 1 പോയിന്റ്, ചന്ദ്രനിൽ നിന്ന് ½, ശുക്രനിൽ നിന്ന് ¼. പഞ്ചാംഗങ്ങൾ ഇവയെ അല്പം വ്യത്യസ്തമായി കണക്കാക്കുന്നു.';
+
+  @override
+  String poruPapaPoints(String value) {
+    return '$value പോയിന്റ്';
+  }
+
+  @override
+  String get poruPapaBalanced =>
+      'വരന്റെ ആകെ വധുവിന്റേതിന് തുല്യമോ അതിൽ കൂടുതലോ ആണ്; പാരമ്പര്യം ഇതിനെ സന്തുലിതം എന്ന് വിളിക്കുന്നു.';
+
+  @override
+  String get poruPapaUnbalanced =>
+      'വധുവിന്റെ ആകെ വരന്റേതിനെക്കാൾ കൂടുതലാണ്. വരന്റേത് തുല്യമോ കൂടുതലോ ആകുന്നതാണ് പാരമ്പര്യത്തിന് ഇഷ്ടം; ജ്യോതിഷികൾ ഇത് രണ്ട് ജാതകങ്ങളിലെയും മറ്റു കാര്യങ്ങളോടൊപ്പം വിലയിരുത്തുന്നു.';
+
+  @override
+  String get poruPapaNoLagna =>
+      'ഒരു ജനനസമയം ലഭ്യമല്ല, അതിനാൽ രണ്ടുപേർക്കും ലഗ്നം ഒഴിവാക്കി ചന്ദ്രനിൽ നിന്നും ശുക്രനിൽ നിന്നും മാത്രം എണ്ണുന്നു.';
+
+  @override
+  String poruPapaPoint(String planet, String house, String from) {
+    return '$planet: $house-ാം ഭാവം (ആധാരം: $from)';
+  }
+
+  @override
+  String get poruFromLagna => 'ലഗ്നം';
+
+  @override
+  String get poruFromMoon => 'ചന്ദ്രൻ';
+
+  @override
+  String get poruFromVenus => 'ശുക്രൻ';
+
+  @override
+  String get poruSandhiTitle => 'ദശാസന്ധി';
+
+  @override
+  String get poruSandhiIntro =>
+      'അടുത്ത 40 വർഷത്തിൽ നിങ്ങൾ ഇരുവരുടെയും വിംശോത്തരി മഹാദശ മാറ്റങ്ങൾ ഏകദേശം ഒരു വർഷത്തിനുള്ളിൽ അടുത്തടുത്ത് വരുന്നുണ്ടോ എന്ന് പരിശോധിക്കുന്നു.';
+
+  @override
+  String get poruSandhiNone =>
+      'നിങ്ങളുടെ മഹാദശ മാറ്റങ്ങളൊന്നും ഒരു വർഷത്തിനുള്ളിൽ അടുത്തടുത്ത് വരുന്നില്ല.';
+
+  @override
+  String get poruSandhiFound =>
+      'ഈ മാറ്റങ്ങൾ ഒരു വർഷത്തിനുള്ളിൽ അടുത്തടുത്ത് വരുന്നു. ഇങ്ങനെ പങ്കിടുന്ന സന്ധിയെ ഒരുമിച്ച് ആസൂത്രണം ചെയ്യേണ്ട മാറ്റത്തിന്റെ കാലമായി പാരമ്പര്യം കാണുന്നു; ഇത് വിവാഹത്തിന് തടസ്സമല്ല.';
+
+  @override
+  String poruSandhiChange(String name, String from, String to, String date) {
+    return '$name: $from ദശ കഴിഞ്ഞ് $to ദശ, $date';
+  }
+
+  @override
+  String get poruSandhiNext => 'അടുത്ത മഹാദശ മാറ്റം';
+
+  @override
+  String get poruChecksNote =>
+      'ഈ രണ്ട് പരിശോധനകളും പാരമ്പര്യം വിവരിക്കുന്നതുപോലെ, ഈ കണക്കുകൂട്ടൽ അനുസരിച്ച് കാണിക്കുന്നു.';
+
+  @override
+  String get poruDisclaimer =>
+      'പൊരുത്തം ഒരു പാരമ്പര്യ രീതിയാണ്; ഗ്രന്ഥങ്ങൾ വിവരിക്കുന്നതുപോലെ, ഈ കണക്കുകൂട്ടൽ അനുസരിച്ച് ഇവിടെ കാണിക്കുന്നു. കുടുംബങ്ങൾക്കും പഞ്ചാംഗങ്ങൾക്കുമിടയിൽ നിയമങ്ങൾ വ്യത്യാസപ്പെടുന്നു. ഇത് സ്നേഹമോ സ്വഭാവമോ ഒരുമിച്ചുള്ള ഭാവിയോ അളക്കുന്നില്ല.';
+
+  @override
+  String get reportSharePdf => 'PDF പങ്കിടുക';
+
+  @override
+  String get reportMaking => 'റിപ്പോർട്ട് തയ്യാറാകുന്നു…';
+
+  @override
+  String get reportFailed =>
+      'റിപ്പോർട്ട് തയ്യാറാക്കാൻ കഴിഞ്ഞില്ല. ദയവായി വീണ്ടും ശ്രമിക്കുക.';
+
+  @override
+  String get reportKundliTitle => 'ജാതക റിപ്പോർട്ട്';
+
+  @override
+  String get reportChartTitle => 'ജനന ചക്ര റിപ്പോർട്ട്';
+
+  @override
+  String get reportMatchTitle => 'ജാതക പൊരുത്ത റിപ്പോർട്ട്';
+
+  @override
+  String reportMadeOn(String date) {
+    return '$date-ന് തയ്യാറാക്കിയത്';
+  }
+
+  @override
+  String reportPageOf(int page, int total) {
+    return 'പേജ് $page / $total';
+  }
+
+  @override
+  String get reportTagline =>
+      'Drishti ഉപയോഗിച്ച് തയ്യാറാക്കിയത്, സൗജന്യവും ഓപ്പൺ സോഴ്സും';
+
+  @override
+  String reportPair(String first, String second) {
+    return '$first, $second';
+  }
+
+  @override
+  String get reportPrivacy =>
+      'ഈ റിപ്പോർട്ട് ഫോണിൽ തന്നെ തയ്യാറാക്കിയതാണ്. ജനന വിവരങ്ങൾ എവിടേക്കും അയച്ചിട്ടില്ല.';
+
+  @override
+  String get reportColSign => 'രാശി';
+
+  @override
+  String get reportColDegree => 'ഡിഗ്രി';
+
+  @override
+  String get reportColNotes => 'കുറിപ്പ്';
+
+  @override
+  String get reportColFrom => 'മുതൽ';
+
+  @override
+  String get reportColTo => 'വരെ';
+
+  @override
+  String get reportColKoota => 'കൂടം';
+
+  @override
+  String get reportColPoints => 'പോയിന്റുകൾ';
+
+  @override
+  String get reportTotal => 'ആകെ';
+
+  @override
+  String get reportColAspect => 'ദൃഷ്ടി';
+
+  @override
+  String get reportColOrb => 'ഓർബ്';
+
+  @override
+  String get reportMainPeriods => 'ഇപ്പോൾ മുതലുള്ള മഹാദശകൾ';
+
+  @override
+  String reportSubPeriodsOf(String name) {
+    return '$name മഹാദശയിലെ അപഹാരങ്ങൾ';
+  }
+
+  @override
+  String get reportAspectsHeading => 'ചക്രത്തിലെ ദൃഷ്ടികൾ';
+
+  @override
+  String get reportAspectsNote =>
+      'പ്രധാന ദൃഷ്ടികൾ മാത്രം. അനുവദിച്ച ഓർബ്: യോഗത്തിനും എതിർനിലയ്ക്കും 8°, ത്രികോണത്തിനും സ്ക്വയറിനും 7°, സെക്സ്റ്റൈലിന് 5°, സൂര്യനോ ചന്ദ്രനോ ഉണ്ടെങ്കിൽ 2° കൂടുതൽ.';
+
+  @override
+  String get reportAspectConjunction => 'യോഗം';
+
+  @override
+  String get reportAspectSextile => 'സെക്സ്റ്റൈൽ (60°)';
+
+  @override
+  String get reportAspectSquare => 'സ്ക്വയർ (90°)';
+
+  @override
+  String get reportAspectTrine => 'ത്രികോണം (120°)';
+
+  @override
+  String get reportAspectOpposition => 'എതിർനില (180°)';
+
+  @override
+  String get reportHonestTitle =>
+      'ജ്യോതിഷത്തിന് എന്ത് അവകാശപ്പെടാം, എന്ത് പറ്റില്ല';
+
+  @override
+  String get reportHonestBody =>
+      'ഈ റിപ്പോർട്ടിലെ ഗ്രഹസ്ഥാനങ്ങൾ യഥാർത്ഥ ജ്യോതിശാസ്ത്രമാണ്. ഫോണിൽ Swiss Ephemeris ഉപയോഗിച്ചാണ് അവ കണക്കാക്കിയത്, ആർക്കും പ്രസിദ്ധീകരിച്ച എഫെമെറിസുമായി ഒത്തുനോക്കി പരിശോധിക്കാം.\n\nബാക്കിയെല്ലാം (യോഗങ്ങൾ, ദോഷങ്ങൾ, ദശകൾ, പൊരുത്ത പോയിന്റുകൾ, അവയുടെ അർത്ഥം) ഈ കണക്കുകൂട്ടൽ പ്രകാരം ശാസ്ത്രീയ ഗ്രന്ഥങ്ങൾ പറയുന്നതാണ്. സമ്പ്രദായങ്ങളും പഞ്ചാംഗങ്ങളും തമ്മിൽ നിയമങ്ങൾ വ്യത്യാസപ്പെടുന്നു, ശ്രദ്ധയോടെ നടത്തിയ ശാസ്ത്രീയ പരീക്ഷണങ്ങളിൽ ജനന ചക്രം വ്യക്തിത്വം, സംഭവങ്ങൾ, വിവാഹ വിജയം എന്നിവ മുൻകൂട്ടി പറയുന്നതായി കണ്ടെത്തിയിട്ടില്ല.\n\nഈ റിപ്പോർട്ട് ഒരു പരമ്പരാഗത, പ്രതീകാത്മക ഭൂപടമായി വായിക്കുക, വിധിയായി അല്ല. വിവാഹം, ആരോഗ്യം, പണം, ആരുടെയെങ്കിലും ഭാവി എന്നിവയെക്കുറിച്ചുള്ള തീരുമാനങ്ങൾ ഇതിനെ മാത്രം ആശ്രയിച്ച് എടുക്കരുത്.';
+
+  @override
+  String get varshTab => 'വർഷഫലം';
+
+  @override
+  String get varshIntro =>
+      'താജിക വാർഷിക ചക്രം: നിരയന രാശിചക്രത്തിൽ സൂര്യൻ ജനനസമയത്തെ സ്ഥാനത്തേക്ക് തിരിച്ചെത്തുന്ന നിമിഷത്തിന്റെ ചക്രം, തുടർന്നുള്ള ഒരു വർഷത്തേക്ക് വായിക്കുന്നു.';
+
+  @override
+  String varshYear(String n) {
+    return 'ജീവിതത്തിന്റെ $n-ാം വർഷം';
+  }
+
+  @override
+  String varshYearRange(String from, String to) {
+    return '$from മുതൽ $to വരെ';
+  }
+
+  @override
+  String get varshCurrent => 'ഈ വർഷം';
+
+  @override
+  String get varshReturn => 'സൂര്യന്റെ പുനരാഗമനം (സോളാർ റിട്ടേൺ)';
+
+  @override
+  String varshReturnMoment(String date) {
+    return 'സൂര്യൻ ജനനസമയത്തെ സ്ഥാനത്തേക്ക് തിരിച്ചെത്തുന്നത്: $date.';
+  }
+
+  @override
+  String varshPlace(String place) {
+    return 'ഗണിച്ച സ്ഥലം: $place';
+  }
+
+  @override
+  String get varshChangePlace => 'സ്ഥലം മാറ്റുക';
+
+  @override
+  String get varshUseBirthplace => 'ജനനസ്ഥലം ഉപയോഗിക്കുക';
+
+  @override
+  String get varshPlaceNote =>
+      'പാരമ്പര്യങ്ങൾ വ്യത്യസ്തമാണ്: ചിലർ വർഷചക്രം ജനനസ്ഥലത്തിനായി ഗണിക്കുന്നു, മറ്റു ചിലർ ആ വർഷം നിങ്ങൾ താമസിക്കുന്ന സ്ഥലത്തിനായി.';
+
+  @override
+  String get varshChart => 'വർഷചക്രം';
+
+  @override
+  String get varshDay => 'പകൽ പുനരാഗമനം: സൂര്യൻ ചക്രവാളത്തിന് മുകളിലാണ്.';
+
+  @override
+  String get varshNight => 'രാത്രി പുനരാഗമനം: സൂര്യൻ ചക്രവാളത്തിന് താഴെയാണ്.';
+
+  @override
+  String get varshMuntha => 'മുന്ഥ';
+
+  @override
+  String get varshMunthaIntro =>
+      'ജന്മലഗ്നത്തിൽ നിന്ന് ഓരോ വർഷവും ഓരോ രാശി മുന്നോട്ട് നീങ്ങുന്ന ഒരു ബിന്ദു.';
+
+  @override
+  String get varshSign => 'രാശി';
+
+  @override
+  String get varshHouse => 'വർഷലഗ്നത്തിൽ നിന്നുള്ള ഭാവം';
+
+  @override
+  String get varshLord => 'അധിപൻ';
+
+  @override
+  String get varshOffices => 'പഞ്ചാധികാരികൾ (അധികാരസ്ഥാനികൾ)';
+
+  @override
+  String get varshOfficesIntro =>
+      'അഞ്ച് ഗ്രഹങ്ങൾ ഈ വർഷത്തെ അധികാരം വഹിക്കുന്നു; അവയിൽ ഒന്ന് വർഷേശൻ ആകുന്നു.';
+
+  @override
+  String get varshOfficeJanma => 'ജന്മലഗ്നാധിപൻ';
+
+  @override
+  String get varshOfficeVarsha => 'വർഷലഗ്നാധിപൻ';
+
+  @override
+  String get varshOfficeMuntha => 'മുന്ഥാധിപൻ';
+
+  @override
+  String get varshOfficeTriRashi => 'ത്രിരാശ്യധിപൻ';
+
+  @override
+  String get varshOfficeDinaRatriDay =>
+      'സൂര്യൻ നിൽക്കുന്ന രാശിയുടെ അധിപൻ (പകൽ പുനരാഗമനം)';
+
+  @override
+  String get varshOfficeDinaRatriNight =>
+      'ചന്ദ്രൻ നിൽക്കുന്ന രാശിയുടെ അധിപൻ (രാത്രി പുനരാഗമനം)';
+
+  @override
+  String get varshAspectsLagna => 'വർഷലഗ്നത്തെ ദൃഷ്ടി ചെയ്യുന്നു';
+
+  @override
+  String get varshNoAspectLagna => 'വർഷലഗ്നത്തിൽ ദൃഷ്ടിയില്ല';
+
+  @override
+  String varshStrength(String value) {
+    return 'ബലം 20-ൽ $value';
+  }
+
+  @override
+  String get varshYearLord => 'വർഷാധിപൻ (വർഷേശൻ)';
+
+  @override
+  String get varshYearLordRule =>
+      'സാധാരണ താജിക നിയമമനുസരിച്ച് തിരഞ്ഞെടുത്തത്: വർഷലഗ്നത്തെ ദൃഷ്ടി ചെയ്യുന്ന അധികാരികളിൽ (പഞ്ചവർഗീയ ബലമനുസരിച്ച്) ഏറ്റവും ബലവാൻ.';
+
+  @override
+  String get varshYearLordFallback =>
+      'അഞ്ചിൽ ഒന്നും വർഷലഗ്നത്തെ ദൃഷ്ടി ചെയ്യുന്നില്ല, അതിനാൽ അവയിൽ ഏറ്റവും ബലവാനെ എടുക്കുന്നു. ഇവിടെ ഗ്രന്ഥങ്ങൾ വ്യത്യസ്തമാണ്: ചിലർ മുന്ഥാധിപനെ എടുക്കുന്നു, അല്ലെങ്കിൽ കൂടുതൽ നിയമങ്ങൾ പ്രയോഗിക്കുന്നു.';
+
+  @override
+  String get varshYearLordNote =>
+      'വർഷേശനെക്കുറിച്ച് പാരമ്പര്യങ്ങൾ വ്യത്യസ്തമാണ്: ചിലർ ശത്രുദൃഷ്ടിയെക്കാൾ മിത്രദൃഷ്ടിക്ക് മുൻഗണന നൽകുന്നു, ചിലർ ചന്ദ്രനെ ഒരിക്കലും വർഷേശനാക്കുന്നില്ല, ബലം കണക്കാക്കുന്ന രീതിയിലും ചെറിയ വ്യത്യാസങ്ങളുണ്ട്.';
+
+  @override
+  String get varshMudda => 'മുദ്ദാ ദശ';
+
+  @override
+  String get varshMuddaIntro =>
+      'വിംശോത്തരി ദശ ഈ ഒരു വർഷത്തിലേക്ക് ചുരുക്കിയത്: 120 വർഷത്തിൽ ഓരോ ഗ്രഹത്തിനുമുള്ള പങ്ക് ഈ വർഷത്തിലെ അതിന്റെ പങ്കാകുന്നു. ആദ്യ കാലയളവ് നിങ്ങളുടെ ജന്മനക്ഷത്രത്തിൽ നിന്നുള്ള ദശാശിഷ്ടം നിലനിർത്തുന്നു.';
+
+  @override
+  String get varshNow => 'ഇപ്പോൾ';
+
+  @override
+  String get varshAspects => 'താജിക ദൃഷ്ടികൾ';
+
+  @override
+  String get varshAspectsIntro =>
+      'ഏഴ് ഗ്രഹങ്ങൾക്കിടയിൽ അവയുടെ ചേർന്ന ദീപ്താംശത്തിനുള്ളിലുള്ള ദൃഷ്ടികൾ. അടുത്തുവരുന്ന ദൃഷ്ടി (ഇത്ഥശാലം) കാര്യങ്ങൾ ഒത്തുവരുന്നതായും അകന്നുപോകുന്നത് (ഈശരാഫം) കാര്യങ്ങൾ കടന്നുപോകുന്നതായും വായിക്കുന്നു.';
+
+  @override
+  String get varshApplying => 'ഇത്ഥശാലം (അടുത്തുവരുന്നത്)';
+
+  @override
+  String get varshSeparating => 'ഈശരാഫം (അകന്നുപോകുന്നത്)';
+
+  @override
+  String get varshAngle0 => 'യുതി';
+
+  @override
+  String get varshAngle60 => 'ഷഡ്ഭാഗ ദൃഷ്ടി (മിത്ര)';
+
+  @override
+  String get varshAngle90 => 'കേന്ദ്ര ദൃഷ്ടി (ശത്രു)';
+
+  @override
+  String get varshAngle120 => 'ത്രികോണ ദൃഷ്ടി (മിത്ര)';
+
+  @override
+  String get varshAngle180 => 'സമസപ്തമ ദൃഷ്ടി (ശത്രു)';
+
+  @override
+  String varshOrb(String value) {
+    return 'കൃത്യതയിൽ നിന്ന് $value°';
+  }
+
+  @override
+  String get varshNoAspects =>
+      'ഈ വർഷം ദീപ്താംശത്തിനുള്ളിൽ താജിക ദൃഷ്ടികളൊന്നുമില്ല.';
+
+  @override
+  String get varshNote =>
+      'വർഷഫലം ബി.വി. രാമൻ അവതരിപ്പിച്ച താജിക നീലകണ്ഠിയെ പിന്തുടരുന്നു. നിരയന പുനരാഗമനം നിങ്ങളുടെ അയനാംശ ക്രമീകരണം ഉപയോഗിക്കുന്നു. ഈ കണക്കുകൂട്ടൽ അനുസരിച്ച് കാണിക്കുന്നത്: പാരമ്പര്യം എന്ത് പറയുന്നു എന്നാണ് ഇത് വിവരിക്കുന്നത്, എന്ത് സംഭവിക്കുമെന്നല്ല.';
+
+  @override
+  String get babyNamesTitle => 'കുഞ്ഞിന് പേരുകൾ';
+
+  @override
+  String get babyNamesSubtitle =>
+      'ജന്മനക്ഷത്രത്തിൽ നിന്നുള്ള പരമ്പരാഗത ആദ്യാക്ഷരം, പേരുകളുടെ നിർദേശങ്ങളോടൊപ്പം';
+
+  @override
+  String get babyNamesIntro =>
+      '27 നക്ഷത്രങ്ങളുടെ ഓരോ പാദത്തിനും (നാലിലൊന്ന്) പാരമ്പര്യം ഒരു അക്ഷരം നൽകുന്നു. ജനനസമയത്ത് ചന്ദ്രൻ നിന്ന പാദത്തിന്റെ അക്ഷരത്തിൽ തുടങ്ങുന്ന പേര് കുഞ്ഞിന് യോജിക്കുമെന്നാണ് വിശ്വാസം.';
+
+  @override
+  String get babyNamesFromProfile => 'ഒരു പ്രൊഫൈലിൽ നിന്ന്';
+
+  @override
+  String get babyNamesByHand => 'സ്വയം തിരഞ്ഞെടുക്കുക';
+
+  @override
+  String get babyNamesPerson => 'കുഞ്ഞിന്റെ പ്രൊഫൈൽ';
+
+  @override
+  String get babyNamesNakshatra => 'നക്ഷത്രം';
+
+  @override
+  String get babyNamesPada => 'പാദം';
+
+  @override
+  String babyNamesMoonIn(String nakshatra, int pada) {
+    return 'ചന്ദ്രൻ $nakshatra നക്ഷത്രത്തിൽ, പാദം $pada';
+  }
+
+  @override
+  String get babyNamesSyllable => 'ആദ്യാക്ഷരം';
+
+  @override
+  String get babyNamesApproxNote =>
+      'ജനനസമയം ഇല്ലാത്തതിനാൽ ചന്ദ്രന്റെ സ്ഥാനം ഏകദേശമാണ്, അതിനാൽ പാദം വ്യത്യാസപ്പെടാം. പഞ്ചാംഗത്തിൽ നിന്ന് നക്ഷത്രവും പാദവും അറിയാമെങ്കിൽ അവ സ്വയം തിരഞ്ഞെടുക്കുക.';
+
+  @override
+  String get babyNamesIdeas => 'പേരുകളുടെ നിർദേശങ്ങൾ';
+
+  @override
+  String get babyNamesFilterAll => 'എല്ലാം';
+
+  @override
+  String get babyNamesFilterBoy => 'ആൺകുട്ടികളുടെ പേരുകൾ';
+
+  @override
+  String get babyNamesFilterGirl => 'പെൺകുട്ടികളുടെ പേരുകൾ';
+
+  @override
+  String get babyNamesFilterNote =>
+      'പേരുകൾ സാധാരണ എങ്ങനെ ഉപയോഗിക്കുന്നു എന്നതനുസരിച്ച് പട്ടിക ചുരുക്കുക മാത്രമാണ് ഈ ഫിൽട്ടർ ചെയ്യുന്നത്. ഇവിടെയുള്ള ഒന്നും ഒരു ജാതകത്തിൽ നിന്ന് കണക്കാക്കുന്നതല്ല.';
+
+  @override
+  String get babyNamesTagBoy => 'ആൺ';
+
+  @override
+  String get babyNamesTagGirl => 'പെൺ';
+
+  @override
+  String get babyNamesTagBoth => 'ഇരുവർക്കും';
+
+  @override
+  String babyNamesNearest(String syllable) {
+    return 'കൃത്യമായി ഈ ശബ്ദത്തിൽ തുടങ്ങുന്ന അറിയപ്പെടുന്ന പേരുകൾ കുറവാണ്. പല കുടുംബങ്ങളും ഏറ്റവും അടുത്ത ശബ്ദമായ $syllable ഉപയോഗിക്കുന്നു:';
+  }
+
+  @override
+  String get babyNamesNone =>
+      'ഈ ശബ്ദത്തിൽ തുടങ്ങുന്ന അറിയപ്പെടുന്ന പേരുകൾ കുറവാണ്, അല്ലെങ്കിൽ ഇല്ല. കുടുംബങ്ങൾ പലപ്പോഴും അതേ നക്ഷത്രത്തിന്റെ മറ്റൊരു പാദത്തിന്റെ അക്ഷരം തിരഞ്ഞെടുക്കുന്നു.';
+
+  @override
+  String get babyNamesNoneFiltered =>
+      'ഈ പട്ടികയിൽ ഫിൽട്ടറുമായി യോജിക്കുന്ന പേരുകളൊന്നുമില്ല.';
+
+  @override
+  String get babyNamesOtherPadas => 'മറ്റ് പാദങ്ങളുടെ അക്ഷരങ്ങൾ';
+
+  @override
+  String get babyNamesTradition =>
+      'പേരിടാനുള്ള അക്ഷരം ഒരു പാരമ്പര്യമാണ്, നിയമമല്ല. നിങ്ങൾക്ക് ഇഷ്ടപ്പെട്ട ഏത് പേരും നല്ല പേരാണ്.';
+
+  @override
+  String get babyNamesVowelNote =>
+      'പതിവുപോലെ, ഹ്രസ്വവും ദീർഘവുമായ സ്വരങ്ങൾ (ഇ, ഈ പോലെ), എ, ഐ എന്നിവയും ഒ, ഔ എന്നിവയും ഒന്നായി കണക്കാക്കുന്നു.';
+
+  @override
+  String get babyNamesAdultsOnly => 'ഈ ടൂൾ മുതിർന്നവർക്ക് മാത്രമാണ്.';
+
+  @override
+  String get learnTitle => 'ജ്യോതിഷം പഠിക്കാം';
+
+  @override
+  String get learnSubtitle => 'ദിവസവും ഒരു പാഠവും പദങ്ങളുടെ ഒരു നിഘണ്ടുവും';
+
+  @override
+  String get learnIntro =>
+      'ജ്യോതിഷം എങ്ങനെ പ്രവർത്തിക്കുന്നു എന്നതിനെക്കുറിച്ചുള്ള ചെറിയ പാഠങ്ങൾ; ഓരോന്നും നിങ്ങൾക്ക് പരിശോധിക്കാവുന്ന ജ്യോതിശാസ്ത്രത്തെ പാരമ്പര്യത്തിൽ നിന്ന് വേർതിരിച്ചു കാണിക്കുന്നു.';
+
+  @override
+  String get learnTabToday => 'ഇന്ന്';
+
+  @override
+  String get learnTabLessons => 'പാഠങ്ങൾ';
+
+  @override
+  String get learnTabGlossary => 'നിഘണ്ടു';
+
+  @override
+  String get learnLessonOfDay => 'ഇന്നത്തെ പാഠം';
+
+  @override
+  String learnProgress(int done, int total) {
+    return '$total പാഠങ്ങളിൽ $done എണ്ണം പൂർത്തിയായി';
+  }
+
+  @override
+  String learnLessonN(int n) {
+    return 'പാഠം $n';
+  }
+
+  @override
+  String get learnMarkDone => 'പൂർത്തിയായി എന്ന് അടയാളപ്പെടുത്തുക';
+
+  @override
+  String get learnMarkNotDone => 'പൂർത്തിയായിട്ടില്ല എന്ന് അടയാളപ്പെടുത്തുക';
+
+  @override
+  String get learnDone => 'പൂർത്തിയായി';
+
+  @override
+  String get learnNext => 'അടുത്ത പാഠം';
+
+  @override
+  String get learnRead => 'വായിക്കുക';
+
+  @override
+  String get learnBrowseAll => 'എല്ലാ പാഠങ്ങളും കാണുക';
+
+  @override
+  String get learnBeginner => 'തുടക്കക്കാർക്ക്';
+
+  @override
+  String get learnIntermediate => 'ഇടത്തരം';
+
+  @override
+  String get learnFromFeed => 'പുതിയ പാഠങ്ങൾ';
+
+  @override
+  String get learnSearchHint => 'പദങ്ങൾ തിരയുക';
+
+  @override
+  String get learnNoResults =>
+      'നിങ്ങളുടെ തിരയലുമായി പൊരുത്തപ്പെടുന്ന പദങ്ങളൊന്നുമില്ല.';
+
+  @override
+  String get learnAstronomyTradition => 'ജ്യോതിശാസ്ത്രവും പാരമ്പര്യവും';
+
+  @override
+  String get skyNowTitle => 'ഇപ്പോഴത്തെ ആകാശം';
+
+  @override
+  String get skyNowSubtitle =>
+      'ചന്ദ്രന്റെ ഘട്ടം, വോയ്ഡ്-ഓഫ്-കോഴ്സ് ചന്ദ്രൻ, വക്ര ഗ്രഹങ്ങൾ';
+
+  @override
+  String get skyTodayTitle => 'ഇന്നത്തെ ആകാശം';
+
+  @override
+  String get skyPhaseNew => 'അമാവാസി';
+
+  @override
+  String get skyPhaseWaxingCrescent => 'വളരുന്ന ചന്ദ്രക്കല';
+
+  @override
+  String get skyPhaseFirstQuarter => 'ഒന്നാം പാദം';
+
+  @override
+  String get skyPhaseWaxingGibbous => 'വളരുന്ന ഉരുണ്ട ചന്ദ്രൻ';
+
+  @override
+  String get skyPhaseFull => 'പൗർണമി';
+
+  @override
+  String get skyPhaseWaningGibbous => 'ക്ഷയിക്കുന്ന ഉരുണ്ട ചന്ദ്രൻ';
+
+  @override
+  String get skyPhaseLastQuarter => 'അവസാന പാദം';
+
+  @override
+  String get skyPhaseWaningCrescent => 'ക്ഷയിക്കുന്ന ചന്ദ്രക്കല';
+
+  @override
+  String get skyMoonPhase => 'ചന്ദ്രന്റെ ഘട്ടം';
+
+  @override
+  String skyLit(String percent) {
+    return '$percent% പ്രകാശിതം';
+  }
+
+  @override
+  String get skyNextPhases => 'അടുത്ത ഘട്ടങ്ങൾ';
+
+  @override
+  String skyMoonInSign(String sign) {
+    return 'ചന്ദ്രൻ $sign രാശിയിൽ';
+  }
+
+  @override
+  String skyMoonEnters(String sign, String time) {
+    return '$sign രാശിയിൽ പ്രവേശം: $time';
+  }
+
+  @override
+  String get skyZodiacSidereal => 'നിരയന രാശികൾ (വൈദിക)';
+
+  @override
+  String get skyZodiacTropical => 'സായന രാശികൾ (പാശ്ചാത്യ)';
+
+  @override
+  String get skyVoidTitle => 'വോയ്ഡ്-ഓഫ്-കോഴ്സ് ചന്ദ്രൻ (പാശ്ചാത്യ)';
+
+  @override
+  String skyVoidNow(String time) {
+    return 'ഇപ്പോൾ വോയ്ഡ്, $time വരെ';
+  }
+
+  @override
+  String skyVoidNext(String start, String end) {
+    return 'അടുത്ത വോയ്ഡ്: $start – $end';
+  }
+
+  @override
+  String skyVoidLastAspect(String aspect, String planet) {
+    return 'അവസാന ദൃഷ്ടി: ചന്ദ്രൻ–$planet $aspect';
+  }
+
+  @override
+  String get skyVoidWholeSign =>
+      'ഈ രാശിയിൽ ചന്ദ്രൻ ഒരു പ്രധാന ദൃഷ്ടിയും ചെയ്യുന്നില്ല, അതിനാൽ രാശി മുഴുവൻ വോയ്ഡ് ആണ്.';
+
+  @override
+  String get skyVoidExplain =>
+      'ഇത് പാശ്ചാത്യ ജ്യോതിഷത്തിലെ ആശയമാണ്: സൂര്യൻ, ബുധൻ, ശുക്രൻ, ചൊവ്വ, വ്യാഴം അല്ലെങ്കിൽ ശനി എന്നിവയുമായുള്ള ചന്ദ്രന്റെ അവസാന പ്രധാന ദൃഷ്ടി (യുതി, ഷഷ്ഠാംശം, കേന്ദ്രം, ത്രികോണം അല്ലെങ്കിൽ പ്രതിയുതി) മുതൽ രാശി മാറുന്നതുവരെയുള്ള സമയം. പല പാശ്ചാത്യ ജ്യോതിഷികളും ഈ സമയത്ത് പുതിയ കാര്യങ്ങൾ തുടങ്ങാറില്ല. വൈദിക ജ്യോതിഷം ഇത് ഉപയോഗിക്കുന്നില്ല.';
+
+  @override
+  String get skyAspectConjunction => 'യുതി (0°)';
+
+  @override
+  String get skyAspectSextile => 'ഷഷ്ഠാംശം (60°)';
+
+  @override
+  String get skyAspectSquare => 'കേന്ദ്രം (90°)';
+
+  @override
+  String get skyAspectTrine => 'ത്രികോണം (120°)';
+
+  @override
+  String get skyAspectOpposition => 'പ്രതിയുതി (180°)';
+
+  @override
+  String get skyRetroTitle => 'ഇപ്പോൾ വക്രം';
+
+  @override
+  String get skyRetroNone => 'ഇപ്പോൾ ഒരു ഗ്രഹവും വക്രത്തിലല്ല.';
+
+  @override
+  String skyRetroSince(String date) {
+    return 'വക്രം തുടങ്ങിയത്: $date';
+  }
+
+  @override
+  String skyRetroUntil(String date) {
+    return 'നേർഗതി ആകുന്നത്: $date';
+  }
+
+  @override
+  String get skyUpcomingTitle => 'അടുത്ത 30 ദിവസം';
+
+  @override
+  String get skyUpcomingNone =>
+      'അടുത്ത 30 ദിവസത്തിൽ സ്തംഭനമോ രാശിമാറ്റമോ ഇല്ല.';
+
+  @override
+  String skyEventIngress(String planet, String sign) {
+    return '$planet $sign രാശിയിൽ പ്രവേശിക്കുന്നു';
+  }
+
+  @override
+  String skyEventRetro(String planet, String sign) {
+    return '$planet വക്രം ($sign)';
+  }
+
+  @override
+  String skyEventDirect(String planet, String sign) {
+    return '$planet നേർഗതി ($sign)';
+  }
+
+  @override
+  String skyTimesFor(String place) {
+    return '$place സമയം';
+  }
+
+  @override
+  String skyRetroList(String planets) {
+    return 'വക്രം: $planets';
+  }
+
+  @override
+  String get skyNoRetroShort => 'ഒരു ഗ്രഹവും വക്രത്തിലല്ല';
+
+  @override
+  String get skyNote =>
+      'ഘട്ടങ്ങളുടെ സമയം ഭൂമിയിൽ എല്ലായിടത്തും ഒരേ നിമിഷമാണ്; രാശികൾ ക്രമീകരണങ്ങളിൽ നിങ്ങൾ തിരഞ്ഞെടുത്ത രീതി അനുസരിച്ചാണ്.';
+
+  @override
+  String get skyRetroExplain =>
+      'ഭൂമി ഒരു ഗ്രഹത്തെ മറികടക്കുമ്പോൾ (അല്ലെങ്കിൽ അത് ഭൂമിയെ), നക്ഷത്രങ്ങളുടെ പശ്ചാത്തലത്തിൽ അത് പിന്നോട്ട് നീങ്ങുന്നതായി തോന്നും. സ്തംഭനം എന്നാൽ അത് നിന്നതായി തോന്നുന്ന ദിവസം.';
+
+  @override
+  String widgetTimingsTitle(String place) {
+    return 'ചോഘഡിയ · $place';
+  }
+
+  @override
+  String get widgetTimingsGood => 'ശുഭം';
+
+  @override
+  String get widgetTimingsAvoid => 'ഒഴിവാക്കുക';
+
+  @override
+  String widgetTimingsUntil(String time) {
+    return '$time വരെ';
+  }
+
+  @override
+  String widgetTimingsNextIn(String name) {
+    return 'അടുത്ത $name തുടങ്ങാൻ';
+  }
+
+  @override
+  String get widgetRahuStartsIn => 'രാഹുകാലം തുടങ്ങാൻ';
+
+  @override
+  String get widgetRahuEndsIn => 'രാഹുകാലം തീരാൻ';
+
+  @override
+  String get possLifeSituation => 'ജീവിത സാഹചര്യം';
+
+  @override
+  String get possLifeSituationInfo =>
+      'ഐച്ഛികം. അപ്പോൾ ഫലങ്ങൾ നിങ്ങൾക്ക് ചേരുന്ന ഉപദേശങ്ങൾ മാത്രം കാണിക്കും. ഈ ഫോണിൽ മാത്രം സൂക്ഷിക്കുന്നു, ആരുമായും പങ്കിടില്ല.';
+
+  @override
+  String get possRelationship => 'ബന്ധം';
+
+  @override
+  String get possWork => 'ജോലി';
+
+  @override
+  String get possMarried => 'വിവാഹിതർ';
+
+  @override
+  String get possPartnered => 'പ്രണയബന്ധത്തിൽ';
+
+  @override
+  String get possSingle => 'സിംഗിൾ';
+
+  @override
+  String get possUnmarried => 'അവിവാഹിതർ';
+
+  @override
+  String get possJob => 'ഉദ്യോഗം';
+
+  @override
+  String get possBusiness => 'ബിസിനസ്';
+
+  @override
+  String get possStudent => 'വിദ്യാർത്ഥി';
+
+  @override
+  String get possHomemaker => 'വീട്ടുകാര്യം നോക്കുന്നു';
+
+  @override
+  String get possRetired => 'വിരമിച്ചു';
+
+  @override
+  String get possSeeking => 'ജോലി തേടുന്നു';
+
+  @override
+  String get possHome => 'വീട്ടുകാര്യം നോക്കുന്നവർ അല്ലെങ്കിൽ വിരമിച്ചവർ';
+
+  @override
+  String get possTitle => 'ഇതിന്റെ അർത്ഥം എന്താകാം';
+
+  @override
+  String get possBeCareful => 'ശ്രദ്ധിക്കുക';
+
+  @override
+  String get possSetSituation =>
+      'നിങ്ങൾക്ക് ചേരുന്നവ മാത്രം കാണാൻ നിങ്ങളുടെ സാഹചര്യം തിരഞ്ഞെടുക്കുക';
+
+  @override
+  String get possChangeSituation => 'സാഹചര്യം മാറ്റുക';
+
+  @override
+  String get possDone => 'പൂർത്തിയായി';
+
+  @override
+  String get possWhatThisMeans => 'നിങ്ങൾക്ക് ഇതിന്റെ അർത്ഥം';
+
+  @override
+  String get possNote =>
+      'പാരമ്പര്യ അർത്ഥങ്ങളാണ്, ഉറപ്പുകളല്ല. നിങ്ങളുടെ സ്വന്തം തീരുമാനങ്ങളാണ് കൂടുതൽ പ്രധാനം.';
+
+  @override
+  String possDashaTitle(String planet) {
+    return '$planet ദശ';
+  }
 }

@@ -12,6 +12,13 @@ import '../../ui/widgets/common.dart';
 import '../../ui/widgets/option_picker.dart';
 
 /// Languages offered at launch, with their own-script names.
+/// The phone's own language when the app has it, else English. This is the
+/// "Recommended" language; it does not follow the language chosen in the app.
+String phoneLanguage(BuildContext context) {
+  final code = View.of(context).platformDispatcher.locale.languageCode;
+  return appLanguages.any((e) => e.$1 == code) ? code : 'en';
+}
+
 const appLanguages = [
   ('en', 'English'),
   ('hi', 'हिन्दी'),
@@ -77,6 +84,7 @@ class _OnboardingScreenState extends ConsumerState<OnboardingScreen> {
     final settings = ref.watch(settingsProvider);
     final notifier = ref.read(settingsProvider.notifier);
     final deviceLang = Localizations.localeOf(context).languageCode;
+    final phoneLang = phoneLanguage(context);
     final theme = Theme.of(context);
 
     return Scaffold(
@@ -119,7 +127,7 @@ class _OnboardingScreenState extends ConsumerState<OnboardingScreen> {
                         const SizedBox(height: 8),
                         for (final (code, name) in appLanguages)
                           OptionCard<String>(
-                            option: PickOption(value: code, label: name, recommended: code == deviceLang),
+                            option: PickOption(value: code, label: name, recommended: code == phoneLang),
                             selected: (settings.localeCode ?? deviceLang) == code,
                             onTap: () {
                               notifier.update(

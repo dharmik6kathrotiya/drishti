@@ -1,4 +1,12 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
+    <!-- Home-screen widget picker texts (shown in the phone's language). -->
     <string name="widget_description">Today\'s Panchang and your daily reading</string>
+    <string name="timings_widget_label">Drishti · Timings</string>
+    <string name="timings_widget_description">Current choghadiya, the next one and Rahu Kaal, with live countdowns</string>
+    <string name="timings_preview_title">Choghadiya · New Delhi</string>
+    <string name="timings_preview_now">Amrit</string>
+    <string name="timings_preview_good">Good</string>
+    <string name="timings_preview_next">Next: Kaal in 1:12:05</string>
+    <string name="timings_preview_rahu">Rahu Kaal starts in 3:40:10</string>
 </resources>

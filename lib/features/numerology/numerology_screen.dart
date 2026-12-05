@@ -8,6 +8,7 @@ import '../../core/astro/numerology.dart';
 import '../../core/astro/numerology_texts.dart';
 import '../../core/i18n/engine_texts.dart';
 import '../../l10n/app_localizations.dart';
+import '../../ui/widgets/profile_switcher.dart';
 import '../../ui/format.dart';
 import '../../ui/widgets/common.dart';
 import 'numerology_widgets.dart';
@@ -41,6 +42,14 @@ class _NumerologyScreenState extends ConsumerState<NumerologyScreen> {
 
   @override
   Widget build(BuildContext context) {
+    // Switching profile fills in that person's name and birth date.
+    ref.listen(activeProfileProvider, (before, p) {
+      if (p == null || p.id == before?.id) return;
+      setState(() {
+        _name.text = p.name;
+        _date = p.birthDate;
+      });
+    });
     final l = AppLocalizations.of(context);
     final theme = Theme.of(context);
     final name = _name.text.trim();
@@ -56,7 +65,10 @@ class _NumerologyScreenState extends ConsumerState<NumerologyScreen> {
       child: Scaffold(
         appBar: AppBar(
           title: Text(l.numerology),
-          actions: const [ToolInfoButton(toolId: 'numerology')],
+          actions: const [
+            ProfileSwitcherButton(),
+            ToolInfoButton(toolId: 'numerology'),
+          ],
         ),
         body: ListView(
           padding: const EdgeInsets.all(16),

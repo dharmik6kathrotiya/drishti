@@ -1,5 +1,3 @@
-import '../../ui/widgets/reward_gate.dart';
-
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:go_router/go_router.dart';
@@ -9,6 +7,7 @@ import '../../core/models/profile.dart';
 import '../../l10n/app_localizations.dart';
 import '../../ui/format.dart';
 import '../../ui/widgets/common.dart';
+import '../../ui/widgets/profile_switcher.dart';
 import '../../ui/widgets/tool_info_button.dart';
 
 /// Kundli tab: all profiles ("IDs") the user has created.
@@ -70,26 +69,25 @@ class _ProfileCard extends ConsumerWidget {
     final l = AppLocalizations.of(context);
     final theme = Theme.of(context);
     final summary = Fmt.birthSummary(profile);
+    final shape = theme.cardTheme.shape;
     return Card(
       clipBehavior: Clip.antiAlias,
+      // The selected profile is outlined.
+      shape: active && shape is RoundedRectangleBorder
+          ? shape.copyWith(side: BorderSide(color: theme.colorScheme.primary, width: 1.5))
+          : null,
       child: InkWell(
-        // Another person's chart: offer a rewarded ad first (your own is free).
+        // Selects this person (the rest of the app follows), then opens the
+        // chart. Someone else: the rewarded ad is offered first.
         onTap: () async {
-          if (!active && !await watchAdToContinue(context)) return;
+          if (!await selectProfile(context, ref, profile)) return;
           if (context.mounted) context.push('/chart/${profile.id}');
         },
         child: Padding(
           padding: const EdgeInsets.fromLTRB(16, 12, 4, 12),
           child: Row(
             children: [
-              CircleAvatar(
-                radius: 24,
-                backgroundColor: theme.colorScheme.primary.withValues(alpha: 0.15),
-                child: Text(
-                  profile.name.isEmpty ? '?' : profile.name.characters.first.toUpperCase(),
-                  style: theme.textTheme.titleLarge?.copyWith(color: theme.colorScheme.primary),
-                ),
-              ),
+              ProfileAvatar(profile: profile, radius: 24),
               const SizedBox(width: 14),
               Expanded(
                 child: Column(
@@ -120,12 +118,16 @@ class _ProfileCard extends ConsumerWidget {
                   ],
                 ),
               ),
-              if (active) Icon(Icons.star, color: theme.colorScheme.primary, size: 20),
+              if (active)
+                Tooltip(
+                  message: l.selectedProfile,
+                  child: Icon(Icons.check_circle, color: theme.colorScheme.primary, size: 22),
+                ),
               PopupMenuButton<String>(
                 onSelected: (v) {
                   switch (v) {
                     case 'active':
-                      ref.read(settingsProvider.notifier).update((s) => s.copyWith(activeProfileId: () => profile.id));
+                      selectProfile(context, ref, profile);
                     case 'edit':
                       context.push('/profile/${profile.id}/edit');
                     case 'share':
@@ -133,7 +135,7 @@ class _ProfileCard extends ConsumerWidget {
                   }
                 },
                 itemBuilder: (_) => [
-                  if (!active) PopupMenuItem(value: 'active', child: Text(l.showOnToday)),
+                  if (!active) PopupMenuItem(value: 'active', child: Text(l.selectProfile)),
                   PopupMenuItem(value: 'edit', child: Text(l.edit)),
                   PopupMenuItem(value: 'share', child: Text(l.share)),
                 ],

@@ -5,10 +5,15 @@ import '../core/astro/chart.dart';
 import '../core/models/profile.dart';
 import '../features/advanced/advanced_feature.dart' as advanced;
 import '../features/ai/ai_feature.dart' as ai;
+import '../features/baby_names/baby_names_feature.dart' as baby_names;
 import '../features/children/children_feature.dart' as children;
 import '../features/festivals/festivals_feature.dart' as festivals;
+import '../features/learn/learn_feature.dart' as learn;
 import '../features/rectification/rectification_feature.dart' as rectification;
 import '../features/remedies/remedies_feature.dart' as remedies;
+import '../features/reports/reports_feature.dart' as reports;
+import '../features/sky/sky_feature.dart' as sky;
+import '../features/varshphal/varshphal_feature.dart' as varshphal;
 import '../features/wellness/wellness_feature.dart' as wellness;
 import '../l10n/app_localizations.dart';
 
@@ -52,6 +57,11 @@ class FeatureRegistry {
     ...ai.routes,
     ...rectification.routes,
     ...children.routes,
+    ...sky.routes,
+    ...varshphal.routes,
+    ...reports.routes,
+    ...baby_names.routes,
+    ...learn.routes,
   ];
 
   static List<MoreEntry> get moreEntries => [
@@ -62,7 +72,21 @@ class FeatureRegistry {
     ...ai.moreEntries,
     ...rectification.moreEntries,
     ...children.moreEntries,
+    ...sky.moreEntries,
+    ...varshphal.moreEntries,
+    ...reports.moreEntries,
+    ...baby_names.moreEntries,
+    ...learn.moreEntries,
   ];
 
-  static List<ChartTabBuilder> get chartTabs => [...advanced.chartTabs, ...ai.chartTabs, ...rectification.chartTabs];
+  static List<ChartTabBuilder> get chartTabs => [
+    ...advanced.chartTabs,
+    ...ai.chartTabs,
+    ...rectification.chartTabs,
+    ...varshphal.chartTabs,
+    ...reports.chartTabs,
+    ...sky.chartTabs,
+    ...baby_names.chartTabs,
+    ...learn.chartTabs,
+  ];
 }

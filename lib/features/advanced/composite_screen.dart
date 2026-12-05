@@ -24,7 +24,11 @@ class CompositeScreen extends ConsumerStatefulWidget {
 }
 
 class _CompositeScreenState extends ConsumerState<CompositeScreen> {
-  String? _a;
+  /// The first person starts as the selected profile.
+  late String? _a = () {
+    final p = ref.read(activeProfileProvider);
+    return p != null && p.hasDate ? p.id : null;
+  }();
   String? _b;
 
   @override

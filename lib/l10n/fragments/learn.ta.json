@@ -1,0 +1,23 @@
+{
+  "learnTitle": "ஜோதிடம் கற்போம்",
+  "learnSubtitle": "நாளுக்கு ஒரு பாடமும் சொற்களஞ்சியமும்",
+  "learnIntro": "ஜோதிடம் எப்படிச் செயல்படுகிறது என்பது பற்றிய சிறு பாடங்கள்; ஒவ்வொன்றும் நீங்கள் சரிபார்க்கக்கூடிய வானியலை மரபிலிருந்து பிரித்துக் காட்டுகிறது.",
+  "learnTabToday": "இன்று",
+  "learnTabLessons": "பாடங்கள்",
+  "learnTabGlossary": "சொற்களஞ்சியம்",
+  "learnLessonOfDay": "இன்றைய பாடம்",
+  "learnProgress": "{total} பாடங்களில் {done} முடிந்தன",
+  "learnLessonN": "பாடம் {n}",
+  "learnMarkDone": "முடிந்ததாகக் குறி",
+  "learnMarkNotDone": "முடியவில்லை எனக் குறி",
+  "learnDone": "முடிந்தது",
+  "learnNext": "அடுத்த பாடம்",
+  "learnRead": "படி",
+  "learnBrowseAll": "எல்லாப் பாடங்களையும் பார்",
+  "learnBeginner": "தொடக்க நிலை",
+  "learnIntermediate": "இடைநிலை",
+  "learnFromFeed": "புதிய பாடங்கள்",
+  "learnSearchHint": "சொற்களைத் தேடுங்கள்",
+  "learnNoResults": "உங்கள் தேடலுக்குப் பொருந்தும் சொற்கள் இல்லை.",
+  "learnAstronomyTradition": "வானியலும் மரபும்"
+}

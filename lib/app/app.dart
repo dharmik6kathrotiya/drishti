@@ -3,6 +3,7 @@ import 'package:flutter_localizations/flutter_localizations.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:intl/intl.dart';
 
+import '../core/services/store_service.dart';
 import '../l10n/app_localizations.dart';
 import '../ui/theme/app_themes.dart';
 import 'background_refresh.dart';
@@ -30,6 +31,7 @@ class DrishtiApp extends ConsumerWidget {
         GlobalCupertinoLocalizations.delegate,
       ],
       routerConfig: router,
+      scaffoldMessengerKey: StoreService.instance.messengerKey,
       builder: (context, child) {
         // Dates and numbers follow the app language, not only the device.
         Intl.defaultLocale = Localizations.localeOf(context).toLanguageTag();

@@ -8,6 +8,7 @@ import 'package:go_router/go_router.dart';
 import '../../../app/providers.dart';
 import '../../../core/content/tarot/tarot_deck.dart';
 import '../../../l10n/app_localizations.dart';
+import '../../../ui/widgets/profile_switcher.dart';
 import '../../../ui/format.dart';
 import '../../../ui/widgets/common.dart';
 import 'tarot_card_view.dart';
@@ -74,7 +75,7 @@ class _TarotScreenState extends ConsumerState<TarotScreen> {
     return Scaffold(
       appBar: AppBar(
         title: Text(l.tarotTitle),
-        actions: const [ToolInfoButton(toolId: 'tarot')],
+        actions: const [ProfileSwitcherButton(), ToolInfoButton(toolId: 'tarot')],
       ),
       body: ListView(
         padding: const EdgeInsets.all(16),

@@ -50,7 +50,7 @@ class LocalStore {
   }
 
   /// Feature boxes (AI memory, tarot history, journal) owned by other modules.
-  static const featureBoxes = ['ai_memory', 'tarot', 'journal'];
+  static const featureBoxes = ['ai_memory', 'tarot', 'journal', 'learn'];
 
   /// Deletes all data stored by the app on this device.
   Future<void> wipe() async {

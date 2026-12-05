@@ -1,0 +1,23 @@
+{
+  "learnTitle": "ज्योतिष शिका",
+  "learnSubtitle": "दररोज एक धडा आणि संज्ञांचा शब्दकोश",
+  "learnIntro": "ज्योतिष कसे काम करते यावरील छोटे धडे; प्रत्येक धड्यात तुम्ही तपासू शकता ते खगोलशास्त्र परंपरेपासून वेगळे करून सांगितले आहे.",
+  "learnTabToday": "आज",
+  "learnTabLessons": "धडे",
+  "learnTabGlossary": "शब्दकोश",
+  "learnLessonOfDay": "आजचा धडा",
+  "learnProgress": "{total} पैकी {done} धडे पूर्ण",
+  "learnLessonN": "धडा {n}",
+  "learnMarkDone": "पूर्ण झाला म्हणून खूण करा",
+  "learnMarkNotDone": "अपूर्ण म्हणून खूण करा",
+  "learnDone": "पूर्ण",
+  "learnNext": "पुढचा धडा",
+  "learnRead": "वाचा",
+  "learnBrowseAll": "सर्व धडे पाहा",
+  "learnBeginner": "नवशिक्यांसाठी",
+  "learnIntermediate": "मध्यम स्तर",
+  "learnFromFeed": "नवे धडे",
+  "learnSearchHint": "संज्ञा शोधा",
+  "learnNoResults": "तुमच्या शोधाशी जुळणारी कोणतीही संज्ञा नाही.",
+  "learnAstronomyTradition": "खगोलशास्त्र आणि परंपरा"
+}

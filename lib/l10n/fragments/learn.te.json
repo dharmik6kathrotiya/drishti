@@ -1,0 +1,23 @@
+{
+  "learnTitle": "జ్యోతిషం నేర్చుకోండి",
+  "learnSubtitle": "రోజుకో పాఠం, పదాల పదకోశం",
+  "learnIntro": "జ్యోతిషం ఎలా పనిచేస్తుందో చెప్పే చిన్న పాఠాలు; ప్రతి పాఠం మీరు సరిచూడగల ఖగోళశాస్త్రాన్ని సంప్రదాయం నుంచి వేరు చేసి చూపుతుంది.",
+  "learnTabToday": "ఈ రోజు",
+  "learnTabLessons": "పాఠాలు",
+  "learnTabGlossary": "పదకోశం",
+  "learnLessonOfDay": "ఈ రోజు పాఠం",
+  "learnProgress": "{total} పాఠాల్లో {done} పూర్తయ్యాయి",
+  "learnLessonN": "పాఠం {n}",
+  "learnMarkDone": "పూర్తయినట్లు గుర్తించండి",
+  "learnMarkNotDone": "పూర్తి కానట్లు గుర్తించండి",
+  "learnDone": "పూర్తయింది",
+  "learnNext": "తర్వాతి పాఠం",
+  "learnRead": "చదవండి",
+  "learnBrowseAll": "అన్ని పాఠాలు చూడండి",
+  "learnBeginner": "ప్రారంభ స్థాయి",
+  "learnIntermediate": "మధ్యస్థ స్థాయి",
+  "learnFromFeed": "కొత్త పాఠాలు",
+  "learnSearchHint": "పదాలను వెతకండి",
+  "learnNoResults": "మీ శోధనకు సరిపోయే పదాలు ఏవీ లేవు.",
+  "learnAstronomyTradition": "ఖగోళశాస్త్రం, సంప్రదాయం"
+}

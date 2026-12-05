@@ -10,6 +10,7 @@ import '../../core/models/profile.dart';
 import '../../l10n/app_localizations.dart';
 import '../../ui/format.dart';
 import '../../ui/widgets/common.dart';
+import '../../ui/widgets/possibilities_view.dart';
 import '../ai/explain_sheet.dart';
 import '../panchang/panchang_screen.dart';
 
@@ -130,7 +131,8 @@ class _HoroscopeCardState extends ConsumerState<HoroscopeCard> {
             const SizedBox(height: 8),
             Text(h.summary, style: theme.textTheme.bodyLarge),
             const SizedBox(height: 8),
-            for (final s in h.sections.where((s) => !(teen && s.area == LifeArea.love))) _SectionTile(section: s),
+            for (final s in h.sections.where((s) => !(teen && s.area == LifeArea.love)))
+              _SectionTile(section: s, profile: widget.profile),
             if (h.keyEvents.isNotEmpty) ...[
               const SizedBox(height: 8),
               Text(l.keyEvents, style: theme.textTheme.titleSmall),
@@ -145,7 +147,7 @@ class _HoroscopeCardState extends ConsumerState<HoroscopeCard> {
                   Chip(avatar: const Icon(Icons.palette_outlined, size: 16), label: Text(h.lucky!.color)),
                   Chip(avatar: const Icon(Icons.tag, size: 16), label: Text('${h.lucky!.number}')),
                   if (h.lucky!.timeWindow != null)
-                    Chip(avatar: const Icon(Icons.schedule, size: 16), label: Text(h.lucky!.timeWindow!)),
+                    Chip(avatar: const Icon(Icons.schedule, size: 16), label: Text(_window(h.lucky!, lang))),
                 ],
               ),
               Text(h.lucky!.note, style: theme.textTheme.bodySmall),
@@ -174,11 +176,21 @@ class _HoroscopeCardState extends ConsumerState<HoroscopeCard> {
       ),
     );
   }
+
+  /// The lucky hora in the app's usual time format (12- or 24-hour).
+  String _window(LuckyInfo lucky, String lang) {
+    final start = lucky.windowStartUtc, end = lucky.windowEndUtc;
+    if (start == null || end == null) return lucky.timeWindow!;
+    final tzId = ref.read(panchangPlaceProvider).timezoneId;
+    final label = lucky.timeWindow!.split(': ').first;
+    return '$label: ${Fmt.time(start, tzId, lang)}–${Fmt.time(end, tzId, lang)}';
+  }
 }
 
 class _SectionTile extends StatelessWidget {
-  const _SectionTile({required this.section});
+  const _SectionTile({required this.section, required this.profile});
   final HoroscopeSection section;
+  final Profile profile;
 
   static const _icons = {
     LifeArea.career: Icons.work_outline,
@@ -201,6 +213,7 @@ class _SectionTile extends StatelessWidget {
       expandedCrossAxisAlignment: CrossAxisAlignment.start,
       children: [
         Text(section.text),
+        PossibilitiesView(profile: profile, possibilities: section.possibilities, careful: section.careful),
         const SizedBox(height: 6),
         for (final r in section.reasons) Text('• ${r.text}', style: theme.textTheme.bodySmall),
         Align(

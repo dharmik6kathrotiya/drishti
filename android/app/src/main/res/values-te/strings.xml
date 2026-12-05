@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="widget_description">ఈరోజు పంచాంగం మరియు మీ దిన ఫలం</string>
+    <string name="timings_widget_label">దృష్టి · సమయాలు</string>
+    <string name="timings_widget_description">ప్రస్తుత చౌఘడియ, తదుపరిది, రాహుకాలం, ప్రత్యక్ష కౌంట్‌డౌన్‌తో</string>
+    <string name="timings_preview_title">చౌఘడియ · న్యూ ఢిల్లీ</string>
+    <string name="timings_preview_now">అమృత</string>
+    <string name="timings_preview_good">శుభం</string>
+    <string name="timings_preview_next">తదుపరి కాల మొదలవడానికి 1:12:05</string>
+    <string name="timings_preview_rahu">రాహుకాలం మొదలవడానికి 3:40:10</string>
+</resources>

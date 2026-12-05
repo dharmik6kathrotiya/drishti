@@ -7,6 +7,8 @@ import '../core/astro/vedic/festivals.dart';
 import '../core/models/app_settings.dart';
 import '../core/services/ads_service.dart';
 import '../core/services/notification_service.dart';
+import '../core/services/store_service.dart';
+import '../core/services/telemetry_service.dart';
 import '../core/services/widget_service.dart';
 import '../features/festivals/festival_texts.dart';
 import '../features/panchang/panchang_screen.dart';
@@ -68,10 +70,23 @@ class _BackgroundRefreshState extends ConsumerState<BackgroundRefresh> with Widg
     }
 
     await step('ads', () => AdsService.instance.init(teen: settings.isTeen));
-    await step('widget', () => WidgetService.refresh(profile: profile, place: place, calc: settings.calc, l: l));
+    await step(
+      'telemetry',
+      () async => Telemetry.instance.apply(
+        allowed: settings.diagnostics,
+        teen: settings.isTeen,
+        adConsent: await AdsService.instance.hasConsent,
+      ),
+    );
+    // Not awaited: a Play update can take minutes to download.
+    unawaited(StoreService.instance.checkForUpdate(readyText: l.updateReady, restartText: l.updateRestart));
+    await step('widget', () => WidgetService.refresh(profile: profile, place: place, calc: settings.calc, l: l, theme: settings.theme));
     await step('notifications', () async {
-      var festivals = const <({DateTime date, String name})>[];
-      if (settings.notifications.contains(NotificationType.festivals)) {
+      // Festivals and vrats (all monthly vrats, not only annual festivals)
+      // for the festival, Ekadashi and Pradosh reminders.
+      var festivals = const <FestivalReminder>[];
+      final wanted = {NotificationType.festivals, NotificationType.ekadashi, NotificationType.pradosh};
+      if (settings.notifications.any(wanted.contains)) {
         final calc = FestivalCalculator(
           latitude: place.latitude,
           longitude: place.longitude,
@@ -84,8 +99,10 @@ class _BackgroundRefreshState extends ConsumerState<BackgroundRefresh> with Widg
         festivals = [
           for (final year in {now.year, until.year})
             for (final f in calc.year(year))
-              if (f.type == FestivalType.festival && f.date.isAfter(now) && f.date.isBefore(until))
-                (date: f.date, name: texts.name(f)),
+              if ((f.type == FestivalType.festival || f.type == FestivalType.vrat) &&
+                  f.date.isAfter(now) &&
+                  f.date.isBefore(until))
+                (date: f.date, id: f.id, name: texts.name(f), type: f.type),
         ];
       }
       await NotificationService.instance.reschedule(

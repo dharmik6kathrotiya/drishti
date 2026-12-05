@@ -49,7 +49,7 @@
   "profileIntroTime": "Time of birth: Ascendant, houses and the full Kundli",
   "profileIntroPlace": "Place of birth: exact timezone and accurate houses",
   "privacyPromiseTitle": "Your data stays with you",
-  "privacyPromise": "Everything is stored only on this phone. Nothing is uploaded unless you choose to share it.",
+  "privacyPromise": "Names, birth details, charts and readings are stored only on this phone. They are never uploaded unless you choose to share them.",
   "createMyProfile": "Create my profile",
   "skipForNow": "Skip for now",
   "profilesTitle": "Profiles",
@@ -1080,7 +1080,7 @@
     }
   },
   "rewardTitle": "Watch a short ad?",
-  "rewardBody": "Drishti is free for everyone because of ads. Watch a short ad to continue. After that, there are no more of these for 10 minutes.",
+  "rewardBody": "Drishti is free for everyone because of ads. Watch a short ad to continue. After that, there are no more of these for 5 minutes.",
   "rewardWatch": "Watch ad",
   "rewardNotNow": "Not now",
   "rewardShowResult": "Show match result",
@@ -1360,5 +1360,1536 @@
   "palmZoomHint": "Pinch with two fingers to zoom. Tap the contrast button at the top to make fine lines easier to see.",
   "palmResetZoom": "Reset zoom",
   "adPrivacyChoices": "Ad privacy choices",
-  "adPrivacyChoicesInfo": "Review or change your consent for personalised ads."
+  "adPrivacyChoicesInfo": "Review or change your consent for personalised ads.",
+  "selectProfile": "Select profile",
+  "selectProfileInfo": "Today, numerology, remedies, tarot and the AI guide all follow the selected profile.",
+  "selectedProfile": "Selected",
+  "manageProfiles": "Manage profiles",
+  "updateReady": "A new version of Drishti is ready.",
+  "updateRestart": "Restart",
+  "helpImprove": "Help improve Drishti",
+  "helpImproveInfo": "Send anonymous crash reports and, for adults, usage statistics. Names, birth details, charts and readings are never sent.",
+  "skyAlerts": "Sky alerts",
+  "@skyAlerts": {
+    "description": "Settings entry and page title for optional alerts about eclipses, vrats, planets and dasha"
+  },
+  "skyAlertsCount": "{count, plural, =0{All off} =1{1 on} other{{count} on}}",
+  "@skyAlertsCount": {
+    "description": "Subtitle of the Sky alerts settings entry: how many alerts are on",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "skyAlertsIntro": "Each alert is off until you turn it on. Times are calculated on this phone for your Panchang place, {place}.",
+  "@skyAlertsIntro": {
+    "placeholders": {
+      "place": {
+        "type": "String"
+      }
+    }
+  },
+  "skyAlertsSky": "In the sky",
+  "@skyAlertsSky": {
+    "description": "Section header: eclipses and planet movements"
+  },
+  "skyAlertsVrats": "Vrats",
+  "@skyAlertsVrats": {
+    "description": "Section header: fasting days"
+  },
+  "skyAlertsFor": "For {name}",
+  "@skyAlertsFor": {
+    "description": "Section header: alerts for the selected profile",
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "skyAlertsNoProfile": "Add a profile with a birth date to use these alerts.",
+  "skyAlertsNoBirthDate": "{name}'s profile has no birth date, so these alerts cannot be worked out.",
+  "@skyAlertsNoBirthDate": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "alertEclipses": "Eclipses",
+  "alertEclipsesDesc": "Solar and lunar eclipses, the evening before, and whether you can see them from your Panchang place.",
+  "alertTransits": "Sign changes and retrogrades",
+  "alertTransitsDesc": "On the day a chosen planet changes sign or turns retrograde or direct.",
+  "alertPlanets": "Planets",
+  "alertPlanetsRecommended": "Recommended: Mars and the slow planets",
+  "alertPlanetsReset": "Use recommended",
+  "alertEkadashi": "Ekadashi",
+  "alertEkadashiDesc": "The evening before each Ekadashi.",
+  "alertPradosh": "Pradosh vrat",
+  "alertPradoshDesc": "The evening before each Pradosh vrat.",
+  "alertDasha": "Dasha changes",
+  "alertDashaDesc": "When a new Vimshottari mahadasha or antardasha begins.",
+  "alertSadeSati": "Sade Sati",
+  "alertSadeSatiDesc": "When Sade Sati begins, changes phase or ends.",
+  "alertZodiacSidereal": "sidereal zodiac, {ayanamsa} ayanamsa",
+  "@alertZodiacSidereal": {
+    "placeholders": {
+      "ayanamsa": {
+        "type": "String"
+      }
+    }
+  },
+  "alertZodiacTropical": "tropical zodiac",
+  "alertTransitSource": "Exact time {time}, calculated on this phone with Swiss Ephemeris ({zodiac}).",
+  "@alertTransitSource": {
+    "placeholders": {
+      "time": {
+        "type": "String"
+      },
+      "zodiac": {
+        "type": "String"
+      }
+    }
+  },
+  "alertSolarEclipse": "{kind, select, total{Total solar eclipse} annular{Annular solar eclipse} hybrid{Hybrid solar eclipse} other{Partial solar eclipse}}",
+  "@alertSolarEclipse": {
+    "placeholders": {
+      "kind": {
+        "type": "String"
+      }
+    }
+  },
+  "alertLunarEclipse": "{kind, select, total{Total lunar eclipse} penumbral{Penumbral lunar eclipse} other{Partial lunar eclipse}}",
+  "@alertLunarEclipse": {
+    "placeholders": {
+      "kind": {
+        "type": "String"
+      }
+    }
+  },
+  "alertEclipseTitle": "{eclipse} tomorrow",
+  "@alertEclipseTitle": {
+    "placeholders": {
+      "eclipse": {
+        "type": "String"
+      }
+    }
+  },
+  "alertEclipseSeen": "Seen from {place} as {kind, select, total{a total eclipse} annular{an annular eclipse} penumbral{a penumbral eclipse} other{a partial eclipse}}: {start} to {end}, greatest at {max}.",
+  "@alertEclipseSeen": {
+    "placeholders": {
+      "place": {
+        "type": "String"
+      },
+      "kind": {
+        "type": "String"
+      },
+      "start": {
+        "type": "String"
+      },
+      "end": {
+        "type": "String"
+      },
+      "max": {
+        "type": "String"
+      }
+    }
+  },
+  "alertEclipseNotSeen": "Not visible from {place}. Greatest eclipse worldwide at {time}.",
+  "@alertEclipseNotSeen": {
+    "placeholders": {
+      "place": {
+        "type": "String"
+      },
+      "time": {
+        "type": "String"
+      }
+    }
+  },
+  "alertPenumbralNote": "In a penumbral eclipse the Moon dims only slightly, which can be hard to notice.",
+  "alertEclipseSource": "Times are in your time zone, calculated on this phone with Swiss Ephemeris.",
+  "alertVratTitle": "Tomorrow: {name}",
+  "@alertVratTitle": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "alertEkadashiBody": "Date from this app's Panchang for {place}: Ekadashi tithi at sunrise (Smarta rule). Some Vaishnava calendars keep it a day later.",
+  "@alertEkadashiBody": {
+    "placeholders": {
+      "place": {
+        "type": "String"
+      }
+    }
+  },
+  "alertPradoshBody": "Date from this app's Panchang for {place}: the day Trayodashi tithi falls in the evening twilight (pradosh kaal).",
+  "@alertPradoshBody": {
+    "placeholders": {
+      "place": {
+        "type": "String"
+      }
+    }
+  },
+  "alertDashaTitle": "New dasha period",
+  "alertMahadashaBody": "{name}: {planet} mahadasha begins today.",
+  "@alertMahadashaBody": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      },
+      "planet": {
+        "type": "String"
+      }
+    }
+  },
+  "alertAntardashaBody": "{name}: {antar} antardasha begins today, within the {maha} mahadasha.",
+  "@alertAntardashaBody": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      },
+      "maha": {
+        "type": "String"
+      },
+      "antar": {
+        "type": "String"
+      }
+    }
+  },
+  "alertDashaSource": "Vimshottari dasha from the Moon at birth, calculated on this phone. If the birth time is off, this date moves too.",
+  "alertSadeSatiTitle": "Sade Sati",
+  "alertSadeSatiPhase": "{name}: Saturn enters {sign}. By this calculation, phase {phase} of 3 of Sade Sati begins today.",
+  "@alertSadeSatiPhase": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      },
+      "sign": {
+        "type": "String"
+      },
+      "phase": {
+        "type": "int"
+      }
+    }
+  },
+  "alertSadeSatiEnd": "{name}: Saturn enters {sign} and leaves the three Sade Sati signs. By this calculation, Sade Sati is not running from today.",
+  "@alertSadeSatiEnd": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      },
+      "sign": {
+        "type": "String"
+      }
+    }
+  },
+  "alertSadeSatiSource": "Saturn's sign (sidereal, {ayanamsa}) counted from the birth Moon's sign, calculated on this phone.",
+  "@alertSadeSatiSource": {
+    "placeholders": {
+      "ayanamsa": {
+        "type": "String"
+      }
+    }
+  },
+  "calTitle": "Hindu calendar",
+  "@calTitle": {
+    "description": "Month-grid Hindu calendar screen title"
+  },
+  "calSubtitle": "Month view with tithi, nakshatra, festivals and vrats",
+  "@calSubtitle": {
+    "description": "More screen entry subtitle for the Hindu calendar"
+  },
+  "calMonthSystem": "Lunar month system",
+  "@calMonthSystem": {
+    "description": "Choice between Amanta and Purnimanta months"
+  },
+  "calMonthSystemNote": "Festival dates are the same in both systems. Only the month name of the dark fortnight (Krishna paksha) differs.",
+  "@calMonthSystemNote": {
+    "description": "Subtitle of the month system picker"
+  },
+  "calAmantaInfo": "The month ends on the new moon (Amavasya). Usual in Gujarat, Maharashtra, Goa, Karnataka, Andhra Pradesh, Telangana, and for the lunar months in Tamil Nadu, Kerala, Bengal and Assam.",
+  "@calAmantaInfo": {
+    "description": "Explanation of the Amanta month system"
+  },
+  "calPurnimantaInfo": "The month ends on the full moon (Purnima). Usual in North India (Uttar Pradesh, Bihar, Madhya Pradesh, Rajasthan, Delhi, Punjab, Haryana, Himachal, Uttarakhand, Jharkhand, Chhattisgarh), Odisha and Nepal.",
+  "@calPurnimantaInfo": {
+    "description": "Explanation of the Purnimanta month system"
+  },
+  "calShuklaShort": "S",
+  "@calShuklaShort": {
+    "description": "One- or two-letter abbreviation of Shukla paksha, shown before the tithi in a small calendar cell"
+  },
+  "calKrishnaShort": "K",
+  "@calKrishnaShort": {
+    "description": "One- or two-letter abbreviation of Krishna paksha, shown before the tithi in a small calendar cell"
+  },
+  "calLoading": "Calculating the month…",
+  "@calLoading": {
+    "description": "Shown while a calendar month is computed"
+  },
+  "calToday": "Go to today",
+  "@calToday": {
+    "description": "Button that jumps to the current month"
+  },
+  "calMarkFestival": "Festival",
+  "@calMarkFestival": {
+    "description": "Calendar legend"
+  },
+  "calMarkEkadashi": "Ekadashi",
+  "@calMarkEkadashi": {
+    "description": "Calendar legend"
+  },
+  "calMarkPradosh": "Pradosh",
+  "@calMarkPradosh": {
+    "description": "Calendar legend"
+  },
+  "calMarkPurnima": "Purnima",
+  "@calMarkPurnima": {
+    "description": "Calendar legend: full moon"
+  },
+  "calMarkAmavasya": "Amavasya",
+  "@calMarkAmavasya": {
+    "description": "Calendar legend: new moon"
+  },
+  "calMarkSankranti": "Sankranti",
+  "@calMarkSankranti": {
+    "description": "Calendar legend"
+  },
+  "calMarkEclipse": "Eclipse",
+  "@calMarkEclipse": {
+    "description": "Calendar legend"
+  },
+  "calMarkVrat": "Other vrat",
+  "@calMarkVrat": {
+    "description": "Calendar legend: other fasting days such as Sankashti Chaturthi"
+  },
+  "calThisMonth": "Festivals and vrats this month",
+  "@calThisMonth": {
+    "description": "Heading of the list under the calendar grid"
+  },
+  "calThisDay": "Festivals and vrats",
+  "@calThisDay": {
+    "description": "Heading of the festival list on the day view opened from the calendar"
+  },
+  "calCellHint": "Each day shows the tithi and nakshatra at local sunrise. Tap a day for its full Panchang.",
+  "@calCellHint": {
+    "description": "Hint under the calendar grid"
+  },
+  "peSectionTitle": "Special yogas and cautions",
+  "@peSectionTitle": {
+    "description": "Panchang screen: section with Panchaka, Ganda Moola and special yogas such as Sarvartha Siddhi"
+  },
+  "peNone": "None today.",
+  "@peNone": {
+    "description": "Shown in the special yogas section when nothing applies on this day"
+  },
+  "peFromTo": "{start} to {end}",
+  "@peFromTo": {
+    "description": "A time range",
+    "placeholders": {
+      "start": {
+        "type": "String"
+      },
+      "end": {
+        "type": "String"
+      }
+    }
+  },
+  "peWholeDay": "Whole day (sunrise to sunrise)",
+  "@peWholeDay": {
+    "description": "A yoga lasting the whole Hindu day"
+  },
+  "pePanchaka": "Panchaka",
+  "@pePanchaka": {
+    "description": "Panchaka (Panchak): Moon in Dhanishta 3rd pada to Revati"
+  },
+  "pePanchakaRoga": "Roga Panchaka",
+  "@pePanchakaRoga": {
+    "description": "Panchaka starting on a Sunday"
+  },
+  "pePanchakaRaja": "Raja Panchaka",
+  "@pePanchakaRaja": {
+    "description": "Panchaka starting on a Monday"
+  },
+  "pePanchakaAgni": "Agni Panchaka",
+  "@pePanchakaAgni": {
+    "description": "Panchaka starting on a Tuesday"
+  },
+  "pePanchakaChora": "Chora Panchaka",
+  "@pePanchakaChora": {
+    "description": "Panchaka starting on a Friday"
+  },
+  "pePanchakaMrityu": "Mrityu Panchaka",
+  "@pePanchakaMrityu": {
+    "description": "Panchaka starting on a Saturday"
+  },
+  "pePanchakaInfo": "Panchaka (Panchak) is the time, about five days each month, when the Moon passes through the last half of Dhanishta, Shatabhisha, Purva Bhadrapada, Uttara Bhadrapada and Revati. Tradition avoids a few tasks then, such as gathering firewood, building a roof, buying a bed or travelling south. It is named by the weekday it starts on: Sunday Roga, Monday Raja, Tuesday Agni, Friday Chora, Saturday Mrityu; one that starts on Wednesday or Thursday has no special name and is treated as milder. The times shown are for the whole period.",
+  "@pePanchakaInfo": {
+    "description": "Explanation of Panchaka"
+  },
+  "peGandaMoola": "Ganda Moola",
+  "@peGandaMoola": {
+    "description": "Ganda Moola nakshatras"
+  },
+  "peGandaMoolaInfo": "Ganda Moola are the six nakshatras at the junctions of water and fire signs: Ashwini, Ashlesha, Magha, Jyeshtha, Mula and Revati. Tradition mainly uses it for births: a child born then is often given a simple shanti puja, usually on the 27th day when the Moon returns to the same nakshatra. It says nothing about the child's character or future; it is a ritual custom.",
+  "@peGandaMoolaInfo": {
+    "description": "Explanation of Ganda Moola"
+  },
+  "peSarvarthaSiddhi": "Sarvartha Siddhi Yoga",
+  "@peSarvarthaSiddhi": {
+    "description": "A weekday + nakshatra yoga"
+  },
+  "peSarvarthaInfo": "Sarvartha Siddhi ('success in all aims') is formed when certain nakshatras fall on certain weekdays, for example Pushya or Hasta on Sunday, Rohini or Shravana on Monday. Panchangs list it as a good time to start things. Table: Muhurta Chintamani.",
+  "@peSarvarthaInfo": {
+    "description": "Explanation of Sarvartha Siddhi yoga"
+  },
+  "peAmritaSiddhi": "Amrita Siddhi Yoga",
+  "@peAmritaSiddhi": {
+    "description": "A weekday + nakshatra yoga"
+  },
+  "peAmritaInfo": "Amrita Siddhi is one nakshatra per weekday: Hasta on Sunday, Mrigashira on Monday, Ashwini on Tuesday, Anuradha on Wednesday, Pushya on Thursday, Revati on Friday and Rohini on Saturday. Muhurta Chintamani adds that on one tithi for each weekday it becomes a Visha (poison) yoga instead; the app notes that when it happens, while popular panchangs often still list the yoga.",
+  "@peAmritaInfo": {
+    "description": "Explanation of Amrita Siddhi yoga"
+  },
+  "peVishaNote": "Overlaps {tithi}: Muhurta Chintamani calls this combination a Visha yoga.",
+  "@peVishaNote": {
+    "description": "Amrita Siddhi overlapping its cancelling tithi",
+    "placeholders": {
+      "tithi": {
+        "type": "String"
+      }
+    }
+  },
+  "peRaviPushya": "Ravi Pushya Yoga",
+  "@peRaviPushya": {
+    "description": "Sunday + Pushya nakshatra"
+  },
+  "peGuruPushya": "Guru Pushya Yoga",
+  "@peGuruPushya": {
+    "description": "Thursday + Pushya nakshatra"
+  },
+  "pePushyaInfo": "When the Moon is in Pushya on a Sunday (Ravi Pushya) or a Thursday (Guru Pushya). Pushya is called the most favourable nakshatra, and these days are popular for buying gold, starting studies or new work.",
+  "@pePushyaInfo": {
+    "description": "Explanation of Ravi/Guru Pushya"
+  },
+  "peDwipushkara": "Dwipushkara Yoga",
+  "@peDwipushkara": {
+    "description": "Weekday + tithi + nakshatra yoga, 'doubling'"
+  },
+  "peTripushkara": "Tripushkara Yoga",
+  "@peTripushkara": {
+    "description": "Weekday + tithi + nakshatra yoga, 'tripling'"
+  },
+  "pePushkaraInfo": "Dwipushkara and Tripushkara need three things together: Sunday, Tuesday or Saturday; a Bhadra tithi (Dwitiya, Saptami or Dwadashi); and a particular nakshatra (Mrigashira, Chitra or Dhanishta for Dwipushkara; Krittika, Punarvasu, Uttara Phalguni, Vishakha, Uttara Ashadha or Purva Bhadrapada for Tripushkara). Tradition says what is done then repeats two or three times, so it is favoured for buying and investing and avoided for losses, loans or funerals.",
+  "@pePushkaraInfo": {
+    "description": "Explanation of Dwipushkara and Tripushkara"
+  },
+  "peUdayaLagna": "Udaya Lagna (rising sign)",
+  "@peUdayaLagna": {
+    "description": "Table of ascendant signs through the day"
+  },
+  "peLagnaInfo": "The sidereal zodiac sign rising on the eastern horizon at your Panchang place, from sunrise to the next sunrise. Each sign rises for roughly one and a half to three hours, depending on the sign and your latitude. Muhurtas are often chosen in a fixed (sthira) or favourable lagna. The current one is shown in bold.",
+  "@peLagnaInfo": {
+    "description": "Explanation of the Udaya Lagna table"
+  },
+  "poruMethod": "Matching method",
+  "@poruMethod": {
+    "description": "Label of the choice between Ashtakoot and 10 Porutham on the Match tab"
+  },
+  "poruMethodAshtakoot": "Ashtakoot (Guna Milan)",
+  "poruMethodAshtakootDesc": "The 36-point method popular in North India: eight kootas from both Moon signs and birth stars.",
+  "poruMethodPorutham": "10 Porutham",
+  "poruMethodPoruthamDesc": "The South Indian method: ten agreements (poruthams), counted from the bride's birth star to the groom's.",
+  "poruScore": "{score} of 10 poruthams agree",
+  "@poruScore": {
+    "placeholders": {
+      "score": {
+        "type": "String"
+      }
+    }
+  },
+  "poruPartialNote": "A partial agreement counts as half.",
+  "poruKeyOk": "Rajju and Vedha both agree. Tradition treats these two as the important ones.",
+  "poruKeyFail": "Tradition treats Rajju and Vedha as the important ones, and here {which, select, rajju{Rajju does not agree} vedha{Vedha does not agree} other{neither of them agrees}}. Families often look at the classical exceptions and the whole chart; it is one traditional factor, not a verdict on the relationship.",
+  "@poruKeyFail": {
+    "placeholders": {
+      "which": {
+        "type": "String"
+      }
+    }
+  },
+  "poruTen": "The ten poruthams",
+  "poruTapHint": "Tap a porutham to see what it is about and the exceptions the texts allow.",
+  "poruLevelMatch": "Agrees",
+  "poruLevelPartial": "Partly",
+  "poruLevelNone": "Does not agree",
+  "poruKeyTag": "Important",
+  "@poruKeyTag": {
+    "description": "Small tag on Rajju and Vedha, the two poruthams tradition weighs most"
+  },
+  "poruNameDina": "Dina",
+  "poruNameGana": "Gana",
+  "poruNameMahendra": "Mahendra",
+  "poruNameStree": "Stree Deergha",
+  "poruNameYoni": "Yoni",
+  "poruNameRasi": "Rasi",
+  "poruNameRasiAdhipati": "Rasi Adhipati",
+  "poruNameVasya": "Vasya",
+  "poruNameRajju": "Rajju",
+  "poruNameVedha": "Vedha",
+  "poruAboutDina": "Health and day-to-day harmony, from the count between the two birth stars.",
+  "poruAboutGana": "Temperament: Deva (gentle), Manushya (human) or Rakshasa (fierce) by birth star.",
+  "poruAboutMahendra": "Prosperity and children, from the count between the birth stars.",
+  "poruAboutStree": "The bride's wellbeing over a long married life, in the texts.",
+  "poruAboutYoni": "Physical compatibility, from the animal (yoni) of each birth star.",
+  "poruAboutRasi": "Growth of the family, from the distance between the two Moon signs.",
+  "poruAboutRasiAdhipati": "Friendship between the planets that rule the two Moon signs.",
+  "poruAboutVasya": "Mutual attraction, from a classical table of Moon signs.",
+  "poruAboutRajju": "The texts tie Rajju to a long life together. The 27 stars fall in five groups (feet, waist, navel, neck, head); both stars in one group is Rajju dosha.",
+  "poruAboutVedha": "Some pairs of stars 'pierce' (afflict) each other. Having such a pair is Vedha dosha.",
+  "poruDinaGood": "The groom's star is number {n} counted from the bride's, a count that agrees.",
+  "@poruDinaGood": {
+    "placeholders": {
+      "n": {
+        "type": "String"
+      }
+    }
+  },
+  "poruDinaBad": "The groom's star is number {n} counted from the bride's, a count that does not agree.",
+  "@poruDinaBad": {
+    "placeholders": {
+      "n": {
+        "type": "String"
+      }
+    }
+  },
+  "poruDinaSameGood": "Both have the same birth star ({star}); for this star the texts accept it.",
+  "@poruDinaSameGood": {
+    "placeholders": {
+      "star": {
+        "type": "String"
+      }
+    }
+  },
+  "poruDinaSamePartial": "Both have the same birth star ({star}); the texts accept it only as a second choice.",
+  "@poruDinaSamePartial": {
+    "placeholders": {
+      "star": {
+        "type": "String"
+      }
+    }
+  },
+  "poruDinaSameBad": "Both have the same birth star ({star}); for this star the texts do not accept it.",
+  "@poruDinaSameBad": {
+    "placeholders": {
+      "star": {
+        "type": "String"
+      }
+    }
+  },
+  "poruGanaSame": "Both are of {gana} gana.",
+  "@poruGanaSame": {
+    "placeholders": {
+      "gana": {
+        "type": "String"
+      }
+    }
+  },
+  "poruGanaBothRakshasa": "Both are of Rakshasa gana. Texts differ on this pair, so it counts as partial.",
+  "poruGanaDevaManushya": "Bride {bride}, groom {groom}: Deva with Manushya is accepted as a second choice.",
+  "@poruGanaDevaManushya": {
+    "placeholders": {
+      "bride": {
+        "type": "String"
+      },
+      "groom": {
+        "type": "String"
+      }
+    }
+  },
+  "poruGanaRakshasa": "Bride {bride}, groom {groom}: Rakshasa with another gana does not agree.",
+  "@poruGanaRakshasa": {
+    "placeholders": {
+      "bride": {
+        "type": "String"
+      },
+      "groom": {
+        "type": "String"
+      }
+    }
+  },
+  "poruMahendraGood": "Count {n} is one of 4, 7, 10, 13, 16, 19, 22 and 25.",
+  "@poruMahendraGood": {
+    "placeholders": {
+      "n": {
+        "type": "String"
+      }
+    }
+  },
+  "poruMahendraBad": "Count {n} is not one of 4, 7, 10, 13, 16, 19, 22 and 25.",
+  "@poruMahendraBad": {
+    "placeholders": {
+      "n": {
+        "type": "String"
+      }
+    }
+  },
+  "poruStreeGood": "Count {n} is more than 13.",
+  "@poruStreeGood": {
+    "placeholders": {
+      "n": {
+        "type": "String"
+      }
+    }
+  },
+  "poruStreePartial": "Count {n} is between 10 and 13; some accept this as moderate.",
+  "@poruStreePartial": {
+    "placeholders": {
+      "n": {
+        "type": "String"
+      }
+    }
+  },
+  "poruStreeBad": "Count {n} is 9 or less; the texts ask for more than 13.",
+  "@poruStreeBad": {
+    "placeholders": {
+      "n": {
+        "type": "String"
+      }
+    }
+  },
+  "poruYoniSame": "Both have the {animal} yoni.",
+  "@poruYoniSame": {
+    "placeholders": {
+      "animal": {
+        "type": "String"
+      }
+    }
+  },
+  "poruYoniOk": "{bride} (bride) and {groom} (groom) are not an enemy pair.",
+  "@poruYoniOk": {
+    "placeholders": {
+      "bride": {
+        "type": "String"
+      },
+      "groom": {
+        "type": "String"
+      }
+    }
+  },
+  "poruYoniEnemy": "{bride} (bride) and {groom} (groom) are an enemy pair.",
+  "@poruYoniEnemy": {
+    "placeholders": {
+      "bride": {
+        "type": "String"
+      },
+      "groom": {
+        "type": "String"
+      }
+    }
+  },
+  "poruRasiSame": "Both Moons are in {sign}.",
+  "@poruRasiSame": {
+    "placeholders": {
+      "sign": {
+        "type": "String"
+      }
+    }
+  },
+  "poruRasiSeventh": "The two Moon signs face each other (7th), which agrees.",
+  "poruRasiSeventhBad": "The Moon signs face each other (7th), but Cancer–Capricorn and Leo–Aquarius are the pairs where this does not agree.",
+  "poruRasiGood": "Counted from the bride's Moon sign, the groom's is number {n}, which agrees.",
+  "@poruRasiGood": {
+    "placeholders": {
+      "n": {
+        "type": "String"
+      }
+    }
+  },
+  "poruRasiPartial": "Counted from the bride's Moon sign, the groom's is number {n}. Counts below 6 are weak in the texts but often accepted.",
+  "@poruRasiPartial": {
+    "placeholders": {
+      "n": {
+        "type": "String"
+      }
+    }
+  },
+  "poruRasiSixEight": "Counted from the bride's Moon sign, the groom's is number {n}: the 6/8 relation, which does not agree.",
+  "@poruRasiSixEight": {
+    "placeholders": {
+      "n": {
+        "type": "String"
+      }
+    }
+  },
+  "poruRasiTwoTwelve": "Counted from the bride's Moon sign, the groom's is number {n}: the 2/12 relation, which does not agree.",
+  "@poruRasiTwoTwelve": {
+    "placeholders": {
+      "n": {
+        "type": "String"
+      }
+    }
+  },
+  "poruLordSame": "Both Moon signs are ruled by {planet}.",
+  "@poruLordSame": {
+    "placeholders": {
+      "planet": {
+        "type": "String"
+      }
+    }
+  },
+  "poruLordFriends": "{bride} (bride's lord) and {groom} (groom's lord) are friends.",
+  "@poruLordFriends": {
+    "placeholders": {
+      "bride": {
+        "type": "String"
+      },
+      "groom": {
+        "type": "String"
+      }
+    }
+  },
+  "poruLordNeutral": "{bride} (bride's lord) and {groom} (groom's lord) are not friends both ways, nor enemies.",
+  "@poruLordNeutral": {
+    "placeholders": {
+      "bride": {
+        "type": "String"
+      },
+      "groom": {
+        "type": "String"
+      }
+    }
+  },
+  "poruLordEnemies": "{bride} (bride's lord) and {groom} (groom's lord) are enemies.",
+  "@poruLordEnemies": {
+    "placeholders": {
+      "bride": {
+        "type": "String"
+      },
+      "groom": {
+        "type": "String"
+      }
+    }
+  },
+  "poruVasyaGood": "In the table, {groom} (groom) is vasya to {bride} (bride).",
+  "@poruVasyaGood": {
+    "placeholders": {
+      "bride": {
+        "type": "String"
+      },
+      "groom": {
+        "type": "String"
+      }
+    }
+  },
+  "poruVasyaReverse": "Only the reverse holds: {bride} (bride) is vasya to {groom} (groom). Some accept this.",
+  "@poruVasyaReverse": {
+    "placeholders": {
+      "bride": {
+        "type": "String"
+      },
+      "groom": {
+        "type": "String"
+      }
+    }
+  },
+  "poruVasyaNone": "{bride} (bride) and {groom} (groom) are not vasya to each other in the table.",
+  "@poruVasyaNone": {
+    "placeholders": {
+      "bride": {
+        "type": "String"
+      },
+      "groom": {
+        "type": "String"
+      }
+    }
+  },
+  "poruRajjuDifferent": "Different groups: bride {bride}, groom {groom}.",
+  "@poruRajjuDifferent": {
+    "placeholders": {
+      "bride": {
+        "type": "String"
+      },
+      "groom": {
+        "type": "String"
+      }
+    }
+  },
+  "poruRajjuSame": "Both stars are in the {rajju} group.",
+  "@poruRajjuSame": {
+    "placeholders": {
+      "rajju": {
+        "type": "String"
+      }
+    }
+  },
+  "poruVedhaNone": "{bride} and {groom} are not a vedha pair.",
+  "@poruVedhaNone": {
+    "placeholders": {
+      "bride": {
+        "type": "String"
+      },
+      "groom": {
+        "type": "String"
+      }
+    }
+  },
+  "poruVedhaPair": "{bride} and {groom} are a vedha pair.",
+  "@poruVedhaPair": {
+    "placeholders": {
+      "bride": {
+        "type": "String"
+      },
+      "groom": {
+        "type": "String"
+      }
+    }
+  },
+  "poruRajju0": "Pada (feet)",
+  "poruRajju1": "Kati (waist)",
+  "poruRajju2": "Nabhi (navel)",
+  "poruRajju3": "Kantha (neck)",
+  "poruRajju4": "Siro (head)",
+  "poruExceptions": "Exceptions the classical texts allow",
+  "poruExcLordsFriendly": "The two Moon-sign lords are the same planet or friends",
+  "poruExcStarCountOver14": "A Rakshasa bride and a Manushya groom whose star is more than 14 from hers",
+  "poruExcSameSign": "Both Moons in the same sign, in different stars",
+  "poruExcNote": "Families and astrologers differ on whether an exception is enough, especially for Rajju.",
+  "poruNoExceptions": "The common tables list no exception for this one.",
+  "poruPapaTitle": "Papasamya (balance of malefics)",
+  "poruPapaIntro": "Counts Mars, Saturn, the Sun, Rahu and Ketu in the 1st, 2nd, 4th, 7th, 8th and 12th houses: 1 point from the Lagna, ½ from the Moon and ¼ from Venus. Almanacs weigh these in slightly different ways.",
+  "poruPapaPoints": "{value} points",
+  "@poruPapaPoints": {
+    "placeholders": {
+      "value": {
+        "type": "String"
+      }
+    }
+  },
+  "poruPapaBalanced": "The groom's total is equal to or higher than the bride's, which the tradition calls balanced.",
+  "poruPapaUnbalanced": "The bride's total is higher than the groom's. Tradition prefers the groom's to be equal or higher; astrologers weigh this together with the rest of both charts.",
+  "poruPapaNoLagna": "A birth time is missing, so the Lagna is left out for both and only the Moon and Venus are counted.",
+  "poruPapaPoint": "{planet} in house {house} from the {from}",
+  "@poruPapaPoint": {
+    "placeholders": {
+      "planet": {
+        "type": "String"
+      },
+      "house": {
+        "type": "String"
+      },
+      "from": {
+        "type": "String"
+      }
+    }
+  },
+  "poruFromLagna": "Lagna",
+  "poruFromMoon": "Moon",
+  "poruFromVenus": "Venus",
+  "poruSandhiTitle": "Dasha Sandhi",
+  "poruSandhiIntro": "Checks whether both of you change Vimshottari Mahadasha within about a year of each other in the next 40 years.",
+  "poruSandhiNone": "None of your Mahadasha changes fall within a year of each other.",
+  "poruSandhiFound": "These changes fall within a year of each other. Tradition notes such a shared junction as a time of change to plan for together; it is not a bar to marriage.",
+  "poruSandhiChange": "{name}: {from} to {to}, {date}",
+  "@poruSandhiChange": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      },
+      "from": {
+        "type": "String"
+      },
+      "to": {
+        "type": "String"
+      },
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "poruSandhiNext": "Next Mahadasha change",
+  "poruChecksNote": "Both checks are shown as the tradition describes them, according to this calculation.",
+  "poruDisclaimer": "Porutham is a traditional method, shown here as the texts describe it, according to this calculation. Rules differ between families and almanacs. It does not measure love, character or a future together.",
+  "reportSharePdf": "Share PDF",
+  "@reportSharePdf": {
+    "description": "Tooltip of the app-bar button that makes a PDF report of the chart and opens the share sheet."
+  },
+  "reportMaking": "Making the report…",
+  "@reportMaking": {
+    "description": "Shown with a progress indicator while the PDF report is being made."
+  },
+  "reportFailed": "Could not make the report. Please try again.",
+  "reportKundliTitle": "Kundli report",
+  "@reportKundliTitle": {
+    "description": "Title of the PDF report of a Vedic birth chart."
+  },
+  "reportChartTitle": "Birth chart report",
+  "@reportChartTitle": {
+    "description": "Title of the PDF report of a Western birth chart."
+  },
+  "reportMatchTitle": "Match report",
+  "@reportMatchTitle": {
+    "description": "Title of the PDF report of a marriage match (Guna Milan) between two people."
+  },
+  "reportMadeOn": "Made on {date}",
+  "@reportMadeOn": {
+    "description": "Page header: the date the report was made.",
+    "placeholders": {
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "reportPageOf": "Page {page} of {total}",
+  "@reportPageOf": {
+    "description": "Page number in the footer of each PDF page.",
+    "placeholders": {
+      "page": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "reportTagline": "Made with Drishti, free and open source",
+  "@reportTagline": {
+    "description": "Footer line on every PDF page. Drishti is the app name; do not translate it."
+  },
+  "reportPair": "{first} and {second}",
+  "@reportPair": {
+    "description": "The two people in a match report, in the footer.",
+    "placeholders": {
+      "first": {
+        "type": "String"
+      },
+      "second": {
+        "type": "String"
+      }
+    }
+  },
+  "reportPrivacy": "This report was made on the phone. The birth details were not sent anywhere.",
+  "reportColSign": "Sign",
+  "@reportColSign": {
+    "description": "Table column: the zodiac sign of a planet."
+  },
+  "reportColDegree": "Degree",
+  "@reportColDegree": {
+    "description": "Table column: the planet's degree within its sign."
+  },
+  "reportColNotes": "Notes",
+  "reportColFrom": "From",
+  "@reportColFrom": {
+    "description": "Table column: start date of a period."
+  },
+  "reportColTo": "To",
+  "@reportColTo": {
+    "description": "Table column: end date of a period."
+  },
+  "reportColKoota": "Koota",
+  "@reportColKoota": {
+    "description": "Table column: one of the eight parts (kootas) of Ashtakoot matching."
+  },
+  "reportColPoints": "Points",
+  "reportTotal": "Total",
+  "@reportTotal": {
+    "description": "Last row of the koota table: the total points."
+  },
+  "reportColAspect": "Aspect",
+  "@reportColAspect": {
+    "description": "Table column: the angle between two planets (conjunction, trine, ...)."
+  },
+  "reportColOrb": "Orb",
+  "@reportColOrb": {
+    "description": "Table column: how far an aspect is from exact, in degrees."
+  },
+  "reportMainPeriods": "Main periods from now",
+  "@reportMainPeriods": {
+    "description": "Heading of the table of the current and coming Mahadashas."
+  },
+  "reportSubPeriodsOf": "Sub-periods (Antardasha) of the {name} Mahadasha",
+  "@reportSubPeriodsOf": {
+    "description": "Heading of the table of sub-periods within the Mahadasha running now.",
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "reportAspectsHeading": "Aspects in the chart",
+  "reportAspectsNote": "Major aspects only. Allowed orbs: 8° for conjunction and opposition, 7° for trine and square, 5° for sextile, and 2° more when the Sun or Moon is involved.",
+  "reportAspectConjunction": "Conjunction",
+  "reportAspectSextile": "Sextile",
+  "reportAspectSquare": "Square",
+  "reportAspectTrine": "Trine",
+  "reportAspectOpposition": "Opposition",
+  "reportHonestTitle": "What astrology can and cannot claim",
+  "reportHonestBody": "The planet positions in this report are real astronomy. They were calculated on the phone with the Swiss Ephemeris, and anyone can check them against a published ephemeris.\n\nEverything else (yogas, doshas, dasha periods, match points and their meanings) is what the classical texts say, according to this calculation. Schools and almanacs differ in their rules, and careful scientific tests have not found that birth charts predict personality, events or the success of a marriage.\n\nRead this report as a traditional, symbolic map, not as a verdict. Please do not make decisions about marriage, health, money or anyone's future from it alone.",
+  "varshTab": "Varshphal",
+  "@varshTab": {
+    "description": "Chart tab for the Tajik annual chart (Varshphal)"
+  },
+  "varshIntro": "The Tajik annual chart: a chart for the moment the Sun returns to its birth position in the sidereal zodiac, read for the year that follows.",
+  "varshYear": "Year {n} of life",
+  "@varshYear": {
+    "placeholders": {
+      "n": {
+        "type": "String"
+      }
+    }
+  },
+  "varshYearRange": "{from} to {to}",
+  "@varshYearRange": {
+    "placeholders": {
+      "from": {
+        "type": "String"
+      },
+      "to": {
+        "type": "String"
+      }
+    }
+  },
+  "varshCurrent": "Current year",
+  "varshReturn": "Solar return",
+  "varshReturnMoment": "The Sun returns to its birth position on {date}.",
+  "@varshReturnMoment": {
+    "placeholders": {
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "varshPlace": "Cast for {place}",
+  "@varshPlace": {
+    "placeholders": {
+      "place": {
+        "type": "String"
+      }
+    }
+  },
+  "varshChangePlace": "Change place",
+  "varshUseBirthplace": "Use birthplace",
+  "varshPlaceNote": "Traditions differ: some cast the year chart for the birthplace, others for where you live that year.",
+  "varshChart": "Varsha chart",
+  "varshDay": "Day return: the Sun is above the horizon.",
+  "varshNight": "Night return: the Sun is below the horizon.",
+  "varshMuntha": "Muntha",
+  "varshMunthaIntro": "A point that moves one sign each year from the birth ascendant.",
+  "varshSign": "Sign",
+  "varshHouse": "House from the year's ascendant",
+  "varshLord": "Lord",
+  "varshOffices": "Panchadhikaris (office-bearers)",
+  "varshOfficesIntro": "Five planets hold office for the year; one of them becomes the year lord.",
+  "varshOfficeJanma": "Lord of the birth ascendant",
+  "varshOfficeVarsha": "Lord of the year's ascendant",
+  "varshOfficeMuntha": "Lord of the Muntha",
+  "varshOfficeTriRashi": "Tri-rashi lord",
+  "varshOfficeDinaRatriDay": "Lord of the Sun's sign (day return)",
+  "varshOfficeDinaRatriNight": "Lord of the Moon's sign (night return)",
+  "varshAspectsLagna": "aspects the year's ascendant",
+  "varshNoAspectLagna": "no aspect on the year's ascendant",
+  "varshStrength": "strength {value} of 20",
+  "@varshStrength": {
+    "placeholders": {
+      "value": {
+        "type": "String"
+      }
+    }
+  },
+  "varshYearLord": "Year lord (Varshesha)",
+  "varshYearLordRule": "Chosen by the standard Tajik rule: the strongest office-bearer (by Pancha-vargeeya bala) that aspects the year's ascendant.",
+  "varshYearLordFallback": "None of the five aspects the year's ascendant, so the strongest of them is taken. Texts differ here: some take the Muntha lord or apply further rules.",
+  "varshYearLordNote": "Traditions differ on the year lord: some prefer a friendly aspect over a hostile one, some never let the Moon be year lord, and strength is computed in slightly different ways.",
+  "varshMudda": "Mudda dasha",
+  "varshMuddaIntro": "Vimshottari dasha compressed into this one year: each planet's share of 120 years becomes its share of the year. The first period keeps the balance from your birth star.",
+  "varshNow": "now",
+  "varshAspects": "Tajik aspects",
+  "varshAspectsIntro": "Aspects between the seven planets within their combined orbs (deeptamsha). An applying aspect (Ithasala) is read as matters coming together; a separating one (Ishrafa) as matters passing.",
+  "varshApplying": "Ithasala (applying)",
+  "varshSeparating": "Ishrafa (separating)",
+  "varshAngle0": "conjunction",
+  "varshAngle60": "sextile (friendly)",
+  "varshAngle90": "square (hostile)",
+  "varshAngle120": "trine (friendly)",
+  "varshAngle180": "opposition (hostile)",
+  "varshOrb": "{value}° from exact",
+  "@varshOrb": {
+    "placeholders": {
+      "value": {
+        "type": "String"
+      }
+    }
+  },
+  "varshNoAspects": "No Tajik aspects within orb this year.",
+  "varshNote": "Varshphal follows Tajika Neelakanthi as presented by B.V. Raman. The sidereal return uses your ayanamsa setting. Shown according to this calculation: it describes what the tradition says, not what must happen.",
+  "babyNamesTitle": "Baby name ideas",
+  "@babyNamesTitle": {
+    "description": "Title of the baby name tool (More screen and app bar)."
+  },
+  "babyNamesSubtitle": "The traditional first syllable from the birth nakshatra, with name ideas",
+  "@babyNamesSubtitle": {
+    "description": "Subtitle of the baby name tool on the More screen."
+  },
+  "babyNamesIntro": "Tradition gives each quarter (pada) of the 27 nakshatras a syllable. A name that begins with the syllable of the Moon's pada at birth is said to suit the child.",
+  "@babyNamesIntro": {
+    "description": "Short introduction at the top of the baby name tool."
+  },
+  "babyNamesFromProfile": "From a profile",
+  "@babyNamesFromProfile": {
+    "description": "Segment: take the nakshatra from a saved profile's chart."
+  },
+  "babyNamesByHand": "Pick by hand",
+  "@babyNamesByHand": {
+    "description": "Segment: choose the nakshatra and pada yourself."
+  },
+  "babyNamesPerson": "Baby's profile",
+  "@babyNamesPerson": {
+    "description": "Label of the profile picker."
+  },
+  "babyNamesNakshatra": "Nakshatra",
+  "@babyNamesNakshatra": {
+    "description": "Label of the nakshatra picker."
+  },
+  "babyNamesPada": "Pada",
+  "@babyNamesPada": {
+    "description": "Label of the pada (quarter of a nakshatra) picker."
+  },
+  "babyNamesMoonIn": "Moon in {nakshatra}, pada {pada}",
+  "@babyNamesMoonIn": {
+    "description": "Where the Moon was at birth.",
+    "placeholders": {
+      "nakshatra": {
+        "type": "String"
+      },
+      "pada": {
+        "type": "int"
+      }
+    }
+  },
+  "babyNamesSyllable": "Starting syllable",
+  "@babyNamesSyllable": {
+    "description": "Heading of the card that shows the naming syllable."
+  },
+  "babyNamesApproxNote": "Without a birth time the Moon's position is approximate, so the pada may differ. If you know the nakshatra and pada from a panchang, pick them by hand.",
+  "@babyNamesApproxNote": {
+    "description": "Shown when the profile has no birth time."
+  },
+  "babyNamesIdeas": "Name ideas",
+  "@babyNamesIdeas": {
+    "description": "Heading of the list of names."
+  },
+  "babyNamesFilterAll": "All",
+  "@babyNamesFilterAll": {
+    "description": "List filter: show all names."
+  },
+  "babyNamesFilterBoy": "Boy names",
+  "@babyNamesFilterBoy": {
+    "description": "List filter chosen by the parent: names usually given to boys."
+  },
+  "babyNamesFilterGirl": "Girl names",
+  "@babyNamesFilterGirl": {
+    "description": "List filter chosen by the parent: names usually given to girls."
+  },
+  "babyNamesFilterNote": "This filter only narrows the list by how names are usually used. Nothing here is worked out from a chart.",
+  "@babyNamesFilterNote": {
+    "description": "Note under the boy/girl filter; the app never predicts a baby's sex."
+  },
+  "babyNamesTagBoy": "Boy",
+  "@babyNamesTagBoy": {
+    "description": "Small tag on a name usually given to boys."
+  },
+  "babyNamesTagGirl": "Girl",
+  "@babyNamesTagGirl": {
+    "description": "Small tag on a name usually given to girls."
+  },
+  "babyNamesTagBoth": "Either",
+  "@babyNamesTagBoth": {
+    "description": "Small tag on a name given to both boys and girls."
+  },
+  "babyNamesNearest": "Few well-known names begin with exactly this sound. Many families use the nearest sound, {syllable}:",
+  "@babyNamesNearest": {
+    "description": "Shown when names for a rare retroflex sound are replaced by the nearest sound.",
+    "placeholders": {
+      "syllable": {
+        "type": "String"
+      }
+    }
+  },
+  "babyNamesNone": "Few or no well-known names begin with this sound. Families often choose the syllable of another pada of the same nakshatra.",
+  "@babyNamesNone": {
+    "description": "Shown when no names are listed for the syllable."
+  },
+  "babyNamesNoneFiltered": "No names in this list match the filter.",
+  "@babyNamesNoneFiltered": {
+    "description": "Shown when the boy/girl filter leaves no names."
+  },
+  "babyNamesOtherPadas": "Syllables of the other padas",
+  "@babyNamesOtherPadas": {
+    "description": "Heading of chips with the syllables of the same nakshatra's other padas."
+  },
+  "babyNamesTradition": "The naming syllable is a tradition, not a rule. Any name you love is a good name.",
+  "@babyNamesTradition": {
+    "description": "Reassuring note at the end of the tool."
+  },
+  "babyNamesVowelNote": "Short and long vowels (such as i and ī), e and ai, and o and au are counted together, as is usual.",
+  "@babyNamesVowelNote": {
+    "description": "Note on how names are grouped by their first sound."
+  },
+  "babyNamesAdultsOnly": "This tool is available for adults only.",
+  "@babyNamesAdultsOnly": {
+    "description": "Shown in teen mode."
+  },
+  "learnTitle": "Learn astrology",
+  "@learnTitle": {
+    "description": "Title of the learning tool (More screen and app bar)."
+  },
+  "learnSubtitle": "A lesson a day and a glossary of terms",
+  "@learnSubtitle": {
+    "description": "Subtitle of the learning tool on the More screen."
+  },
+  "learnIntro": "Short lessons on how astrology works, each separating astronomy, which you can check, from tradition.",
+  "@learnIntro": {
+    "description": "Introduction on the Today tab."
+  },
+  "learnTabToday": "Today",
+  "@learnTabToday": {
+    "description": "Tab with the lesson of the day."
+  },
+  "learnTabLessons": "Lessons",
+  "@learnTabLessons": {
+    "description": "Tab with all lessons."
+  },
+  "learnTabGlossary": "Glossary",
+  "@learnTabGlossary": {
+    "description": "Tab with the glossary of terms."
+  },
+  "learnLessonOfDay": "Lesson of the day",
+  "@learnLessonOfDay": {
+    "description": "Heading of today's lesson card."
+  },
+  "learnProgress": "{done} of {total} lessons done",
+  "@learnProgress": {
+    "description": "Progress through the bundled lessons.",
+    "placeholders": {
+      "done": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "learnLessonN": "Lesson {n}",
+  "@learnLessonN": {
+    "description": "Number of a lesson in the course.",
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "learnMarkDone": "Mark as done",
+  "@learnMarkDone": {
+    "description": "Button that marks a lesson as done."
+  },
+  "learnMarkNotDone": "Mark as not done",
+  "@learnMarkNotDone": {
+    "description": "Button that clears the done mark of a lesson."
+  },
+  "learnDone": "Done",
+  "@learnDone": {
+    "description": "Shown on a lesson that is marked as done."
+  },
+  "learnNext": "Next lesson",
+  "@learnNext": {
+    "description": "Button that opens the next lesson."
+  },
+  "learnRead": "Read",
+  "@learnRead": {
+    "description": "Button that opens a lesson."
+  },
+  "learnBrowseAll": "Browse all lessons",
+  "@learnBrowseAll": {
+    "description": "Button that opens the list of all lessons."
+  },
+  "learnBeginner": "Beginner",
+  "@learnBeginner": {
+    "description": "Heading of the beginner lessons."
+  },
+  "learnIntermediate": "Intermediate",
+  "@learnIntermediate": {
+    "description": "Heading of the intermediate lessons."
+  },
+  "learnFromFeed": "New lessons",
+  "@learnFromFeed": {
+    "description": "Heading of extra lessons that arrived with the optional daily feed."
+  },
+  "learnSearchHint": "Search terms",
+  "@learnSearchHint": {
+    "description": "Hint text of the glossary search field."
+  },
+  "learnNoResults": "No terms match your search.",
+  "@learnNoResults": {
+    "description": "Shown when the glossary search finds nothing."
+  },
+  "learnAstronomyTradition": "Astronomy and tradition",
+  "@learnAstronomyTradition": {
+    "description": "Heading of the note that separates measurable astronomy from tradition."
+  },
+  "skyNowTitle": "Sky now",
+  "skyNowSubtitle": "Moon phase, void-of-course Moon and retrogrades",
+  "skyTodayTitle": "Sky today",
+  "skyPhaseNew": "New Moon",
+  "skyPhaseWaxingCrescent": "Waxing crescent",
+  "skyPhaseFirstQuarter": "First quarter",
+  "skyPhaseWaxingGibbous": "Waxing gibbous",
+  "skyPhaseFull": "Full Moon",
+  "skyPhaseWaningGibbous": "Waning gibbous",
+  "skyPhaseLastQuarter": "Last quarter",
+  "skyPhaseWaningCrescent": "Waning crescent",
+  "skyMoonPhase": "Moon phase",
+  "skyLit": "{percent}% lit",
+  "@skyLit": {
+    "description": "Lit fraction of the Moon's disc.",
+    "placeholders": {
+      "percent": {
+        "type": "String"
+      }
+    }
+  },
+  "skyNextPhases": "Next phases",
+  "skyMoonInSign": "Moon in {sign}",
+  "@skyMoonInSign": {
+    "description": "The sign the Moon is in now.",
+    "placeholders": {
+      "sign": {
+        "type": "String"
+      }
+    }
+  },
+  "skyMoonEnters": "Enters {sign}: {time}",
+  "@skyMoonEnters": {
+    "description": "When the Moon enters the next sign.",
+    "placeholders": {
+      "sign": {
+        "type": "String"
+      },
+      "time": {
+        "type": "String"
+      }
+    }
+  },
+  "skyZodiacSidereal": "Sidereal signs (Vedic)",
+  "skyZodiacTropical": "Tropical signs (Western)",
+  "skyVoidTitle": "Void-of-course Moon (Western)",
+  "skyVoidNow": "Void now, until {time}",
+  "@skyVoidNow": {
+    "description": "The Moon is void of course now, until a time.",
+    "placeholders": {
+      "time": {
+        "type": "String"
+      }
+    }
+  },
+  "skyVoidNext": "Next void: {start} – {end}",
+  "@skyVoidNext": {
+    "description": "The next void-of-course period, start and end time.",
+    "placeholders": {
+      "start": {
+        "type": "String"
+      },
+      "end": {
+        "type": "String"
+      }
+    }
+  },
+  "skyVoidLastAspect": "Last aspect: {aspect}, Moon and {planet}",
+  "@skyVoidLastAspect": {
+    "description": "The aspect (e.g. 'trine (120°)') and planet that open the void.",
+    "placeholders": {
+      "aspect": {
+        "type": "String"
+      },
+      "planet": {
+        "type": "String"
+      }
+    }
+  },
+  "skyVoidWholeSign": "The Moon makes no major aspect in this sign, so it is void for the whole sign.",
+  "skyVoidExplain": "A Western idea: the time from the Moon's last major aspect (conjunction, sextile, square, trine or opposition) to the Sun, Mercury, Venus, Mars, Jupiter or Saturn until it changes sign. Many Western astrologers avoid starting new things then. Vedic astrology does not use it.",
+  "skyAspectConjunction": "conjunction (0°)",
+  "skyAspectSextile": "sextile (60°)",
+  "skyAspectSquare": "square (90°)",
+  "skyAspectTrine": "trine (120°)",
+  "skyAspectOpposition": "opposition (180°)",
+  "skyRetroTitle": "Retrograde now",
+  "skyRetroNone": "No planet is retrograde right now.",
+  "skyRetroSince": "Stationed retrograde: {date}",
+  "@skyRetroSince": {
+    "description": "Date the planet turned retrograde.",
+    "placeholders": {
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "skyRetroUntil": "Stations direct: {date}",
+  "@skyRetroUntil": {
+    "description": "Date the planet turns direct.",
+    "placeholders": {
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "skyUpcomingTitle": "Next 30 days",
+  "skyUpcomingNone": "No stations or sign changes in the next 30 days.",
+  "skyEventIngress": "{planet} enters {sign}",
+  "@skyEventIngress": {
+    "description": "A planet entering a sign.",
+    "placeholders": {
+      "planet": {
+        "type": "String"
+      },
+      "sign": {
+        "type": "String"
+      }
+    }
+  },
+  "skyEventRetro": "{planet} stations retrograde ({sign})",
+  "@skyEventRetro": {
+    "description": "A planet stationing retrograde, with its sign.",
+    "placeholders": {
+      "planet": {
+        "type": "String"
+      },
+      "sign": {
+        "type": "String"
+      }
+    }
+  },
+  "skyEventDirect": "{planet} stations direct ({sign})",
+  "@skyEventDirect": {
+    "description": "A planet stationing direct, with its sign.",
+    "placeholders": {
+      "planet": {
+        "type": "String"
+      },
+      "sign": {
+        "type": "String"
+      }
+    }
+  },
+  "skyTimesFor": "Times for {place}",
+  "@skyTimesFor": {
+    "description": "Times are shown for this Panchang place.",
+    "placeholders": {
+      "place": {
+        "type": "String"
+      }
+    }
+  },
+  "skyRetroList": "Retrograde: {planets}",
+  "@skyRetroList": {
+    "description": "Comma-separated list of retrograde planets.",
+    "placeholders": {
+      "planets": {
+        "type": "String"
+      }
+    }
+  },
+  "skyNoRetroShort": "No planet retrograde",
+  "skyNote": "Phase times are the same moment everywhere on Earth; signs follow the system you chose in Settings.",
+  "skyRetroExplain": "A planet looks retrograde when Earth overtakes it (or it overtakes Earth), so it seems to move backwards against the stars. A station is the day it seems to stand still.",
+  "widgetTimingsTitle": "Choghadiya · {place}",
+  "@widgetTimingsTitle": {
+    "description": "Home-screen Timings widget title with the Panchang place.",
+    "placeholders": {
+      "place": {
+        "type": "String"
+      }
+    }
+  },
+  "widgetTimingsGood": "Good",
+  "@widgetTimingsGood": {
+    "description": "Badge for an auspicious choghadiya on the widget."
+  },
+  "widgetTimingsAvoid": "Avoid",
+  "@widgetTimingsAvoid": {
+    "description": "Badge for an inauspicious choghadiya on the widget."
+  },
+  "widgetTimingsUntil": "until {time}",
+  "@widgetTimingsUntil": {
+    "description": "The current choghadiya lasts until this time.",
+    "placeholders": {
+      "time": {
+        "type": "String"
+      }
+    }
+  },
+  "widgetTimingsNextIn": "Next: {name} in",
+  "@widgetTimingsNextIn": {
+    "description": "Followed by a countdown clock (h:mm:ss) to the next choghadiya.",
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "widgetRahuStartsIn": "Rahu Kaal starts in",
+  "@widgetRahuStartsIn": {
+    "description": "Followed by a countdown clock to the start of Rahu Kaal."
+  },
+  "widgetRahuEndsIn": "Rahu Kaal ends in",
+  "@widgetRahuEndsIn": {
+    "description": "Followed by a countdown clock to the end of Rahu Kaal."
+  },
+  "possLifeSituation": "Life situation",
+  "@possLifeSituation": {
+    "description": "Optional profile section: relationship and work status, used to tailor advice"
+  },
+  "possLifeSituationInfo": "Optional. Readings then show only the advice that fits. Kept on this phone only, never shared.",
+  "possRelationship": "Relationship",
+  "possWork": "Work",
+  "possMarried": "Married",
+  "possPartnered": "In a relationship",
+  "possSingle": "Single",
+  "possUnmarried": "Not married",
+  "@possUnmarried": {
+    "description": "Label for advice meant for anyone not married (single or in a relationship)"
+  },
+  "possJob": "Job",
+  "@possJob": {
+    "description": "Work status: employed in a job"
+  },
+  "possBusiness": "Business",
+  "@possBusiness": {
+    "description": "Work status: runs own business"
+  },
+  "possStudent": "Student",
+  "possHomemaker": "Homemaker",
+  "possRetired": "Retired",
+  "possSeeking": "Looking for work",
+  "possHome": "Homemaker or retired",
+  "possTitle": "What it could mean",
+  "@possTitle": {
+    "description": "Header above 'if you are married / single / in a job…' advice lines in a reading"
+  },
+  "possBeCareful": "Be careful",
+  "possSetSituation": "Set your situation to see only what fits you",
+  "possChangeSituation": "Change situation",
+  "possDone": "Done",
+  "possWhatThisMeans": "What this means for you",
+  "possNote": "Traditional meanings, not certainties. Your own choices matter more.",
+  "possDashaTitle": "{planet} period",
+  "@possDashaTitle": {
+    "description": "Sub-header for advice about the running main dasha period, e.g. 'Saturn period'",
+    "placeholders": {
+      "planet": {
+        "type": "String"
+      }
+    }
+  }
 }

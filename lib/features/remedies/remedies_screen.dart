@@ -9,6 +9,7 @@ import '../../core/astro/constants.dart';
 import '../../core/astro/settings.dart';
 import '../../core/content/remedies/remedies_content.dart';
 import '../../l10n/app_localizations.dart';
+import '../../ui/widgets/profile_switcher.dart';
 import '../../ui/widgets/common.dart';
 import 'personal_remedies.dart';
 import '../../ui/i18n.dart';
@@ -28,7 +29,7 @@ class RemediesScreen extends ConsumerWidget {
       child: Scaffold(
         appBar: AppBar(
           title: Text(l.remedyTitle),
-          actions: const [ToolInfoButton(toolId: 'remedies')],
+          actions: const [ProfileSwitcherButton(), ToolInfoButton(toolId: 'remedies')],
           bottom: TabBar(
             isScrollable: true,
             tabAlignment: TabAlignment.start,

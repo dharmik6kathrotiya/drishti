@@ -5,11 +5,14 @@ import 'package:flutter/material.dart';
 
 import 'koota_detail_sheet.dart';
 import 'match_advice_card.dart';
+import 'match_checks.dart';
+import 'porutham_result.dart';
 
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:go_router/go_router.dart';
 
 import '../../app/providers.dart';
+import '../reports/report_share.dart';
 import '../../app/shell_back.dart';
 import '../../core/astro/constants.dart';
 import '../../core/astro/settings.dart';
@@ -22,6 +25,7 @@ import '../../core/models/profile.dart';
 import '../../l10n/app_localizations.dart';
 import '../../ui/format.dart';
 import '../../ui/widgets/common.dart';
+import '../../ui/widgets/option_picker.dart';
 import '../../ui/widgets/tool_info_button.dart';
 
 class MatchingScreen extends ConsumerStatefulWidget {
@@ -31,9 +35,20 @@ class MatchingScreen extends ConsumerStatefulWidget {
   ConsumerState<MatchingScreen> createState() => _MatchingScreenState();
 }
 
+/// The Vedic matching method shown on the Match tab.
+enum MatchMethod { ashtakoot, porutham }
+
 class _MatchingScreenState extends ConsumerState<MatchingScreen> {
   String? _boyId;
   String? _girlId;
+
+  /// Chosen matching method; null follows the app language's default.
+  MatchMethod? _method;
+
+  /// Porutham is the custom in Tamil Nadu, Andhra, Telangana, Karnataka and
+  /// Kerala; Ashtakoot elsewhere.
+  static MatchMethod recommendedFor(String languageCode) =>
+      const {'ta', 'te', 'kn', 'ml'}.contains(languageCode) ? MatchMethod.porutham : MatchMethod.ashtakoot;
 
   /// The pair whose result was unlocked with a rewarded ad.
   String? _shownPair;
@@ -51,6 +66,15 @@ class _MatchingScreenState extends ConsumerState<MatchingScreen> {
   void initState() {
     super.initState();
     ShellBack.add(3, _back); // the Match tab
+    // The selected profile starts on their side (by gender, when known).
+    final p = ref.read(activeProfileProvider);
+    if (p != null && p.hasDate) {
+      if (p.gender == Gender.female) {
+        _girlId = p.id;
+      } else if (p.gender == Gender.male) {
+        _boyId = p.id;
+      }
+    }
   }
 
   @override
@@ -67,6 +91,8 @@ class _MatchingScreenState extends ConsumerState<MatchingScreen> {
 
     Widget body;
     _resultVisible = false;
+    // The pair whose result is on screen, for the PDF report.
+    (Profile, Profile)? shown;
     if (settings.isTeen) {
       body = EmptyState(icon: Icons.favorite_border, title: l.matchTeenTitle, message: l.matchTeenBody);
     } else if (profiles.length < 2) {
@@ -80,6 +106,10 @@ class _MatchingScreenState extends ConsumerState<MatchingScreen> {
       final boy = profiles.where((p) => p.id == _boyId).firstOrNull;
       final girl = profiles.where((p) => p.id == _girlId).firstOrNull;
       _resultVisible = boy != null && girl != null && _shownPair == '${boy.id}|${girl.id}';
+      if (_resultVisible) shown = (boy!, girl!);
+      final vedic = settings.calc.system == AstroSystem.vedic;
+      final recommended = recommendedFor(Localizations.localeOf(context).languageCode);
+      final method = _method ?? recommended;
       body = ListView(
         padding: const EdgeInsets.fromLTRB(16, 0, 16, 24),
         children: [
@@ -105,6 +135,10 @@ class _MatchingScreenState extends ConsumerState<MatchingScreen> {
             selected: girl,
             onChanged: (p) => setState(() => _girlId = p?.id),
           ),
+          if (vedic) ...[
+            const SizedBox(height: 8),
+            _MethodPicker(method: method, recommended: recommended, onChanged: (m) => setState(() => _method = m)),
+          ],
           const SizedBox(height: 16),
           if (boy != null && girl != null && _shownPair != '${boy.id}|${girl.id}')
             FilledButton.icon(
@@ -116,9 +150,11 @@ class _MatchingScreenState extends ConsumerState<MatchingScreen> {
               },
             )
           else if (boy != null && girl != null)
-            settings.calc.system == AstroSystem.vedic
-                ? _VedicResult(boy: boy, girl: girl, calc: settings.calc)
-                : _WesternResult(a: boy, b: girl, calc: settings.calc),
+            !vedic
+                ? _WesternResult(a: boy, b: girl, calc: settings.calc)
+                : method == MatchMethod.porutham
+                ? PoruthamResultView(groom: boy, bride: girl, calc: settings.calc)
+                : _VedicResult(boy: boy, girl: girl, calc: settings.calc),
           const BannerSlot(),
         ],
       );
@@ -129,9 +165,104 @@ class _MatchingScreenState extends ConsumerState<MatchingScreen> {
       appBar: AppBar(
         backgroundColor: Colors.transparent,
         title: Text(l.matchTitle),
-        actions: const [ToolInfoButton(toolId: 'matching')],
+        actions: [
+          if (shown != null)
+            Builder(
+              // Anchors the iPad share sheet to this button.
+              builder: (ctx) => IconButton(
+                icon: const Icon(Icons.picture_as_pdf_outlined),
+                tooltip: l.reportSharePdf,
+                onPressed: () => shareMatchReport(
+                  ctx,
+                  ref,
+                  shown!.$1,
+                  shown.$2,
+                  porutham:
+                      (_method ?? recommendedFor(Localizations.localeOf(ctx).languageCode)) == MatchMethod.porutham,
+                ),
+              ),
+            ),
+          const ToolInfoButton(toolId: 'matching'),
+        ],
       ),
       body: body,
+    );
+  }
+}
+
+/// Ashtakoot or 10 Porutham, with the recommended one tagged and a guide.
+class _MethodPicker extends StatelessWidget {
+  const _MethodPicker({required this.method, required this.recommended, required this.onChanged});
+  final MatchMethod method;
+  final MatchMethod recommended;
+  final ValueChanged<MatchMethod> onChanged;
+
+  @override
+  Widget build(BuildContext context) {
+    final l = AppLocalizations.of(context);
+    final theme = Theme.of(context);
+    String label(MatchMethod m) => m == MatchMethod.porutham ? l.poruMethodPorutham : l.poruMethodAshtakoot;
+    return Material(
+      color: theme.colorScheme.surfaceContainerHigh,
+      borderRadius: BorderRadius.circular(14),
+      child: InkWell(
+        borderRadius: BorderRadius.circular(14),
+        onTap: () async {
+          final m = await showOptionPicker<MatchMethod>(
+            context,
+            title: l.poruMethod,
+            selected: method,
+            options: [
+              for (final m in MatchMethod.values)
+                PickOption(
+                  value: m,
+                  label: label(m),
+                  description: m == MatchMethod.porutham ? l.poruMethodPoruthamDesc : l.poruMethodAshtakootDesc,
+                  recommended: m == recommended,
+                ),
+            ],
+          );
+          if (m != null) onChanged(m);
+        },
+        child: Padding(
+          padding: const EdgeInsets.fromLTRB(14, 6, 4, 6),
+          child: Row(
+            children: [
+              const Icon(Icons.rule, size: 20),
+              const SizedBox(width: 10),
+              Expanded(
+                child: Column(
+                  crossAxisAlignment: CrossAxisAlignment.start,
+                  children: [
+                    Text(l.poruMethod, style: theme.textTheme.bodySmall),
+                    Wrap(
+                      spacing: 6,
+                      crossAxisAlignment: WrapCrossAlignment.center,
+                      children: [
+                        Text(label(method), style: theme.textTheme.titleSmall),
+                        if (method == recommended)
+                          Container(
+                            padding: const EdgeInsets.symmetric(horizontal: 6, vertical: 1),
+                            decoration: BoxDecoration(
+                              color: theme.colorScheme.primaryContainer,
+                              borderRadius: BorderRadius.circular(8),
+                            ),
+                            child: Text(
+                              l.recommended,
+                              style: theme.textTheme.labelSmall?.copyWith(color: theme.colorScheme.onPrimaryContainer),
+                            ),
+                          ),
+                      ],
+                    ),
+                  ],
+                ),
+              ),
+              const Icon(Icons.expand_more),
+              const ToolInfoButton(toolId: 'porutham', compact: true),
+            ],
+          ),
+        ),
+      ),
     );
   }
 }
@@ -269,6 +400,8 @@ class _VedicResult extends StatelessWidget {
             ],
           ),
         ),
+        const SizedBox(height: 10),
+        MatchChecks(groom: boy, bride: girl, groomChart: bc, brideChart: gc),
         const SizedBox(height: 10),
         // The chart reasons: Moon positions, each koota's values and score,
         // exceptions and the Manglik factors.

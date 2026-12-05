@@ -5,11 +5,13 @@ import '../../app/providers.dart';
 import '../../core/ai/explain_service.dart';
 import '../../core/astro/chart.dart';
 import '../../core/astro/vedic/doshas.dart';
+import '../../core/horoscope/possibilities.dart';
 import '../../core/i18n/engine_texts.dart';
 import '../../core/models/profile.dart';
 import '../../l10n/app_localizations.dart';
 import '../../ui/format.dart';
 import '../../ui/widgets/common.dart';
+import '../../ui/widgets/possibilities_view.dart';
 import '../ai/explain_sheet.dart';
 import '../../ui/widgets/tool_info_button.dart';
 
@@ -28,6 +30,7 @@ class DoshasTab extends ConsumerWidget implements HasToolGuide {
     final ayanamsa = ref.watch(settingsProvider.select((s) => s.calc.ayanamsa));
     final now = DateTime.now().toUtc();
     final sadeSati = Doshas.sadeSati(chart.moon.sign, now, ayanamsa);
+    final poss = PossibilityTexts.of(Localizations.localeOf(context).languageCode);
     final periods = Doshas.sadeSatiPeriods(chart.moon.sign, profile.birthUtc()!, DateTime.utc(now.year + 40), ayanamsa);
 
     return ListView(
@@ -35,7 +38,7 @@ class DoshasTab extends ConsumerWidget implements HasToolGuide {
       children: [
         SourceNote(l.doshaIntro),
         const SizedBox(height: 12),
-        _DoshaCard(report: Doshas.manglik(chart)),
+        _DoshaCard(report: Doshas.manglik(chart), profile: profile),
         const SizedBox(height: 10),
         SectionCard(
           title: l.sadeSati,
@@ -59,27 +62,36 @@ class DoshasTab extends ConsumerWidget implements HasToolGuide {
               const SizedBox(height: 10),
               Text(l.sadeSatiPeriods, style: Theme.of(context).textTheme.titleSmall),
               for (final (s, e) in periods) Text('• ${Fmt.dateShort(s)} → ${Fmt.dateShort(e)}'),
+              if (sadeSati.running)
+                PossibilitiesView(
+                  profile: profile,
+                  title: l.possWhatThisMeans,
+                  possibilities: poss.forSadeSati(),
+                  careful: poss.sadeSatiCareful(),
+                ),
               const SizedBox(height: 8),
               SourceNote(l.sadeSatiSource),
             ],
           ),
         ),
         const SizedBox(height: 10),
-        _DoshaCard(report: Doshas.kaalSarp(chart)),
+        _DoshaCard(report: Doshas.kaalSarp(chart), profile: profile),
       ],
     );
   }
 }
 
 class _DoshaCard extends StatelessWidget {
-  const _DoshaCard({required this.report});
+  const _DoshaCard({required this.report, required this.profile});
   final DoshaReport report;
+  final Profile profile;
 
   @override
   Widget build(BuildContext context) {
     final l = AppLocalizations.of(context);
     final et = EngineTexts.of(Localizations.localeOf(context).languageCode);
     final mitigations = et.doshaMitigations(report);
+    final poss = PossibilityTexts.of(Localizations.localeOf(context).languageCode);
     return SectionCard(
       title: et.doshaName(report),
       icon: Icons.brightness_5_outlined,
@@ -100,6 +112,13 @@ class _DoshaCard extends StatelessWidget {
             Text(l.mitigatingFactors, style: Theme.of(context).textTheme.titleSmall),
             for (final m in mitigations) Text('• $m'),
           ],
+          if (report.present)
+            PossibilitiesView(
+              profile: profile,
+              title: l.possWhatThisMeans,
+              possibilities: report.id == 'manglik' ? poss.forManglik() : const [],
+              careful: report.id == 'kaalSarp' ? poss.kaalSarpCareful() : null,
+            ),
           if (report.source.isNotEmpty) ...[const SizedBox(height: 8), SourceNote(et.doshaSource(report))],
         ],
       ),

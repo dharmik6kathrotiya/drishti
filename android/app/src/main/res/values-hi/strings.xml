@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="widget_description">आज का पंचांग और आपका दैनिक फल</string>
+    <string name="timings_widget_label">दृष्टि · समय</string>
+    <string name="timings_widget_description">वर्तमान चौघड़िया, अगला चौघड़िया और राहु काल, चलती उलटी गिनती के साथ</string>
+    <string name="timings_preview_title">चौघड़िया · नई दिल्ली</string>
+    <string name="timings_preview_now">अमृत</string>
+    <string name="timings_preview_good">शुभ</string>
+    <string name="timings_preview_next">अगला काल शुरू होने में 1:12:05</string>
+    <string name="timings_preview_rahu">राहु काल शुरू होने में 3:40:10</string>
+</resources>

@@ -1,0 +1,45 @@
+{
+  "widgetTimingsTitle": "Choghadiya · {place}",
+  "@widgetTimingsTitle": {
+    "description": "Home-screen Timings widget title with the Panchang place.",
+    "placeholders": {
+      "place": {
+        "type": "String"
+      }
+    }
+  },
+  "widgetTimingsGood": "Good",
+  "@widgetTimingsGood": {
+    "description": "Badge for an auspicious choghadiya on the widget."
+  },
+  "widgetTimingsAvoid": "Avoid",
+  "@widgetTimingsAvoid": {
+    "description": "Badge for an inauspicious choghadiya on the widget."
+  },
+  "widgetTimingsUntil": "until {time}",
+  "@widgetTimingsUntil": {
+    "description": "The current choghadiya lasts until this time.",
+    "placeholders": {
+      "time": {
+        "type": "String"
+      }
+    }
+  },
+  "widgetTimingsNextIn": "Next: {name} in",
+  "@widgetTimingsNextIn": {
+    "description": "Followed by a countdown clock (h:mm:ss) to the next choghadiya.",
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "widgetRahuStartsIn": "Rahu Kaal starts in",
+  "@widgetRahuStartsIn": {
+    "description": "Followed by a countdown clock to the start of Rahu Kaal."
+  },
+  "widgetRahuEndsIn": "Rahu Kaal ends in",
+  "@widgetRahuEndsIn": {
+    "description": "Followed by a countdown clock to the end of Rahu Kaal."
+  }
+}

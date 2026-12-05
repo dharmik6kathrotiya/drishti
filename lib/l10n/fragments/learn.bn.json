@@ -1,0 +1,23 @@
+{
+  "learnTitle": "জ্যোতিষ শিখুন",
+  "learnSubtitle": "রোজ একটি পাঠ ও পরিভাষার শব্দকোষ",
+  "learnIntro": "জ্যোতিষ কীভাবে কাজ করে তা নিয়ে ছোট ছোট পাঠ, প্রতিটিতে যাচাই করা যায় এমন জ্যোতির্বিজ্ঞানকে ঐতিহ্য থেকে আলাদা করে দেখানো হয়েছে।",
+  "learnTabToday": "আজ",
+  "learnTabLessons": "পাঠ",
+  "learnTabGlossary": "শব্দকোষ",
+  "learnLessonOfDay": "আজকের পাঠ",
+  "learnProgress": "{total}টি পাঠের মধ্যে {done}টি শেষ",
+  "learnLessonN": "পাঠ {n}",
+  "learnMarkDone": "শেষ হয়েছে বলে চিহ্নিত করুন",
+  "learnMarkNotDone": "শেষ হয়নি বলে চিহ্নিত করুন",
+  "learnDone": "শেষ",
+  "learnNext": "পরের পাঠ",
+  "learnRead": "পড়ুন",
+  "learnBrowseAll": "সব পাঠ দেখুন",
+  "learnBeginner": "শুরুর স্তর",
+  "learnIntermediate": "মধ্যম স্তর",
+  "learnFromFeed": "নতুন পাঠ",
+  "learnSearchHint": "শব্দ খুঁজুন",
+  "learnNoResults": "আপনার খোঁজের সঙ্গে কোনো শব্দ মেলেনি।",
+  "learnAstronomyTradition": "জ্যোতির্বিজ্ঞান ও ঐতিহ্য"
+}

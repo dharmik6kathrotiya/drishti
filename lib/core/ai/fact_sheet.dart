@@ -112,6 +112,12 @@ class FactSheet {
     final b = StringBuffer()
       ..writeln('PERSON: ${profile.name}')
       ..writeln('SYSTEM: ${vedic ? 'Vedic (sidereal, ${settings.ayanamsa.label})' : 'Western (tropical)'}');
+    // Optional life situation the user gave, so advice can fit it.
+    final situation = [
+      if (profile.relationship != null) profile.relationship!.name,
+      if (profile.work != null) profile.work!.name,
+    ];
+    if (situation.isNotEmpty) b.writeln('SITUATION: ${situation.join(', ')}');
     for (final f in facts) {
       if (f.kind == FactKind.longevity && !longevity) continue;
       if (f.kind == FactKind.period && !periods) continue;

@@ -42,7 +42,8 @@ class _MuhuratScreenState extends ConsumerState<MuhuratScreen> {
   MuhuratActivity _activity = MuhuratActivity.vehiclePurchase;
   late DateTime _from;
   late DateTime _to;
-  String? _profileId;
+  /// Starts on the selected profile (the user can pick "general" instead).
+  late String? _profileId = _selectedWithDate(ref);
   bool _kharmas = true, _combust = true, _chaturmas = true;
   bool _busy = false;
   List<MuhuratWindow>? _results;
@@ -317,4 +318,9 @@ class _WindowCard extends StatelessWidget {
       ),
     );
   }
+}
+
+String? _selectedWithDate(WidgetRef ref) {
+  final p = ref.read(activeProfileProvider);
+  return p != null && p.hasDate ? p.id : null;
 }

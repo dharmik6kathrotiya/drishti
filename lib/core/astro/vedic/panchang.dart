@@ -128,6 +128,8 @@ class Panchang {
     required this.lunarMonthAmanta,
     required this.lunarMonthPurnimanta,
     required this.isAdhikaMasa,
+    required this.amantaMonthIndex,
+    required this.purnimantaMonthIndex,
     required this.vikramSamvat,
     required this.shakaSamvat,
     required this.rahuKaal,
@@ -156,6 +158,11 @@ class Panchang {
   final String lunarMonthAmanta;
   final String lunarMonthPurnimanta;
   final bool isAdhikaMasa;
+
+  /// Month indexes (0 = Chaitra ... 11 = Phalguna) behind the two labels
+  /// above. [isAdhikaMasa] applies to both.
+  final int amantaMonthIndex;
+  final int purnimantaMonthIndex;
   final int vikramSamvat;
   final int shakaSamvat;
   final TimeSpan rahuKaal;
@@ -318,8 +325,10 @@ class PanchangCalculator {
       moonSign: Sign.fromLongitude(moonSid),
       sunSign: Sign.fromLongitude(sunSid),
       lunarMonthAmanta: (month.adhika ? 'Adhika ' : '') + lunarMonthNames[month.amantaIndex],
-      lunarMonthPurnimanta: lunarMonthNames[month.purnimantaIndex],
+      lunarMonthPurnimanta: (month.adhika ? 'Adhika ' : '') + lunarMonthNames[month.purnimantaIndex],
       isAdhikaMasa: month.adhika,
+      amantaMonthIndex: month.amantaIndex,
+      purnimantaMonthIndex: month.purnimantaIndex,
       vikramSamvat: vikram,
       shakaSamvat: vikram - 135,
       rahuKaal: part(jdRise, dayLen, rahuPart[vara], 8, 'Rahu Kaal', good: false),
@@ -364,8 +373,10 @@ class PanchangCalculator {
     final amanta = (s1.index + 1) % 12;
     // No sankranti between the two new moons -> adhika (extra) month.
     final adhika = s1 == s2;
-    // Purnimanta: the Krishna paksha belongs to the following month.
-    final purnimanta = tithiNum > 15 ? (amanta + 1) % 12 : amanta;
+    // Purnimanta: the Krishna paksha belongs to the following month, except
+    // in an adhika month, whose both halves keep the adhika name (e.g. 2023:
+    // Adhika Shravana Shukla, then Adhika Shravana Krishna).
+    final purnimanta = tithiNum > 15 && !adhika ? (amanta + 1) % 12 : amanta;
     return (amantaIndex: amanta, purnimantaIndex: purnimanta, adhika: adhika);
   }
 }

@@ -1,0 +1,23 @@
+{
+  "learnTitle": "ज्योतिष सीखें",
+  "learnSubtitle": "रोज़ एक पाठ और शब्दों की शब्दावली",
+  "learnIntro": "ज्योतिष कैसे काम करता है, इस पर छोटे पाठ, हर एक में खगोल विज्ञान, जिसे आप जाँच सकते हैं, परंपरा से अलग करके बताया गया है।",
+  "learnTabToday": "आज",
+  "learnTabLessons": "पाठ",
+  "learnTabGlossary": "शब्दावली",
+  "learnLessonOfDay": "आज का पाठ",
+  "learnProgress": "{total} में से {done} पाठ पूरे",
+  "learnLessonN": "पाठ {n}",
+  "learnMarkDone": "पूरा हुआ चिह्नित करें",
+  "learnMarkNotDone": "अधूरा चिह्नित करें",
+  "learnDone": "पूरा हुआ",
+  "learnNext": "अगला पाठ",
+  "learnRead": "पढ़ें",
+  "learnBrowseAll": "सभी पाठ देखें",
+  "learnBeginner": "शुरुआती",
+  "learnIntermediate": "मध्यम स्तर",
+  "learnFromFeed": "नए पाठ",
+  "learnSearchHint": "शब्द खोजें",
+  "learnNoResults": "आपकी खोज से कोई शब्द मेल नहीं खाता।",
+  "learnAstronomyTradition": "खगोल विज्ञान और परंपरा"
+}

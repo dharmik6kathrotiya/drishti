@@ -4,6 +4,7 @@ import 'package:flutter_riverpod/flutter_riverpod.dart';
 import '../../app/providers.dart';
 import '../../core/ai/ai_memory.dart';
 import '../../l10n/app_localizations.dart';
+import '../../ui/widgets/profile_switcher.dart';
 import '../../ui/format.dart';
 import '../../ui/widgets/common.dart';
 import 'ai_providers.dart';
@@ -66,7 +67,7 @@ class _MemoryScreenState extends ConsumerState<MemoryScreen> {
     return Scaffold(
       appBar: AppBar(
         title: Text(l.aiMemoryTitle),
-        actions: const [ToolInfoButton(toolId: 'ai_guide')],
+        actions: const [ProfileSwitcherButton(), ToolInfoButton(toolId: 'ai_guide')],
       ),
       body: memoryAsync.when(
         loading: () => const Center(child: CircularProgressIndicator()),

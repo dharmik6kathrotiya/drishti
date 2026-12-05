@@ -82,6 +82,11 @@ class _FestivalCalendarScreenState extends ConsumerState<FestivalCalendarScreen>
         actions: [
           const ToolInfoButton(toolId: 'festivals'),
           IconButton(
+            tooltip: l.calTitle,
+            icon: const Icon(Icons.calendar_month_outlined),
+            onPressed: () => context.push('/festivals/calendar'),
+          ),
+          IconButton(
             tooltip: l.festOpenMuhurat,
             icon: const Icon(Icons.event_available_outlined),
             onPressed: () => context.push('/festivals/muhurat'),

@@ -9,6 +9,7 @@ import '../../core/ai/ai_memory.dart';
 import '../../core/ai/answerer.dart';
 import '../../core/ai/local_llm.dart';
 import '../../l10n/app_localizations.dart';
+import '../../ui/widgets/profile_switcher.dart';
 import '../../ui/widgets/common.dart';
 import 'ai_providers.dart';
 import '../../ui/widgets/tool_info_button.dart';
@@ -38,7 +39,9 @@ class _AskScreenState extends ConsumerState<AskScreen> {
   final _scroll = ScrollController();
   final _turns = <_Turn>[];
   StreamSubscription<AskUpdate>? _sub;
-  bool _historyLoaded = false;
+
+  /// Whose conversation is on screen; switching profile shows theirs.
+  String? _historyFor;
 
   @override
   void initState() {
@@ -57,10 +60,14 @@ class _AskScreenState extends ConsumerState<AskScreen> {
   }
 
   Future<void> _loadHistory(String profileId) async {
-    if (_historyLoaded) return;
-    _historyLoaded = true;
+    if (_historyFor == profileId) return;
+    _historyFor = profileId;
+    // A different person: stop any answer in progress and clear the screen.
+    _sub?.cancel();
+    _sub = null;
+    _turns.clear();
     final memory = await ref.read(aiMemoryProvider.future);
-    if (!mounted) return;
+    if (!mounted || _historyFor != profileId) return;
     setState(() {
       for (final e in memory.history(profileId).reversed.take(10).toList().reversed) {
         _turns.add(_Turn(e.question)..answer = e.answer);
@@ -154,7 +161,10 @@ class _AskScreenState extends ConsumerState<AskScreen> {
       return Scaffold(
         appBar: AppBar(
           title: Text(l.aiAskTitle),
-          actions: const [ToolInfoButton(toolId: 'ai_guide')],
+          actions: const [
+            ProfileSwitcherButton(),
+            ToolInfoButton(toolId: 'ai_guide'),
+          ],
         ),
         body: EmptyState(icon: Icons.chat_bubble_outline, title: l.aiNoProfile),
       );
@@ -167,16 +177,21 @@ class _AskScreenState extends ConsumerState<AskScreen> {
       appBar: AppBar(
         title: Text(l.aiAskTitle),
         actions: [
+          const ProfileSwitcherButton(),
           const ToolInfoButton(toolId: 'ai_guide'),
-          IconButton(
-            tooltip: l.aiMemoryTitle,
-            icon: const Icon(Icons.psychology_outlined),
-            onPressed: () => context.push('/ai-memory'),
-          ),
-          IconButton(
-            tooltip: l.aiModelTitle,
-            icon: const Icon(Icons.memory),
-            onPressed: () => context.push('/ai-model'),
+          // Memory and model sit in a menu so the title and the profile chip fit.
+          PopupMenuButton<String>(
+            onSelected: (route) => context.push(route),
+            itemBuilder: (_) => [
+              PopupMenuItem(
+                value: '/ai-memory',
+                child: ListTile(leading: const Icon(Icons.psychology_outlined), title: Text(l.aiMemoryTitle)),
+              ),
+              PopupMenuItem(
+                value: '/ai-model',
+                child: ListTile(leading: const Icon(Icons.memory), title: Text(l.aiModelTitle)),
+              ),
+            ],
           ),
         ],
       ),

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="widget_description">আজকের পঞ্জিকা ও আপনার দৈনিক রাশিফল</string>
+    <string name="timings_widget_label">দৃষ্টি · সময়</string>
+    <string name="timings_widget_description">বর্তমান চৌঘড়িয়া, পরেরটি ও রাহুকাল, চলমান কাউন্টডাউন সহ</string>
+    <string name="timings_preview_title">চৌঘড়িয়া · নতুন দিল্লি</string>
+    <string name="timings_preview_now">অমৃত</string>
+    <string name="timings_preview_good">শুভ</string>
+    <string name="timings_preview_next">পরের কাল শুরু হতে 1:12:05</string>
+    <string name="timings_preview_rahu">রাহুকাল শুরু হতে 3:40:10</string>
+</resources>

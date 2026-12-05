@@ -15,7 +15,7 @@ The most accurate, honest and complete astrology app. It is **100% free for user
 |---|---|
 | Market | India (Vedic) and global (Western); user chooses the system |
 | Money | All features free. Ads are the only income. Users never pay |
-| Ads | Fairly frequent (raised 2026-10-28): banners at the end of lists, interstitials when leaving a finished screen (max one per 2 min, 12 a day), app-open ad on returning to the app (max once an hour, 4 a day). Opt-in rewarded ad before a match result, switching or opening another person's chart, and exports (then free for 10 min; never blocks if no ad loads). *No ads inside AI explanations or while a chart is being read.* Non-personalised ads only for users under 18 |
+| Ads | Fairly frequent (raised 2026-10-28): banners at the end of lists, interstitials when leaving a finished screen (max one per 2 min, 12 a day), app-open ad on returning to the app (max once an hour, 4 a day). Opt-in rewarded ad before a match result, switching or opening another person's chart, and exports (then free for 5 min, changed 2026-12-01; never blocks if no ad loads). *No ads inside AI explanations or while a chart is being read.* Non-personalised ads only for users under 18 |
 | App | **Flutter** (Android and iOS) |
 | Languages | English, Hindi, Marathi, Tamil, Telugu, Bengali, Kannada, Malayalam |
 | Licence | **Open-source app (AGPL-3.0)**, which allows free use of Swiss Ephemeris |

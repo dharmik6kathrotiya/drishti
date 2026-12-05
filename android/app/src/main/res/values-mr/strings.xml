@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="widget_description">आजचे पंचांग आणि तुमचे दैनिक भविष्य</string>
+    <string name="timings_widget_label">दृष्टी · वेळा</string>
+    <string name="timings_widget_description">चालू चौघडिया, पुढील चौघडिया आणि राहुकाळ, चालू उलटगणतीसह</string>
+    <string name="timings_preview_title">चौघडिया · नवी दिल्ली</string>
+    <string name="timings_preview_now">अमृत</string>
+    <string name="timings_preview_good">शुभ</string>
+    <string name="timings_preview_next">पुढील काळ सुरू होण्यास 1:12:05</string>
+    <string name="timings_preview_rahu">राहुकाळ सुरू होण्यास 3:40:10</string>
+</resources>

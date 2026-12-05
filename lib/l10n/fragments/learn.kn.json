@@ -1,0 +1,23 @@
+{
+  "learnTitle": "ಜ್ಯೋತಿಷ್ಯ ಕಲಿಯಿರಿ",
+  "learnSubtitle": "ದಿನಕ್ಕೊಂದು ಪಾಠ ಮತ್ತು ಪದಗಳ ಪದಕೋಶ",
+  "learnIntro": "ಜ್ಯೋತಿಷ್ಯ ಹೇಗೆ ಕೆಲಸ ಮಾಡುತ್ತದೆ ಎಂಬುದರ ಕುರಿತು ಸಣ್ಣ ಪಾಠಗಳು; ಪ್ರತಿಯೊಂದೂ ನೀವು ಪರಿಶೀಲಿಸಬಹುದಾದ ಖಗೋಳಶಾಸ್ತ್ರವನ್ನು ಸಂಪ್ರದಾಯದಿಂದ ಬೇರ್ಪಡಿಸುತ್ತದೆ.",
+  "learnTabToday": "ಇಂದು",
+  "learnTabLessons": "ಪಾಠಗಳು",
+  "learnTabGlossary": "ಪದಕೋಶ",
+  "learnLessonOfDay": "ಇಂದಿನ ಪಾಠ",
+  "learnProgress": "{total} ಪಾಠಗಳಲ್ಲಿ {done} ಮುಗಿದಿವೆ",
+  "learnLessonN": "ಪಾಠ {n}",
+  "learnMarkDone": "ಮುಗಿದಿದೆ ಎಂದು ಗುರುತಿಸಿ",
+  "learnMarkNotDone": "ಮುಗಿದಿಲ್ಲ ಎಂದು ಗುರುತಿಸಿ",
+  "learnDone": "ಮುಗಿದಿದೆ",
+  "learnNext": "ಮುಂದಿನ ಪಾಠ",
+  "learnRead": "ಓದಿ",
+  "learnBrowseAll": "ಎಲ್ಲಾ ಪಾಠಗಳನ್ನು ನೋಡಿ",
+  "learnBeginner": "ಆರಂಭಿಕ",
+  "learnIntermediate": "ಮಧ್ಯಮ ಹಂತ",
+  "learnFromFeed": "ಹೊಸ ಪಾಠಗಳು",
+  "learnSearchHint": "ಪದಗಳನ್ನು ಹುಡುಕಿ",
+  "learnNoResults": "ನಿಮ್ಮ ಹುಡುಕಾಟಕ್ಕೆ ಹೊಂದುವ ಪದಗಳಿಲ್ಲ.",
+  "learnAstronomyTradition": "ಖಗೋಳಶಾಸ್ತ್ರ ಮತ್ತು ಸಂಪ್ರದಾಯ"
+}

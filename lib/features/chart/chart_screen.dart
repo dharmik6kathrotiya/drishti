@@ -11,12 +11,14 @@ import '../../core/astro/vedic/divisional.dart';
 import '../../core/i18n/engine_texts.dart';
 import '../../core/models/profile.dart';
 import '../../core/services/ads_service.dart';
+import '../../core/services/store_service.dart';
 import '../../l10n/app_localizations.dart';
 import '../../ui/charts/chart_diagram.dart';
 import '../../ui/format.dart';
 import '../../ui/widgets/common.dart';
 import '../../ui/widgets/option_picker.dart';
 import '../../ui/widgets/tool_info_button.dart';
+import '../reports/report_share.dart';
 import 'dasha_tab.dart';
 import 'doshas_tab.dart';
 import 'kp_tab.dart';
@@ -55,7 +57,7 @@ class ChartScreen extends ConsumerWidget {
     // may appear (frequency-capped in AdsService).
     return PopScope(
       onPopInvokedWithResult: (didPop, _) {
-        if (didPop) AdsService.instance.maybeShowInterstitial();
+        if (didPop && !AdsService.instance.maybeShowInterstitial()) StoreService.instance.goodMoment();
       },
       child: DefaultTabController(
         length: tabs.isEmpty ? 1 : tabs.length,
@@ -74,6 +76,14 @@ class ChartScreen extends ConsumerWidget {
                   },
                 ),
               ),
+              if (chart != null)
+                Builder(
+                  builder: (ctx) => IconButton(
+                    tooltip: l.reportSharePdf,
+                    icon: const Icon(Icons.picture_as_pdf_outlined),
+                    onPressed: () => shareKundliReport(ctx, ref, profile),
+                  ),
+                ),
               IconButton(
                 tooltip: l.share,
                 icon: const Icon(Icons.qr_code_2),

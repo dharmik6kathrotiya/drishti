@@ -1,0 +1,9 @@
+{
+  "widgetTimingsTitle": "चौघडिया · {place}",
+  "widgetTimingsGood": "शुभ",
+  "widgetTimingsAvoid": "टाळा",
+  "widgetTimingsUntil": "{time} पर्यंत",
+  "widgetTimingsNextIn": "पुढील {name} सुरू होण्यास",
+  "widgetRahuStartsIn": "राहुकाळ सुरू होण्यास",
+  "widgetRahuEndsIn": "राहुकाळ संपण्यास"
+}

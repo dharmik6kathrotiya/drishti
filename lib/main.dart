@@ -10,6 +10,7 @@ import 'package:timezone/data/latest_all.dart' as tzdata;
 import 'app/app.dart';
 import 'app/providers.dart';
 import 'core/astro/ephemeris.dart';
+import 'core/services/telemetry_service.dart';
 import 'core/storage/local_store.dart';
 
 Future<void> main() async {
@@ -30,7 +31,12 @@ Future<void> main() async {
   final results = await Future.wait([
     Ephemeris.init(assetLoader: _BundleLoader(), epheFilesPath: '${supportDir.path}/ephe_files'),
     LocalStore.open(),
+    Telemetry.instance.init(),
   ]);
+
+  final store = results[1] as LocalStore;
+  final settings = store.loadSettings();
+  await Telemetry.instance.setCrashReports(settings.diagnostics);
 
   var deviceTz = 'Asia/Kolkata';
   try {
@@ -39,10 +45,7 @@ Future<void> main() async {
 
   runApp(
     ProviderScope(
-      overrides: [
-        localStoreProvider.overrideWithValue(results[1] as LocalStore),
-        deviceTimezoneProvider.overrideWithValue(deviceTz),
-      ],
+      overrides: [localStoreProvider.overrideWithValue(store), deviceTimezoneProvider.overrideWithValue(deviceTz)],
       child: const DrishtiApp(),
     ),
   );

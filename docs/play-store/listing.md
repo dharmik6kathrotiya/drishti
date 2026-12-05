@@ -102,14 +102,14 @@ Open source (AGPL-3.0): https://github.com/dharmik6kathrotiya/drishti
 
 **Content rating questionnaire (IARC):** choose the category "All other app types". Answer No to violence, sexual content, profanity, drugs, gambling and fear. Answer No to user interaction and to sharing location; profiles are shared only phone to phone by QR code. Answer No to digital purchases.
 
-**Data safety.** The app itself collects nothing; everything stays on the phone. Declare only what the AdMob SDK collects:
+**Data safety.** The app's own data stays on the phone. Declare what the AdMob SDK and Firebase (Crashlytics, and Analytics for adults only) collect:
 
 | Data type | Collected | Shared | Purpose |
 |---|---|---|---|
 | Device or other IDs (advertising ID) | Yes | Yes (Google) | Advertising, fraud prevention |
 | Approximate location (from IP address) | Yes | Yes (Google) | Advertising, fraud prevention |
 | App interactions | Yes | Yes (Google) | Advertising, analytics |
-| Crash logs and diagnostics | Yes | Yes (Google) | Analytics, fraud prevention |
+| Crash logs and diagnostics | Yes | Yes (Google) | App functionality, analytics, fraud prevention |
 
 - Data is encrypted in transit: Yes.
 - Users can request deletion: the app holds no data on any server. Personal data is deleted in the app under Settings → Delete all data.

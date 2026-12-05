@@ -1,10 +1,10 @@
-import '../../ui/widgets/reward_gate.dart';
-
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:go_router/go_router.dart';
 
 import '../../app/providers.dart';
+import '../../core/content/learn/learn_content.dart';
+import '../learn/learn_screen.dart';
 import '../../core/astro/settings.dart';
 import '../../core/astro/vedic/dasha.dart';
 import '../../core/astro/vedic/doshas.dart';
@@ -15,7 +15,9 @@ import '../../core/services/ads_service.dart';
 import '../../l10n/app_localizations.dart';
 import '../../ui/format.dart';
 import '../../ui/widgets/common.dart';
+import '../../ui/widgets/profile_switcher.dart';
 import '../panchang/panchang_screen.dart';
+import '../sky/sky_today_card.dart';
 import 'horoscope_card.dart';
 import '../../ui/widgets/tool_info_button.dart';
 
@@ -26,7 +28,6 @@ class HomeScreen extends ConsumerWidget {
   Widget build(BuildContext context, WidgetRef ref) {
     final l = AppLocalizations.of(context);
     final profile = ref.watch(activeProfileProvider);
-    final profiles = ref.watch(profilesProvider);
     final theme = Theme.of(context);
 
     return Scaffold(
@@ -39,19 +40,7 @@ class HomeScreen extends ConsumerWidget {
         ),
         actions: [
           const ToolInfoButton(toolId: 'horoscope'),
-          if (profiles.length > 1)
-            PopupMenuButton<String>(
-              tooltip: l.switchProfile,
-              icon: const Icon(Icons.switch_account_outlined),
-              onSelected: (id) async {
-                if (id == profile?.id || !await watchAdToContinue(context)) return;
-                ref.read(settingsProvider.notifier).update((s) => s.copyWith(activeProfileId: () => id));
-              },
-              itemBuilder: (_) => [
-                for (final p in profiles)
-                  CheckedPopupMenuItem(value: p.id, checked: p.id == profile?.id, child: Text(p.name)),
-              ],
-            ),
+          const ProfileSwitcherButton(),
           IconButton(
             tooltip: l.settings,
             icon: const Icon(Icons.settings_outlined),
@@ -88,6 +77,10 @@ class HomeScreen extends ConsumerWidget {
           const _Announcements(),
           const SizedBox(height: 12),
           const _TodayPanchang(),
+          const SizedBox(height: 12),
+          const SkyTodayCard(),
+          const SizedBox(height: 12),
+          LessonCard(id: lessonOfTheDay(DateTime.now())),
           const BannerSlot(),
         ],
       ),

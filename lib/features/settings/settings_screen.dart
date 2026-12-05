@@ -3,10 +3,12 @@ import '../../ui/widgets/reward_gate.dart';
 import 'package:flutter/material.dart';
 
 import '../../core/services/ads_service.dart';
+import '../../core/services/telemetry_service.dart';
 
 import 'package:flutter/services.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:go_router/go_router.dart';
+import 'package:path_provider/path_provider.dart';
 import 'package:share_plus/share_plus.dart';
 
 import '../../app/providers.dart';
@@ -14,9 +16,12 @@ import '../../core/astro/settings.dart';
 import '../../core/i18n/engine_texts.dart';
 import '../../core/models/app_settings.dart';
 import '../../core/services/notification_service.dart';
+import '../../core/services/widget_service.dart';
 import '../../l10n/app_localizations.dart';
 import '../../ui/widgets/option_picker.dart';
+import '../../ui/widgets/tool_info_button.dart';
 import '../onboarding/onboarding_screen.dart';
+import 'sky_alerts_screen.dart';
 
 class SettingsScreen extends ConsumerWidget {
   const SettingsScreen({super.key});
@@ -48,7 +53,7 @@ class SettingsScreen extends ConsumerWidget {
             value: s.localeCode ?? deviceLang,
             options: [
               for (final (code, name) in appLanguages)
-                PickOption(value: code, label: name, recommended: code == deviceLang),
+                PickOption(value: code, label: name, recommended: code == phoneLanguage(context)),
             ],
             onChanged: (v) => n.update((x) => x.copyWith(localeCode: () => v)),
           ),
@@ -163,28 +168,38 @@ class SettingsScreen extends ConsumerWidget {
             padding: const EdgeInsets.symmetric(horizontal: 16),
             child: Text(l.notificationsInfo, style: Theme.of(context).textTheme.bodySmall),
           ),
-          for (final t in NotificationType.values)
+          for (final t in NotificationType.values.where((t) => !t.sky))
             SwitchListTile(
               title: Text(et.notifLabel(t)),
               subtitle: Text(et.notifDesc(t)),
               value: s.notifications.contains(t),
-              onChanged: (on) async {
-                if (on && !await NotificationService.instance.requestPermission()) {
-                  if (context.mounted) {
-                    ScaffoldMessenger.of(context).showSnackBar(SnackBar(content: Text(l.notificationsDenied)));
-                  }
-                  return;
-                }
-                n.update(
-                  (x) => x.copyWith(notifications: on ? {...x.notifications, t} : ({...x.notifications}..remove(t))),
-                );
-              },
+              onChanged: (on) => setNotification(context, ref, t, on),
             ),
+          // Eclipses, vrats, planets and dasha live on their own page so
+          // this list stays short.
+          ListTile(
+            leading: const Icon(Icons.notifications_active_outlined),
+            title: Text(l.skyAlerts),
+            subtitle: Text(l.skyAlertsCount(s.notifications.where((t) => t.sky).length)),
+            trailing: const ToolInfoButton(toolId: 'sky_alerts', compact: true),
+            onTap: () => Navigator.of(context).push(MaterialPageRoute<void>(builder: (_) => const SkyAlertsScreen())),
+          ),
           header(l.privacyData),
           ListTile(
             leading: const Icon(Icons.lock_outline),
             title: Text(l.privacyPromiseTitle),
             subtitle: Text(l.privacyPromise),
+          ),
+          SwitchListTile(
+            secondary: const Icon(Icons.insights_outlined),
+            title: Text(l.helpImprove),
+            subtitle: Text(l.helpImproveInfo),
+            value: s.diagnostics,
+            onChanged: (on) {
+              n.update((x) => x.copyWith(diagnostics: on));
+              // Off takes effect at once, not on the next refresh.
+              if (!on) Telemetry.instance.apply(allowed: false, teen: s.isTeen, adConsent: false);
+            },
           ),
           FutureBuilder<bool>(
             future: AdsService.instance.privacyOptionsRequired(),
@@ -245,6 +260,19 @@ class SettingsScreen extends ConsumerWidget {
               );
               if (ok != true) return;
               await ref.read(localStoreProvider).wipe();
+              // Also remove what lives outside the database: reminders that
+              // name the day's reading, the widget's stored text, and photos
+              // the picker copied into the app's cache (palm photos).
+              await NotificationService.instance.cancelAll();
+              await WidgetService.clear();
+              try {
+                final tmp = await getTemporaryDirectory();
+                for (final e in tmp.listSync()) {
+                  await e.delete(recursive: true);
+                }
+              } catch (_) {
+                // Best effort: the system clears the cache folder too.
+              }
               ref.invalidate(settingsProvider);
               ref.read(profilesProvider.notifier).reload();
               if (context.mounted) context.go('/onboarding');

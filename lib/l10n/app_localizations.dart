@@ -68,7 +68,8 @@ import 'app_localizations_te.dart';
 /// be consistent with the languages listed in the AppLocalizations.supportedLocales
 /// property.
 abstract class AppLocalizations {
-  AppLocalizations(String locale) : localeName = intl.Intl.canonicalizedLocale(locale.toString());
+  AppLocalizations(String locale)
+    : localeName = intl.Intl.canonicalizedLocale(locale.toString());
 
   final String localeName;
 
@@ -76,7 +77,8 @@ abstract class AppLocalizations {
     return Localizations.of<AppLocalizations>(context, AppLocalizations)!;
   }
 
-  static const LocalizationsDelegate<AppLocalizations> delegate = _AppLocalizationsDelegate();
+  static const LocalizationsDelegate<AppLocalizations> delegate =
+      _AppLocalizationsDelegate();
 
   /// A list of this localizations delegate along with the default localizations
   /// delegates.
@@ -88,12 +90,13 @@ abstract class AppLocalizations {
   /// Additional delegates can be added by appending to this list in
   /// MaterialApp. This list does not have to be used at all if a custom list
   /// of delegates is preferred or required.
-  static const List<LocalizationsDelegate<dynamic>> localizationsDelegates = <LocalizationsDelegate<dynamic>>[
-    delegate,
-    GlobalMaterialLocalizations.delegate,
-    GlobalCupertinoLocalizations.delegate,
-    GlobalWidgetsLocalizations.delegate,
-  ];
+  static const List<LocalizationsDelegate<dynamic>> localizationsDelegates =
+      <LocalizationsDelegate<dynamic>>[
+        delegate,
+        GlobalMaterialLocalizations.delegate,
+        GlobalCupertinoLocalizations.delegate,
+        GlobalWidgetsLocalizations.delegate,
+      ];
 
   /// A list of this localizations delegate's supported locales.
   static const List<Locale> supportedLocales = <Locale>[
@@ -404,7 +407,7 @@ abstract class AppLocalizations {
   /// No description provided for @privacyPromise.
   ///
   /// In en, this message translates to:
-  /// **'Everything is stored only on this phone. Nothing is uploaded unless you choose to share it.'**
+  /// **'Names, birth details, charts and readings are stored only on this phone. They are never uploaded unless you choose to share them.'**
   String get privacyPromise;
 
   /// No description provided for @createMyProfile.
@@ -2499,7 +2502,14 @@ abstract class AppLocalizations {
   ///
   /// In en, this message translates to:
   /// **'Sthana {sthana} · Dig {dig} · Kala {kala} · Chesta {chesta} · Naisargika {nai} · Drik {drik}'**
-  String advShadbalaParts(String sthana, String dig, String kala, String chesta, String nai, String drik);
+  String advShadbalaParts(
+    String sthana,
+    String dig,
+    String kala,
+    String chesta,
+    String nai,
+    String drik,
+  );
 
   /// No description provided for @advShadbalaNote.
   ///
@@ -3794,7 +3804,7 @@ abstract class AppLocalizations {
   /// No description provided for @rewardBody.
   ///
   /// In en, this message translates to:
-  /// **'Drishti is free for everyone because of ads. Watch a short ad to continue. After that, there are no more of these for 10 minutes.'**
+  /// **'Drishti is free for everyone because of ads. Watch a short ad to continue. After that, there are no more of these for 5 minutes.'**
   String get rewardBody;
 
   /// No description provided for @rewardWatch.
@@ -4071,7 +4081,12 @@ abstract class AppLocalizations {
   ///
   /// In en, this message translates to:
   /// **'Mulank {mulank} ({mulankPlanet}) and Bhagyank {bhagyank} ({bhagyankPlanet})'**
-  String numeroPairNumbers(int mulank, String mulankPlanet, int bhagyank, String bhagyankPlanet);
+  String numeroPairNumbers(
+    int mulank,
+    String mulankPlanet,
+    int bhagyank,
+    String bhagyankPlanet,
+  );
 
   /// No description provided for @numeroViewLine.
   ///
@@ -4654,9 +4669,2410 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'Review or change your consent for personalised ads.'**
   String get adPrivacyChoicesInfo;
+
+  /// No description provided for @selectProfile.
+  ///
+  /// In en, this message translates to:
+  /// **'Select profile'**
+  String get selectProfile;
+
+  /// No description provided for @selectProfileInfo.
+  ///
+  /// In en, this message translates to:
+  /// **'Today, numerology, remedies, tarot and the AI guide all follow the selected profile.'**
+  String get selectProfileInfo;
+
+  /// No description provided for @selectedProfile.
+  ///
+  /// In en, this message translates to:
+  /// **'Selected'**
+  String get selectedProfile;
+
+  /// No description provided for @manageProfiles.
+  ///
+  /// In en, this message translates to:
+  /// **'Manage profiles'**
+  String get manageProfiles;
+
+  /// No description provided for @updateReady.
+  ///
+  /// In en, this message translates to:
+  /// **'A new version of Drishti is ready.'**
+  String get updateReady;
+
+  /// No description provided for @updateRestart.
+  ///
+  /// In en, this message translates to:
+  /// **'Restart'**
+  String get updateRestart;
+
+  /// No description provided for @helpImprove.
+  ///
+  /// In en, this message translates to:
+  /// **'Help improve Drishti'**
+  String get helpImprove;
+
+  /// No description provided for @helpImproveInfo.
+  ///
+  /// In en, this message translates to:
+  /// **'Send anonymous crash reports and, for adults, usage statistics. Names, birth details, charts and readings are never sent.'**
+  String get helpImproveInfo;
+
+  /// Settings entry and page title for optional alerts about eclipses, vrats, planets and dasha
+  ///
+  /// In en, this message translates to:
+  /// **'Sky alerts'**
+  String get skyAlerts;
+
+  /// Subtitle of the Sky alerts settings entry: how many alerts are on
+  ///
+  /// In en, this message translates to:
+  /// **'{count, plural, =0{All off} =1{1 on} other{{count} on}}'**
+  String skyAlertsCount(int count);
+
+  /// No description provided for @skyAlertsIntro.
+  ///
+  /// In en, this message translates to:
+  /// **'Each alert is off until you turn it on. Times are calculated on this phone for your Panchang place, {place}.'**
+  String skyAlertsIntro(String place);
+
+  /// Section header: eclipses and planet movements
+  ///
+  /// In en, this message translates to:
+  /// **'In the sky'**
+  String get skyAlertsSky;
+
+  /// Section header: fasting days
+  ///
+  /// In en, this message translates to:
+  /// **'Vrats'**
+  String get skyAlertsVrats;
+
+  /// Section header: alerts for the selected profile
+  ///
+  /// In en, this message translates to:
+  /// **'For {name}'**
+  String skyAlertsFor(String name);
+
+  /// No description provided for @skyAlertsNoProfile.
+  ///
+  /// In en, this message translates to:
+  /// **'Add a profile with a birth date to use these alerts.'**
+  String get skyAlertsNoProfile;
+
+  /// No description provided for @skyAlertsNoBirthDate.
+  ///
+  /// In en, this message translates to:
+  /// **'{name}\'s profile has no birth date, so these alerts cannot be worked out.'**
+  String skyAlertsNoBirthDate(String name);
+
+  /// No description provided for @alertEclipses.
+  ///
+  /// In en, this message translates to:
+  /// **'Eclipses'**
+  String get alertEclipses;
+
+  /// No description provided for @alertEclipsesDesc.
+  ///
+  /// In en, this message translates to:
+  /// **'Solar and lunar eclipses, the evening before, and whether you can see them from your Panchang place.'**
+  String get alertEclipsesDesc;
+
+  /// No description provided for @alertTransits.
+  ///
+  /// In en, this message translates to:
+  /// **'Sign changes and retrogrades'**
+  String get alertTransits;
+
+  /// No description provided for @alertTransitsDesc.
+  ///
+  /// In en, this message translates to:
+  /// **'On the day a chosen planet changes sign or turns retrograde or direct.'**
+  String get alertTransitsDesc;
+
+  /// No description provided for @alertPlanets.
+  ///
+  /// In en, this message translates to:
+  /// **'Planets'**
+  String get alertPlanets;
+
+  /// No description provided for @alertPlanetsRecommended.
+  ///
+  /// In en, this message translates to:
+  /// **'Recommended: Mars and the slow planets'**
+  String get alertPlanetsRecommended;
+
+  /// No description provided for @alertPlanetsReset.
+  ///
+  /// In en, this message translates to:
+  /// **'Use recommended'**
+  String get alertPlanetsReset;
+
+  /// No description provided for @alertEkadashi.
+  ///
+  /// In en, this message translates to:
+  /// **'Ekadashi'**
+  String get alertEkadashi;
+
+  /// No description provided for @alertEkadashiDesc.
+  ///
+  /// In en, this message translates to:
+  /// **'The evening before each Ekadashi.'**
+  String get alertEkadashiDesc;
+
+  /// No description provided for @alertPradosh.
+  ///
+  /// In en, this message translates to:
+  /// **'Pradosh vrat'**
+  String get alertPradosh;
+
+  /// No description provided for @alertPradoshDesc.
+  ///
+  /// In en, this message translates to:
+  /// **'The evening before each Pradosh vrat.'**
+  String get alertPradoshDesc;
+
+  /// No description provided for @alertDasha.
+  ///
+  /// In en, this message translates to:
+  /// **'Dasha changes'**
+  String get alertDasha;
+
+  /// No description provided for @alertDashaDesc.
+  ///
+  /// In en, this message translates to:
+  /// **'When a new Vimshottari mahadasha or antardasha begins.'**
+  String get alertDashaDesc;
+
+  /// No description provided for @alertSadeSati.
+  ///
+  /// In en, this message translates to:
+  /// **'Sade Sati'**
+  String get alertSadeSati;
+
+  /// No description provided for @alertSadeSatiDesc.
+  ///
+  /// In en, this message translates to:
+  /// **'When Sade Sati begins, changes phase or ends.'**
+  String get alertSadeSatiDesc;
+
+  /// No description provided for @alertZodiacSidereal.
+  ///
+  /// In en, this message translates to:
+  /// **'sidereal zodiac, {ayanamsa} ayanamsa'**
+  String alertZodiacSidereal(String ayanamsa);
+
+  /// No description provided for @alertZodiacTropical.
+  ///
+  /// In en, this message translates to:
+  /// **'tropical zodiac'**
+  String get alertZodiacTropical;
+
+  /// No description provided for @alertTransitSource.
+  ///
+  /// In en, this message translates to:
+  /// **'Exact time {time}, calculated on this phone with Swiss Ephemeris ({zodiac}).'**
+  String alertTransitSource(String time, String zodiac);
+
+  /// No description provided for @alertSolarEclipse.
+  ///
+  /// In en, this message translates to:
+  /// **'{kind, select, total{Total solar eclipse} annular{Annular solar eclipse} hybrid{Hybrid solar eclipse} other{Partial solar eclipse}}'**
+  String alertSolarEclipse(String kind);
+
+  /// No description provided for @alertLunarEclipse.
+  ///
+  /// In en, this message translates to:
+  /// **'{kind, select, total{Total lunar eclipse} penumbral{Penumbral lunar eclipse} other{Partial lunar eclipse}}'**
+  String alertLunarEclipse(String kind);
+
+  /// No description provided for @alertEclipseTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'{eclipse} tomorrow'**
+  String alertEclipseTitle(String eclipse);
+
+  /// No description provided for @alertEclipseSeen.
+  ///
+  /// In en, this message translates to:
+  /// **'Seen from {place} as {kind, select, total{a total eclipse} annular{an annular eclipse} penumbral{a penumbral eclipse} other{a partial eclipse}}: {start} to {end}, greatest at {max}.'**
+  String alertEclipseSeen(
+    String place,
+    String kind,
+    String start,
+    String end,
+    String max,
+  );
+
+  /// No description provided for @alertEclipseNotSeen.
+  ///
+  /// In en, this message translates to:
+  /// **'Not visible from {place}. Greatest eclipse worldwide at {time}.'**
+  String alertEclipseNotSeen(String place, String time);
+
+  /// No description provided for @alertPenumbralNote.
+  ///
+  /// In en, this message translates to:
+  /// **'In a penumbral eclipse the Moon dims only slightly, which can be hard to notice.'**
+  String get alertPenumbralNote;
+
+  /// No description provided for @alertEclipseSource.
+  ///
+  /// In en, this message translates to:
+  /// **'Times are in your time zone, calculated on this phone with Swiss Ephemeris.'**
+  String get alertEclipseSource;
+
+  /// No description provided for @alertVratTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Tomorrow: {name}'**
+  String alertVratTitle(String name);
+
+  /// No description provided for @alertEkadashiBody.
+  ///
+  /// In en, this message translates to:
+  /// **'Date from this app\'s Panchang for {place}: Ekadashi tithi at sunrise (Smarta rule). Some Vaishnava calendars keep it a day later.'**
+  String alertEkadashiBody(String place);
+
+  /// No description provided for @alertPradoshBody.
+  ///
+  /// In en, this message translates to:
+  /// **'Date from this app\'s Panchang for {place}: the day Trayodashi tithi falls in the evening twilight (pradosh kaal).'**
+  String alertPradoshBody(String place);
+
+  /// No description provided for @alertDashaTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'New dasha period'**
+  String get alertDashaTitle;
+
+  /// No description provided for @alertMahadashaBody.
+  ///
+  /// In en, this message translates to:
+  /// **'{name}: {planet} mahadasha begins today.'**
+  String alertMahadashaBody(String name, String planet);
+
+  /// No description provided for @alertAntardashaBody.
+  ///
+  /// In en, this message translates to:
+  /// **'{name}: {antar} antardasha begins today, within the {maha} mahadasha.'**
+  String alertAntardashaBody(String name, String maha, String antar);
+
+  /// No description provided for @alertDashaSource.
+  ///
+  /// In en, this message translates to:
+  /// **'Vimshottari dasha from the Moon at birth, calculated on this phone. If the birth time is off, this date moves too.'**
+  String get alertDashaSource;
+
+  /// No description provided for @alertSadeSatiTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Sade Sati'**
+  String get alertSadeSatiTitle;
+
+  /// No description provided for @alertSadeSatiPhase.
+  ///
+  /// In en, this message translates to:
+  /// **'{name}: Saturn enters {sign}. By this calculation, phase {phase} of 3 of Sade Sati begins today.'**
+  String alertSadeSatiPhase(String name, String sign, int phase);
+
+  /// No description provided for @alertSadeSatiEnd.
+  ///
+  /// In en, this message translates to:
+  /// **'{name}: Saturn enters {sign} and leaves the three Sade Sati signs. By this calculation, Sade Sati is not running from today.'**
+  String alertSadeSatiEnd(String name, String sign);
+
+  /// No description provided for @alertSadeSatiSource.
+  ///
+  /// In en, this message translates to:
+  /// **'Saturn\'s sign (sidereal, {ayanamsa}) counted from the birth Moon\'s sign, calculated on this phone.'**
+  String alertSadeSatiSource(String ayanamsa);
+
+  /// Month-grid Hindu calendar screen title
+  ///
+  /// In en, this message translates to:
+  /// **'Hindu calendar'**
+  String get calTitle;
+
+  /// More screen entry subtitle for the Hindu calendar
+  ///
+  /// In en, this message translates to:
+  /// **'Month view with tithi, nakshatra, festivals and vrats'**
+  String get calSubtitle;
+
+  /// Choice between Amanta and Purnimanta months
+  ///
+  /// In en, this message translates to:
+  /// **'Lunar month system'**
+  String get calMonthSystem;
+
+  /// Subtitle of the month system picker
+  ///
+  /// In en, this message translates to:
+  /// **'Festival dates are the same in both systems. Only the month name of the dark fortnight (Krishna paksha) differs.'**
+  String get calMonthSystemNote;
+
+  /// Explanation of the Amanta month system
+  ///
+  /// In en, this message translates to:
+  /// **'The month ends on the new moon (Amavasya). Usual in Gujarat, Maharashtra, Goa, Karnataka, Andhra Pradesh, Telangana, and for the lunar months in Tamil Nadu, Kerala, Bengal and Assam.'**
+  String get calAmantaInfo;
+
+  /// Explanation of the Purnimanta month system
+  ///
+  /// In en, this message translates to:
+  /// **'The month ends on the full moon (Purnima). Usual in North India (Uttar Pradesh, Bihar, Madhya Pradesh, Rajasthan, Delhi, Punjab, Haryana, Himachal, Uttarakhand, Jharkhand, Chhattisgarh), Odisha and Nepal.'**
+  String get calPurnimantaInfo;
+
+  /// One- or two-letter abbreviation of Shukla paksha, shown before the tithi in a small calendar cell
+  ///
+  /// In en, this message translates to:
+  /// **'S'**
+  String get calShuklaShort;
+
+  /// One- or two-letter abbreviation of Krishna paksha, shown before the tithi in a small calendar cell
+  ///
+  /// In en, this message translates to:
+  /// **'K'**
+  String get calKrishnaShort;
+
+  /// Shown while a calendar month is computed
+  ///
+  /// In en, this message translates to:
+  /// **'Calculating the month…'**
+  String get calLoading;
+
+  /// Button that jumps to the current month
+  ///
+  /// In en, this message translates to:
+  /// **'Go to today'**
+  String get calToday;
+
+  /// Calendar legend
+  ///
+  /// In en, this message translates to:
+  /// **'Festival'**
+  String get calMarkFestival;
+
+  /// Calendar legend
+  ///
+  /// In en, this message translates to:
+  /// **'Ekadashi'**
+  String get calMarkEkadashi;
+
+  /// Calendar legend
+  ///
+  /// In en, this message translates to:
+  /// **'Pradosh'**
+  String get calMarkPradosh;
+
+  /// Calendar legend: full moon
+  ///
+  /// In en, this message translates to:
+  /// **'Purnima'**
+  String get calMarkPurnima;
+
+  /// Calendar legend: new moon
+  ///
+  /// In en, this message translates to:
+  /// **'Amavasya'**
+  String get calMarkAmavasya;
+
+  /// Calendar legend
+  ///
+  /// In en, this message translates to:
+  /// **'Sankranti'**
+  String get calMarkSankranti;
+
+  /// Calendar legend
+  ///
+  /// In en, this message translates to:
+  /// **'Eclipse'**
+  String get calMarkEclipse;
+
+  /// Calendar legend: other fasting days such as Sankashti Chaturthi
+  ///
+  /// In en, this message translates to:
+  /// **'Other vrat'**
+  String get calMarkVrat;
+
+  /// Heading of the list under the calendar grid
+  ///
+  /// In en, this message translates to:
+  /// **'Festivals and vrats this month'**
+  String get calThisMonth;
+
+  /// Heading of the festival list on the day view opened from the calendar
+  ///
+  /// In en, this message translates to:
+  /// **'Festivals and vrats'**
+  String get calThisDay;
+
+  /// Hint under the calendar grid
+  ///
+  /// In en, this message translates to:
+  /// **'Each day shows the tithi and nakshatra at local sunrise. Tap a day for its full Panchang.'**
+  String get calCellHint;
+
+  /// Panchang screen: section with Panchaka, Ganda Moola and special yogas such as Sarvartha Siddhi
+  ///
+  /// In en, this message translates to:
+  /// **'Special yogas and cautions'**
+  String get peSectionTitle;
+
+  /// Shown in the special yogas section when nothing applies on this day
+  ///
+  /// In en, this message translates to:
+  /// **'None today.'**
+  String get peNone;
+
+  /// A time range
+  ///
+  /// In en, this message translates to:
+  /// **'{start} to {end}'**
+  String peFromTo(String start, String end);
+
+  /// A yoga lasting the whole Hindu day
+  ///
+  /// In en, this message translates to:
+  /// **'Whole day (sunrise to sunrise)'**
+  String get peWholeDay;
+
+  /// Panchaka (Panchak): Moon in Dhanishta 3rd pada to Revati
+  ///
+  /// In en, this message translates to:
+  /// **'Panchaka'**
+  String get pePanchaka;
+
+  /// Panchaka starting on a Sunday
+  ///
+  /// In en, this message translates to:
+  /// **'Roga Panchaka'**
+  String get pePanchakaRoga;
+
+  /// Panchaka starting on a Monday
+  ///
+  /// In en, this message translates to:
+  /// **'Raja Panchaka'**
+  String get pePanchakaRaja;
+
+  /// Panchaka starting on a Tuesday
+  ///
+  /// In en, this message translates to:
+  /// **'Agni Panchaka'**
+  String get pePanchakaAgni;
+
+  /// Panchaka starting on a Friday
+  ///
+  /// In en, this message translates to:
+  /// **'Chora Panchaka'**
+  String get pePanchakaChora;
+
+  /// Panchaka starting on a Saturday
+  ///
+  /// In en, this message translates to:
+  /// **'Mrityu Panchaka'**
+  String get pePanchakaMrityu;
+
+  /// Explanation of Panchaka
+  ///
+  /// In en, this message translates to:
+  /// **'Panchaka (Panchak) is the time, about five days each month, when the Moon passes through the last half of Dhanishta, Shatabhisha, Purva Bhadrapada, Uttara Bhadrapada and Revati. Tradition avoids a few tasks then, such as gathering firewood, building a roof, buying a bed or travelling south. It is named by the weekday it starts on: Sunday Roga, Monday Raja, Tuesday Agni, Friday Chora, Saturday Mrityu; one that starts on Wednesday or Thursday has no special name and is treated as milder. The times shown are for the whole period.'**
+  String get pePanchakaInfo;
+
+  /// Ganda Moola nakshatras
+  ///
+  /// In en, this message translates to:
+  /// **'Ganda Moola'**
+  String get peGandaMoola;
+
+  /// Explanation of Ganda Moola
+  ///
+  /// In en, this message translates to:
+  /// **'Ganda Moola are the six nakshatras at the junctions of water and fire signs: Ashwini, Ashlesha, Magha, Jyeshtha, Mula and Revati. Tradition mainly uses it for births: a child born then is often given a simple shanti puja, usually on the 27th day when the Moon returns to the same nakshatra. It says nothing about the child\'s character or future; it is a ritual custom.'**
+  String get peGandaMoolaInfo;
+
+  /// A weekday + nakshatra yoga
+  ///
+  /// In en, this message translates to:
+  /// **'Sarvartha Siddhi Yoga'**
+  String get peSarvarthaSiddhi;
+
+  /// Explanation of Sarvartha Siddhi yoga
+  ///
+  /// In en, this message translates to:
+  /// **'Sarvartha Siddhi (\'success in all aims\') is formed when certain nakshatras fall on certain weekdays, for example Pushya or Hasta on Sunday, Rohini or Shravana on Monday. Panchangs list it as a good time to start things. Table: Muhurta Chintamani.'**
+  String get peSarvarthaInfo;
+
+  /// A weekday + nakshatra yoga
+  ///
+  /// In en, this message translates to:
+  /// **'Amrita Siddhi Yoga'**
+  String get peAmritaSiddhi;
+
+  /// Explanation of Amrita Siddhi yoga
+  ///
+  /// In en, this message translates to:
+  /// **'Amrita Siddhi is one nakshatra per weekday: Hasta on Sunday, Mrigashira on Monday, Ashwini on Tuesday, Anuradha on Wednesday, Pushya on Thursday, Revati on Friday and Rohini on Saturday. Muhurta Chintamani adds that on one tithi for each weekday it becomes a Visha (poison) yoga instead; the app notes that when it happens, while popular panchangs often still list the yoga.'**
+  String get peAmritaInfo;
+
+  /// Amrita Siddhi overlapping its cancelling tithi
+  ///
+  /// In en, this message translates to:
+  /// **'Overlaps {tithi}: Muhurta Chintamani calls this combination a Visha yoga.'**
+  String peVishaNote(String tithi);
+
+  /// Sunday + Pushya nakshatra
+  ///
+  /// In en, this message translates to:
+  /// **'Ravi Pushya Yoga'**
+  String get peRaviPushya;
+
+  /// Thursday + Pushya nakshatra
+  ///
+  /// In en, this message translates to:
+  /// **'Guru Pushya Yoga'**
+  String get peGuruPushya;
+
+  /// Explanation of Ravi/Guru Pushya
+  ///
+  /// In en, this message translates to:
+  /// **'When the Moon is in Pushya on a Sunday (Ravi Pushya) or a Thursday (Guru Pushya). Pushya is called the most favourable nakshatra, and these days are popular for buying gold, starting studies or new work.'**
+  String get pePushyaInfo;
+
+  /// Weekday + tithi + nakshatra yoga, 'doubling'
+  ///
+  /// In en, this message translates to:
+  /// **'Dwipushkara Yoga'**
+  String get peDwipushkara;
+
+  /// Weekday + tithi + nakshatra yoga, 'tripling'
+  ///
+  /// In en, this message translates to:
+  /// **'Tripushkara Yoga'**
+  String get peTripushkara;
+
+  /// Explanation of Dwipushkara and Tripushkara
+  ///
+  /// In en, this message translates to:
+  /// **'Dwipushkara and Tripushkara need three things together: Sunday, Tuesday or Saturday; a Bhadra tithi (Dwitiya, Saptami or Dwadashi); and a particular nakshatra (Mrigashira, Chitra or Dhanishta for Dwipushkara; Krittika, Punarvasu, Uttara Phalguni, Vishakha, Uttara Ashadha or Purva Bhadrapada for Tripushkara). Tradition says what is done then repeats two or three times, so it is favoured for buying and investing and avoided for losses, loans or funerals.'**
+  String get pePushkaraInfo;
+
+  /// Table of ascendant signs through the day
+  ///
+  /// In en, this message translates to:
+  /// **'Udaya Lagna (rising sign)'**
+  String get peUdayaLagna;
+
+  /// Explanation of the Udaya Lagna table
+  ///
+  /// In en, this message translates to:
+  /// **'The sidereal zodiac sign rising on the eastern horizon at your Panchang place, from sunrise to the next sunrise. Each sign rises for roughly one and a half to three hours, depending on the sign and your latitude. Muhurtas are often chosen in a fixed (sthira) or favourable lagna. The current one is shown in bold.'**
+  String get peLagnaInfo;
+
+  /// Label of the choice between Ashtakoot and 10 Porutham on the Match tab
+  ///
+  /// In en, this message translates to:
+  /// **'Matching method'**
+  String get poruMethod;
+
+  /// No description provided for @poruMethodAshtakoot.
+  ///
+  /// In en, this message translates to:
+  /// **'Ashtakoot (Guna Milan)'**
+  String get poruMethodAshtakoot;
+
+  /// No description provided for @poruMethodAshtakootDesc.
+  ///
+  /// In en, this message translates to:
+  /// **'The 36-point method popular in North India: eight kootas from both Moon signs and birth stars.'**
+  String get poruMethodAshtakootDesc;
+
+  /// No description provided for @poruMethodPorutham.
+  ///
+  /// In en, this message translates to:
+  /// **'10 Porutham'**
+  String get poruMethodPorutham;
+
+  /// No description provided for @poruMethodPoruthamDesc.
+  ///
+  /// In en, this message translates to:
+  /// **'The South Indian method: ten agreements (poruthams), counted from the bride\'s birth star to the groom\'s.'**
+  String get poruMethodPoruthamDesc;
+
+  /// No description provided for @poruScore.
+  ///
+  /// In en, this message translates to:
+  /// **'{score} of 10 poruthams agree'**
+  String poruScore(String score);
+
+  /// No description provided for @poruPartialNote.
+  ///
+  /// In en, this message translates to:
+  /// **'A partial agreement counts as half.'**
+  String get poruPartialNote;
+
+  /// No description provided for @poruKeyOk.
+  ///
+  /// In en, this message translates to:
+  /// **'Rajju and Vedha both agree. Tradition treats these two as the important ones.'**
+  String get poruKeyOk;
+
+  /// No description provided for @poruKeyFail.
+  ///
+  /// In en, this message translates to:
+  /// **'Tradition treats Rajju and Vedha as the important ones, and here {which, select, rajju{Rajju does not agree} vedha{Vedha does not agree} other{neither of them agrees}}. Families often look at the classical exceptions and the whole chart; it is one traditional factor, not a verdict on the relationship.'**
+  String poruKeyFail(String which);
+
+  /// No description provided for @poruTen.
+  ///
+  /// In en, this message translates to:
+  /// **'The ten poruthams'**
+  String get poruTen;
+
+  /// No description provided for @poruTapHint.
+  ///
+  /// In en, this message translates to:
+  /// **'Tap a porutham to see what it is about and the exceptions the texts allow.'**
+  String get poruTapHint;
+
+  /// No description provided for @poruLevelMatch.
+  ///
+  /// In en, this message translates to:
+  /// **'Agrees'**
+  String get poruLevelMatch;
+
+  /// No description provided for @poruLevelPartial.
+  ///
+  /// In en, this message translates to:
+  /// **'Partly'**
+  String get poruLevelPartial;
+
+  /// No description provided for @poruLevelNone.
+  ///
+  /// In en, this message translates to:
+  /// **'Does not agree'**
+  String get poruLevelNone;
+
+  /// Small tag on Rajju and Vedha, the two poruthams tradition weighs most
+  ///
+  /// In en, this message translates to:
+  /// **'Important'**
+  String get poruKeyTag;
+
+  /// No description provided for @poruNameDina.
+  ///
+  /// In en, this message translates to:
+  /// **'Dina'**
+  String get poruNameDina;
+
+  /// No description provided for @poruNameGana.
+  ///
+  /// In en, this message translates to:
+  /// **'Gana'**
+  String get poruNameGana;
+
+  /// No description provided for @poruNameMahendra.
+  ///
+  /// In en, this message translates to:
+  /// **'Mahendra'**
+  String get poruNameMahendra;
+
+  /// No description provided for @poruNameStree.
+  ///
+  /// In en, this message translates to:
+  /// **'Stree Deergha'**
+  String get poruNameStree;
+
+  /// No description provided for @poruNameYoni.
+  ///
+  /// In en, this message translates to:
+  /// **'Yoni'**
+  String get poruNameYoni;
+
+  /// No description provided for @poruNameRasi.
+  ///
+  /// In en, this message translates to:
+  /// **'Rasi'**
+  String get poruNameRasi;
+
+  /// No description provided for @poruNameRasiAdhipati.
+  ///
+  /// In en, this message translates to:
+  /// **'Rasi Adhipati'**
+  String get poruNameRasiAdhipati;
+
+  /// No description provided for @poruNameVasya.
+  ///
+  /// In en, this message translates to:
+  /// **'Vasya'**
+  String get poruNameVasya;
+
+  /// No description provided for @poruNameRajju.
+  ///
+  /// In en, this message translates to:
+  /// **'Rajju'**
+  String get poruNameRajju;
+
+  /// No description provided for @poruNameVedha.
+  ///
+  /// In en, this message translates to:
+  /// **'Vedha'**
+  String get poruNameVedha;
+
+  /// No description provided for @poruAboutDina.
+  ///
+  /// In en, this message translates to:
+  /// **'Health and day-to-day harmony, from the count between the two birth stars.'**
+  String get poruAboutDina;
+
+  /// No description provided for @poruAboutGana.
+  ///
+  /// In en, this message translates to:
+  /// **'Temperament: Deva (gentle), Manushya (human) or Rakshasa (fierce) by birth star.'**
+  String get poruAboutGana;
+
+  /// No description provided for @poruAboutMahendra.
+  ///
+  /// In en, this message translates to:
+  /// **'Prosperity and children, from the count between the birth stars.'**
+  String get poruAboutMahendra;
+
+  /// No description provided for @poruAboutStree.
+  ///
+  /// In en, this message translates to:
+  /// **'The bride\'s wellbeing over a long married life, in the texts.'**
+  String get poruAboutStree;
+
+  /// No description provided for @poruAboutYoni.
+  ///
+  /// In en, this message translates to:
+  /// **'Physical compatibility, from the animal (yoni) of each birth star.'**
+  String get poruAboutYoni;
+
+  /// No description provided for @poruAboutRasi.
+  ///
+  /// In en, this message translates to:
+  /// **'Growth of the family, from the distance between the two Moon signs.'**
+  String get poruAboutRasi;
+
+  /// No description provided for @poruAboutRasiAdhipati.
+  ///
+  /// In en, this message translates to:
+  /// **'Friendship between the planets that rule the two Moon signs.'**
+  String get poruAboutRasiAdhipati;
+
+  /// No description provided for @poruAboutVasya.
+  ///
+  /// In en, this message translates to:
+  /// **'Mutual attraction, from a classical table of Moon signs.'**
+  String get poruAboutVasya;
+
+  /// No description provided for @poruAboutRajju.
+  ///
+  /// In en, this message translates to:
+  /// **'The texts tie Rajju to a long life together. The 27 stars fall in five groups (feet, waist, navel, neck, head); both stars in one group is Rajju dosha.'**
+  String get poruAboutRajju;
+
+  /// No description provided for @poruAboutVedha.
+  ///
+  /// In en, this message translates to:
+  /// **'Some pairs of stars \'pierce\' (afflict) each other. Having such a pair is Vedha dosha.'**
+  String get poruAboutVedha;
+
+  /// No description provided for @poruDinaGood.
+  ///
+  /// In en, this message translates to:
+  /// **'The groom\'s star is number {n} counted from the bride\'s, a count that agrees.'**
+  String poruDinaGood(String n);
+
+  /// No description provided for @poruDinaBad.
+  ///
+  /// In en, this message translates to:
+  /// **'The groom\'s star is number {n} counted from the bride\'s, a count that does not agree.'**
+  String poruDinaBad(String n);
+
+  /// No description provided for @poruDinaSameGood.
+  ///
+  /// In en, this message translates to:
+  /// **'Both have the same birth star ({star}); for this star the texts accept it.'**
+  String poruDinaSameGood(String star);
+
+  /// No description provided for @poruDinaSamePartial.
+  ///
+  /// In en, this message translates to:
+  /// **'Both have the same birth star ({star}); the texts accept it only as a second choice.'**
+  String poruDinaSamePartial(String star);
+
+  /// No description provided for @poruDinaSameBad.
+  ///
+  /// In en, this message translates to:
+  /// **'Both have the same birth star ({star}); for this star the texts do not accept it.'**
+  String poruDinaSameBad(String star);
+
+  /// No description provided for @poruGanaSame.
+  ///
+  /// In en, this message translates to:
+  /// **'Both are of {gana} gana.'**
+  String poruGanaSame(String gana);
+
+  /// No description provided for @poruGanaBothRakshasa.
+  ///
+  /// In en, this message translates to:
+  /// **'Both are of Rakshasa gana. Texts differ on this pair, so it counts as partial.'**
+  String get poruGanaBothRakshasa;
+
+  /// No description provided for @poruGanaDevaManushya.
+  ///
+  /// In en, this message translates to:
+  /// **'Bride {bride}, groom {groom}: Deva with Manushya is accepted as a second choice.'**
+  String poruGanaDevaManushya(String bride, String groom);
+
+  /// No description provided for @poruGanaRakshasa.
+  ///
+  /// In en, this message translates to:
+  /// **'Bride {bride}, groom {groom}: Rakshasa with another gana does not agree.'**
+  String poruGanaRakshasa(String bride, String groom);
+
+  /// No description provided for @poruMahendraGood.
+  ///
+  /// In en, this message translates to:
+  /// **'Count {n} is one of 4, 7, 10, 13, 16, 19, 22 and 25.'**
+  String poruMahendraGood(String n);
+
+  /// No description provided for @poruMahendraBad.
+  ///
+  /// In en, this message translates to:
+  /// **'Count {n} is not one of 4, 7, 10, 13, 16, 19, 22 and 25.'**
+  String poruMahendraBad(String n);
+
+  /// No description provided for @poruStreeGood.
+  ///
+  /// In en, this message translates to:
+  /// **'Count {n} is more than 13.'**
+  String poruStreeGood(String n);
+
+  /// No description provided for @poruStreePartial.
+  ///
+  /// In en, this message translates to:
+  /// **'Count {n} is between 10 and 13; some accept this as moderate.'**
+  String poruStreePartial(String n);
+
+  /// No description provided for @poruStreeBad.
+  ///
+  /// In en, this message translates to:
+  /// **'Count {n} is 9 or less; the texts ask for more than 13.'**
+  String poruStreeBad(String n);
+
+  /// No description provided for @poruYoniSame.
+  ///
+  /// In en, this message translates to:
+  /// **'Both have the {animal} yoni.'**
+  String poruYoniSame(String animal);
+
+  /// No description provided for @poruYoniOk.
+  ///
+  /// In en, this message translates to:
+  /// **'{bride} (bride) and {groom} (groom) are not an enemy pair.'**
+  String poruYoniOk(String bride, String groom);
+
+  /// No description provided for @poruYoniEnemy.
+  ///
+  /// In en, this message translates to:
+  /// **'{bride} (bride) and {groom} (groom) are an enemy pair.'**
+  String poruYoniEnemy(String bride, String groom);
+
+  /// No description provided for @poruRasiSame.
+  ///
+  /// In en, this message translates to:
+  /// **'Both Moons are in {sign}.'**
+  String poruRasiSame(String sign);
+
+  /// No description provided for @poruRasiSeventh.
+  ///
+  /// In en, this message translates to:
+  /// **'The two Moon signs face each other (7th), which agrees.'**
+  String get poruRasiSeventh;
+
+  /// No description provided for @poruRasiSeventhBad.
+  ///
+  /// In en, this message translates to:
+  /// **'The Moon signs face each other (7th), but Cancer–Capricorn and Leo–Aquarius are the pairs where this does not agree.'**
+  String get poruRasiSeventhBad;
+
+  /// No description provided for @poruRasiGood.
+  ///
+  /// In en, this message translates to:
+  /// **'Counted from the bride\'s Moon sign, the groom\'s is number {n}, which agrees.'**
+  String poruRasiGood(String n);
+
+  /// No description provided for @poruRasiPartial.
+  ///
+  /// In en, this message translates to:
+  /// **'Counted from the bride\'s Moon sign, the groom\'s is number {n}. Counts below 6 are weak in the texts but often accepted.'**
+  String poruRasiPartial(String n);
+
+  /// No description provided for @poruRasiSixEight.
+  ///
+  /// In en, this message translates to:
+  /// **'Counted from the bride\'s Moon sign, the groom\'s is number {n}: the 6/8 relation, which does not agree.'**
+  String poruRasiSixEight(String n);
+
+  /// No description provided for @poruRasiTwoTwelve.
+  ///
+  /// In en, this message translates to:
+  /// **'Counted from the bride\'s Moon sign, the groom\'s is number {n}: the 2/12 relation, which does not agree.'**
+  String poruRasiTwoTwelve(String n);
+
+  /// No description provided for @poruLordSame.
+  ///
+  /// In en, this message translates to:
+  /// **'Both Moon signs are ruled by {planet}.'**
+  String poruLordSame(String planet);
+
+  /// No description provided for @poruLordFriends.
+  ///
+  /// In en, this message translates to:
+  /// **'{bride} (bride\'s lord) and {groom} (groom\'s lord) are friends.'**
+  String poruLordFriends(String bride, String groom);
+
+  /// No description provided for @poruLordNeutral.
+  ///
+  /// In en, this message translates to:
+  /// **'{bride} (bride\'s lord) and {groom} (groom\'s lord) are not friends both ways, nor enemies.'**
+  String poruLordNeutral(String bride, String groom);
+
+  /// No description provided for @poruLordEnemies.
+  ///
+  /// In en, this message translates to:
+  /// **'{bride} (bride\'s lord) and {groom} (groom\'s lord) are enemies.'**
+  String poruLordEnemies(String bride, String groom);
+
+  /// No description provided for @poruVasyaGood.
+  ///
+  /// In en, this message translates to:
+  /// **'In the table, {groom} (groom) is vasya to {bride} (bride).'**
+  String poruVasyaGood(String bride, String groom);
+
+  /// No description provided for @poruVasyaReverse.
+  ///
+  /// In en, this message translates to:
+  /// **'Only the reverse holds: {bride} (bride) is vasya to {groom} (groom). Some accept this.'**
+  String poruVasyaReverse(String bride, String groom);
+
+  /// No description provided for @poruVasyaNone.
+  ///
+  /// In en, this message translates to:
+  /// **'{bride} (bride) and {groom} (groom) are not vasya to each other in the table.'**
+  String poruVasyaNone(String bride, String groom);
+
+  /// No description provided for @poruRajjuDifferent.
+  ///
+  /// In en, this message translates to:
+  /// **'Different groups: bride {bride}, groom {groom}.'**
+  String poruRajjuDifferent(String bride, String groom);
+
+  /// No description provided for @poruRajjuSame.
+  ///
+  /// In en, this message translates to:
+  /// **'Both stars are in the {rajju} group.'**
+  String poruRajjuSame(String rajju);
+
+  /// No description provided for @poruVedhaNone.
+  ///
+  /// In en, this message translates to:
+  /// **'{bride} and {groom} are not a vedha pair.'**
+  String poruVedhaNone(String bride, String groom);
+
+  /// No description provided for @poruVedhaPair.
+  ///
+  /// In en, this message translates to:
+  /// **'{bride} and {groom} are a vedha pair.'**
+  String poruVedhaPair(String bride, String groom);
+
+  /// No description provided for @poruRajju0.
+  ///
+  /// In en, this message translates to:
+  /// **'Pada (feet)'**
+  String get poruRajju0;
+
+  /// No description provided for @poruRajju1.
+  ///
+  /// In en, this message translates to:
+  /// **'Kati (waist)'**
+  String get poruRajju1;
+
+  /// No description provided for @poruRajju2.
+  ///
+  /// In en, this message translates to:
+  /// **'Nabhi (navel)'**
+  String get poruRajju2;
+
+  /// No description provided for @poruRajju3.
+  ///
+  /// In en, this message translates to:
+  /// **'Kantha (neck)'**
+  String get poruRajju3;
+
+  /// No description provided for @poruRajju4.
+  ///
+  /// In en, this message translates to:
+  /// **'Siro (head)'**
+  String get poruRajju4;
+
+  /// No description provided for @poruExceptions.
+  ///
+  /// In en, this message translates to:
+  /// **'Exceptions the classical texts allow'**
+  String get poruExceptions;
+
+  /// No description provided for @poruExcLordsFriendly.
+  ///
+  /// In en, this message translates to:
+  /// **'The two Moon-sign lords are the same planet or friends'**
+  String get poruExcLordsFriendly;
+
+  /// No description provided for @poruExcStarCountOver14.
+  ///
+  /// In en, this message translates to:
+  /// **'A Rakshasa bride and a Manushya groom whose star is more than 14 from hers'**
+  String get poruExcStarCountOver14;
+
+  /// No description provided for @poruExcSameSign.
+  ///
+  /// In en, this message translates to:
+  /// **'Both Moons in the same sign, in different stars'**
+  String get poruExcSameSign;
+
+  /// No description provided for @poruExcNote.
+  ///
+  /// In en, this message translates to:
+  /// **'Families and astrologers differ on whether an exception is enough, especially for Rajju.'**
+  String get poruExcNote;
+
+  /// No description provided for @poruNoExceptions.
+  ///
+  /// In en, this message translates to:
+  /// **'The common tables list no exception for this one.'**
+  String get poruNoExceptions;
+
+  /// No description provided for @poruPapaTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Papasamya (balance of malefics)'**
+  String get poruPapaTitle;
+
+  /// No description provided for @poruPapaIntro.
+  ///
+  /// In en, this message translates to:
+  /// **'Counts Mars, Saturn, the Sun, Rahu and Ketu in the 1st, 2nd, 4th, 7th, 8th and 12th houses: 1 point from the Lagna, ½ from the Moon and ¼ from Venus. Almanacs weigh these in slightly different ways.'**
+  String get poruPapaIntro;
+
+  /// No description provided for @poruPapaPoints.
+  ///
+  /// In en, this message translates to:
+  /// **'{value} points'**
+  String poruPapaPoints(String value);
+
+  /// No description provided for @poruPapaBalanced.
+  ///
+  /// In en, this message translates to:
+  /// **'The groom\'s total is equal to or higher than the bride\'s, which the tradition calls balanced.'**
+  String get poruPapaBalanced;
+
+  /// No description provided for @poruPapaUnbalanced.
+  ///
+  /// In en, this message translates to:
+  /// **'The bride\'s total is higher than the groom\'s. Tradition prefers the groom\'s to be equal or higher; astrologers weigh this together with the rest of both charts.'**
+  String get poruPapaUnbalanced;
+
+  /// No description provided for @poruPapaNoLagna.
+  ///
+  /// In en, this message translates to:
+  /// **'A birth time is missing, so the Lagna is left out for both and only the Moon and Venus are counted.'**
+  String get poruPapaNoLagna;
+
+  /// No description provided for @poruPapaPoint.
+  ///
+  /// In en, this message translates to:
+  /// **'{planet} in house {house} from the {from}'**
+  String poruPapaPoint(String planet, String house, String from);
+
+  /// No description provided for @poruFromLagna.
+  ///
+  /// In en, this message translates to:
+  /// **'Lagna'**
+  String get poruFromLagna;
+
+  /// No description provided for @poruFromMoon.
+  ///
+  /// In en, this message translates to:
+  /// **'Moon'**
+  String get poruFromMoon;
+
+  /// No description provided for @poruFromVenus.
+  ///
+  /// In en, this message translates to:
+  /// **'Venus'**
+  String get poruFromVenus;
+
+  /// No description provided for @poruSandhiTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Dasha Sandhi'**
+  String get poruSandhiTitle;
+
+  /// No description provided for @poruSandhiIntro.
+  ///
+  /// In en, this message translates to:
+  /// **'Checks whether both of you change Vimshottari Mahadasha within about a year of each other in the next 40 years.'**
+  String get poruSandhiIntro;
+
+  /// No description provided for @poruSandhiNone.
+  ///
+  /// In en, this message translates to:
+  /// **'None of your Mahadasha changes fall within a year of each other.'**
+  String get poruSandhiNone;
+
+  /// No description provided for @poruSandhiFound.
+  ///
+  /// In en, this message translates to:
+  /// **'These changes fall within a year of each other. Tradition notes such a shared junction as a time of change to plan for together; it is not a bar to marriage.'**
+  String get poruSandhiFound;
+
+  /// No description provided for @poruSandhiChange.
+  ///
+  /// In en, this message translates to:
+  /// **'{name}: {from} to {to}, {date}'**
+  String poruSandhiChange(String name, String from, String to, String date);
+
+  /// No description provided for @poruSandhiNext.
+  ///
+  /// In en, this message translates to:
+  /// **'Next Mahadasha change'**
+  String get poruSandhiNext;
+
+  /// No description provided for @poruChecksNote.
+  ///
+  /// In en, this message translates to:
+  /// **'Both checks are shown as the tradition describes them, according to this calculation.'**
+  String get poruChecksNote;
+
+  /// No description provided for @poruDisclaimer.
+  ///
+  /// In en, this message translates to:
+  /// **'Porutham is a traditional method, shown here as the texts describe it, according to this calculation. Rules differ between families and almanacs. It does not measure love, character or a future together.'**
+  String get poruDisclaimer;
+
+  /// Tooltip of the app-bar button that makes a PDF report of the chart and opens the share sheet.
+  ///
+  /// In en, this message translates to:
+  /// **'Share PDF'**
+  String get reportSharePdf;
+
+  /// Shown with a progress indicator while the PDF report is being made.
+  ///
+  /// In en, this message translates to:
+  /// **'Making the report…'**
+  String get reportMaking;
+
+  /// No description provided for @reportFailed.
+  ///
+  /// In en, this message translates to:
+  /// **'Could not make the report. Please try again.'**
+  String get reportFailed;
+
+  /// Title of the PDF report of a Vedic birth chart.
+  ///
+  /// In en, this message translates to:
+  /// **'Kundli report'**
+  String get reportKundliTitle;
+
+  /// Title of the PDF report of a Western birth chart.
+  ///
+  /// In en, this message translates to:
+  /// **'Birth chart report'**
+  String get reportChartTitle;
+
+  /// Title of the PDF report of a marriage match (Guna Milan) between two people.
+  ///
+  /// In en, this message translates to:
+  /// **'Match report'**
+  String get reportMatchTitle;
+
+  /// Page header: the date the report was made.
+  ///
+  /// In en, this message translates to:
+  /// **'Made on {date}'**
+  String reportMadeOn(String date);
+
+  /// Page number in the footer of each PDF page.
+  ///
+  /// In en, this message translates to:
+  /// **'Page {page} of {total}'**
+  String reportPageOf(int page, int total);
+
+  /// Footer line on every PDF page. Drishti is the app name; do not translate it.
+  ///
+  /// In en, this message translates to:
+  /// **'Made with Drishti, free and open source'**
+  String get reportTagline;
+
+  /// The two people in a match report, in the footer.
+  ///
+  /// In en, this message translates to:
+  /// **'{first} and {second}'**
+  String reportPair(String first, String second);
+
+  /// No description provided for @reportPrivacy.
+  ///
+  /// In en, this message translates to:
+  /// **'This report was made on the phone. The birth details were not sent anywhere.'**
+  String get reportPrivacy;
+
+  /// Table column: the zodiac sign of a planet.
+  ///
+  /// In en, this message translates to:
+  /// **'Sign'**
+  String get reportColSign;
+
+  /// Table column: the planet's degree within its sign.
+  ///
+  /// In en, this message translates to:
+  /// **'Degree'**
+  String get reportColDegree;
+
+  /// No description provided for @reportColNotes.
+  ///
+  /// In en, this message translates to:
+  /// **'Notes'**
+  String get reportColNotes;
+
+  /// Table column: start date of a period.
+  ///
+  /// In en, this message translates to:
+  /// **'From'**
+  String get reportColFrom;
+
+  /// Table column: end date of a period.
+  ///
+  /// In en, this message translates to:
+  /// **'To'**
+  String get reportColTo;
+
+  /// Table column: one of the eight parts (kootas) of Ashtakoot matching.
+  ///
+  /// In en, this message translates to:
+  /// **'Koota'**
+  String get reportColKoota;
+
+  /// No description provided for @reportColPoints.
+  ///
+  /// In en, this message translates to:
+  /// **'Points'**
+  String get reportColPoints;
+
+  /// Last row of the koota table: the total points.
+  ///
+  /// In en, this message translates to:
+  /// **'Total'**
+  String get reportTotal;
+
+  /// Table column: the angle between two planets (conjunction, trine, ...).
+  ///
+  /// In en, this message translates to:
+  /// **'Aspect'**
+  String get reportColAspect;
+
+  /// Table column: how far an aspect is from exact, in degrees.
+  ///
+  /// In en, this message translates to:
+  /// **'Orb'**
+  String get reportColOrb;
+
+  /// Heading of the table of the current and coming Mahadashas.
+  ///
+  /// In en, this message translates to:
+  /// **'Main periods from now'**
+  String get reportMainPeriods;
+
+  /// Heading of the table of sub-periods within the Mahadasha running now.
+  ///
+  /// In en, this message translates to:
+  /// **'Sub-periods (Antardasha) of the {name} Mahadasha'**
+  String reportSubPeriodsOf(String name);
+
+  /// No description provided for @reportAspectsHeading.
+  ///
+  /// In en, this message translates to:
+  /// **'Aspects in the chart'**
+  String get reportAspectsHeading;
+
+  /// No description provided for @reportAspectsNote.
+  ///
+  /// In en, this message translates to:
+  /// **'Major aspects only. Allowed orbs: 8° for conjunction and opposition, 7° for trine and square, 5° for sextile, and 2° more when the Sun or Moon is involved.'**
+  String get reportAspectsNote;
+
+  /// No description provided for @reportAspectConjunction.
+  ///
+  /// In en, this message translates to:
+  /// **'Conjunction'**
+  String get reportAspectConjunction;
+
+  /// No description provided for @reportAspectSextile.
+  ///
+  /// In en, this message translates to:
+  /// **'Sextile'**
+  String get reportAspectSextile;
+
+  /// No description provided for @reportAspectSquare.
+  ///
+  /// In en, this message translates to:
+  /// **'Square'**
+  String get reportAspectSquare;
+
+  /// No description provided for @reportAspectTrine.
+  ///
+  /// In en, this message translates to:
+  /// **'Trine'**
+  String get reportAspectTrine;
+
+  /// No description provided for @reportAspectOpposition.
+  ///
+  /// In en, this message translates to:
+  /// **'Opposition'**
+  String get reportAspectOpposition;
+
+  /// No description provided for @reportHonestTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'What astrology can and cannot claim'**
+  String get reportHonestTitle;
+
+  /// No description provided for @reportHonestBody.
+  ///
+  /// In en, this message translates to:
+  /// **'The planet positions in this report are real astronomy. They were calculated on the phone with the Swiss Ephemeris, and anyone can check them against a published ephemeris.\n\nEverything else (yogas, doshas, dasha periods, match points and their meanings) is what the classical texts say, according to this calculation. Schools and almanacs differ in their rules, and careful scientific tests have not found that birth charts predict personality, events or the success of a marriage.\n\nRead this report as a traditional, symbolic map, not as a verdict. Please do not make decisions about marriage, health, money or anyone\'s future from it alone.'**
+  String get reportHonestBody;
+
+  /// Chart tab for the Tajik annual chart (Varshphal)
+  ///
+  /// In en, this message translates to:
+  /// **'Varshphal'**
+  String get varshTab;
+
+  /// No description provided for @varshIntro.
+  ///
+  /// In en, this message translates to:
+  /// **'The Tajik annual chart: a chart for the moment the Sun returns to its birth position in the sidereal zodiac, read for the year that follows.'**
+  String get varshIntro;
+
+  /// No description provided for @varshYear.
+  ///
+  /// In en, this message translates to:
+  /// **'Year {n} of life'**
+  String varshYear(String n);
+
+  /// No description provided for @varshYearRange.
+  ///
+  /// In en, this message translates to:
+  /// **'{from} to {to}'**
+  String varshYearRange(String from, String to);
+
+  /// No description provided for @varshCurrent.
+  ///
+  /// In en, this message translates to:
+  /// **'Current year'**
+  String get varshCurrent;
+
+  /// No description provided for @varshReturn.
+  ///
+  /// In en, this message translates to:
+  /// **'Solar return'**
+  String get varshReturn;
+
+  /// No description provided for @varshReturnMoment.
+  ///
+  /// In en, this message translates to:
+  /// **'The Sun returns to its birth position on {date}.'**
+  String varshReturnMoment(String date);
+
+  /// No description provided for @varshPlace.
+  ///
+  /// In en, this message translates to:
+  /// **'Cast for {place}'**
+  String varshPlace(String place);
+
+  /// No description provided for @varshChangePlace.
+  ///
+  /// In en, this message translates to:
+  /// **'Change place'**
+  String get varshChangePlace;
+
+  /// No description provided for @varshUseBirthplace.
+  ///
+  /// In en, this message translates to:
+  /// **'Use birthplace'**
+  String get varshUseBirthplace;
+
+  /// No description provided for @varshPlaceNote.
+  ///
+  /// In en, this message translates to:
+  /// **'Traditions differ: some cast the year chart for the birthplace, others for where you live that year.'**
+  String get varshPlaceNote;
+
+  /// No description provided for @varshChart.
+  ///
+  /// In en, this message translates to:
+  /// **'Varsha chart'**
+  String get varshChart;
+
+  /// No description provided for @varshDay.
+  ///
+  /// In en, this message translates to:
+  /// **'Day return: the Sun is above the horizon.'**
+  String get varshDay;
+
+  /// No description provided for @varshNight.
+  ///
+  /// In en, this message translates to:
+  /// **'Night return: the Sun is below the horizon.'**
+  String get varshNight;
+
+  /// No description provided for @varshMuntha.
+  ///
+  /// In en, this message translates to:
+  /// **'Muntha'**
+  String get varshMuntha;
+
+  /// No description provided for @varshMunthaIntro.
+  ///
+  /// In en, this message translates to:
+  /// **'A point that moves one sign each year from the birth ascendant.'**
+  String get varshMunthaIntro;
+
+  /// No description provided for @varshSign.
+  ///
+  /// In en, this message translates to:
+  /// **'Sign'**
+  String get varshSign;
+
+  /// No description provided for @varshHouse.
+  ///
+  /// In en, this message translates to:
+  /// **'House from the year\'s ascendant'**
+  String get varshHouse;
+
+  /// No description provided for @varshLord.
+  ///
+  /// In en, this message translates to:
+  /// **'Lord'**
+  String get varshLord;
+
+  /// No description provided for @varshOffices.
+  ///
+  /// In en, this message translates to:
+  /// **'Panchadhikaris (office-bearers)'**
+  String get varshOffices;
+
+  /// No description provided for @varshOfficesIntro.
+  ///
+  /// In en, this message translates to:
+  /// **'Five planets hold office for the year; one of them becomes the year lord.'**
+  String get varshOfficesIntro;
+
+  /// No description provided for @varshOfficeJanma.
+  ///
+  /// In en, this message translates to:
+  /// **'Lord of the birth ascendant'**
+  String get varshOfficeJanma;
+
+  /// No description provided for @varshOfficeVarsha.
+  ///
+  /// In en, this message translates to:
+  /// **'Lord of the year\'s ascendant'**
+  String get varshOfficeVarsha;
+
+  /// No description provided for @varshOfficeMuntha.
+  ///
+  /// In en, this message translates to:
+  /// **'Lord of the Muntha'**
+  String get varshOfficeMuntha;
+
+  /// No description provided for @varshOfficeTriRashi.
+  ///
+  /// In en, this message translates to:
+  /// **'Tri-rashi lord'**
+  String get varshOfficeTriRashi;
+
+  /// No description provided for @varshOfficeDinaRatriDay.
+  ///
+  /// In en, this message translates to:
+  /// **'Lord of the Sun\'s sign (day return)'**
+  String get varshOfficeDinaRatriDay;
+
+  /// No description provided for @varshOfficeDinaRatriNight.
+  ///
+  /// In en, this message translates to:
+  /// **'Lord of the Moon\'s sign (night return)'**
+  String get varshOfficeDinaRatriNight;
+
+  /// No description provided for @varshAspectsLagna.
+  ///
+  /// In en, this message translates to:
+  /// **'aspects the year\'s ascendant'**
+  String get varshAspectsLagna;
+
+  /// No description provided for @varshNoAspectLagna.
+  ///
+  /// In en, this message translates to:
+  /// **'no aspect on the year\'s ascendant'**
+  String get varshNoAspectLagna;
+
+  /// No description provided for @varshStrength.
+  ///
+  /// In en, this message translates to:
+  /// **'strength {value} of 20'**
+  String varshStrength(String value);
+
+  /// No description provided for @varshYearLord.
+  ///
+  /// In en, this message translates to:
+  /// **'Year lord (Varshesha)'**
+  String get varshYearLord;
+
+  /// No description provided for @varshYearLordRule.
+  ///
+  /// In en, this message translates to:
+  /// **'Chosen by the standard Tajik rule: the strongest office-bearer (by Pancha-vargeeya bala) that aspects the year\'s ascendant.'**
+  String get varshYearLordRule;
+
+  /// No description provided for @varshYearLordFallback.
+  ///
+  /// In en, this message translates to:
+  /// **'None of the five aspects the year\'s ascendant, so the strongest of them is taken. Texts differ here: some take the Muntha lord or apply further rules.'**
+  String get varshYearLordFallback;
+
+  /// No description provided for @varshYearLordNote.
+  ///
+  /// In en, this message translates to:
+  /// **'Traditions differ on the year lord: some prefer a friendly aspect over a hostile one, some never let the Moon be year lord, and strength is computed in slightly different ways.'**
+  String get varshYearLordNote;
+
+  /// No description provided for @varshMudda.
+  ///
+  /// In en, this message translates to:
+  /// **'Mudda dasha'**
+  String get varshMudda;
+
+  /// No description provided for @varshMuddaIntro.
+  ///
+  /// In en, this message translates to:
+  /// **'Vimshottari dasha compressed into this one year: each planet\'s share of 120 years becomes its share of the year. The first period keeps the balance from your birth star.'**
+  String get varshMuddaIntro;
+
+  /// No description provided for @varshNow.
+  ///
+  /// In en, this message translates to:
+  /// **'now'**
+  String get varshNow;
+
+  /// No description provided for @varshAspects.
+  ///
+  /// In en, this message translates to:
+  /// **'Tajik aspects'**
+  String get varshAspects;
+
+  /// No description provided for @varshAspectsIntro.
+  ///
+  /// In en, this message translates to:
+  /// **'Aspects between the seven planets within their combined orbs (deeptamsha). An applying aspect (Ithasala) is read as matters coming together; a separating one (Ishrafa) as matters passing.'**
+  String get varshAspectsIntro;
+
+  /// No description provided for @varshApplying.
+  ///
+  /// In en, this message translates to:
+  /// **'Ithasala (applying)'**
+  String get varshApplying;
+
+  /// No description provided for @varshSeparating.
+  ///
+  /// In en, this message translates to:
+  /// **'Ishrafa (separating)'**
+  String get varshSeparating;
+
+  /// No description provided for @varshAngle0.
+  ///
+  /// In en, this message translates to:
+  /// **'conjunction'**
+  String get varshAngle0;
+
+  /// No description provided for @varshAngle60.
+  ///
+  /// In en, this message translates to:
+  /// **'sextile (friendly)'**
+  String get varshAngle60;
+
+  /// No description provided for @varshAngle90.
+  ///
+  /// In en, this message translates to:
+  /// **'square (hostile)'**
+  String get varshAngle90;
+
+  /// No description provided for @varshAngle120.
+  ///
+  /// In en, this message translates to:
+  /// **'trine (friendly)'**
+  String get varshAngle120;
+
+  /// No description provided for @varshAngle180.
+  ///
+  /// In en, this message translates to:
+  /// **'opposition (hostile)'**
+  String get varshAngle180;
+
+  /// No description provided for @varshOrb.
+  ///
+  /// In en, this message translates to:
+  /// **'{value}° from exact'**
+  String varshOrb(String value);
+
+  /// No description provided for @varshNoAspects.
+  ///
+  /// In en, this message translates to:
+  /// **'No Tajik aspects within orb this year.'**
+  String get varshNoAspects;
+
+  /// No description provided for @varshNote.
+  ///
+  /// In en, this message translates to:
+  /// **'Varshphal follows Tajika Neelakanthi as presented by B.V. Raman. The sidereal return uses your ayanamsa setting. Shown according to this calculation: it describes what the tradition says, not what must happen.'**
+  String get varshNote;
+
+  /// Title of the baby name tool (More screen and app bar).
+  ///
+  /// In en, this message translates to:
+  /// **'Baby name ideas'**
+  String get babyNamesTitle;
+
+  /// Subtitle of the baby name tool on the More screen.
+  ///
+  /// In en, this message translates to:
+  /// **'The traditional first syllable from the birth nakshatra, with name ideas'**
+  String get babyNamesSubtitle;
+
+  /// Short introduction at the top of the baby name tool.
+  ///
+  /// In en, this message translates to:
+  /// **'Tradition gives each quarter (pada) of the 27 nakshatras a syllable. A name that begins with the syllable of the Moon\'s pada at birth is said to suit the child.'**
+  String get babyNamesIntro;
+
+  /// Segment: take the nakshatra from a saved profile's chart.
+  ///
+  /// In en, this message translates to:
+  /// **'From a profile'**
+  String get babyNamesFromProfile;
+
+  /// Segment: choose the nakshatra and pada yourself.
+  ///
+  /// In en, this message translates to:
+  /// **'Pick by hand'**
+  String get babyNamesByHand;
+
+  /// Label of the profile picker.
+  ///
+  /// In en, this message translates to:
+  /// **'Baby\'s profile'**
+  String get babyNamesPerson;
+
+  /// Label of the nakshatra picker.
+  ///
+  /// In en, this message translates to:
+  /// **'Nakshatra'**
+  String get babyNamesNakshatra;
+
+  /// Label of the pada (quarter of a nakshatra) picker.
+  ///
+  /// In en, this message translates to:
+  /// **'Pada'**
+  String get babyNamesPada;
+
+  /// Where the Moon was at birth.
+  ///
+  /// In en, this message translates to:
+  /// **'Moon in {nakshatra}, pada {pada}'**
+  String babyNamesMoonIn(String nakshatra, int pada);
+
+  /// Heading of the card that shows the naming syllable.
+  ///
+  /// In en, this message translates to:
+  /// **'Starting syllable'**
+  String get babyNamesSyllable;
+
+  /// Shown when the profile has no birth time.
+  ///
+  /// In en, this message translates to:
+  /// **'Without a birth time the Moon\'s position is approximate, so the pada may differ. If you know the nakshatra and pada from a panchang, pick them by hand.'**
+  String get babyNamesApproxNote;
+
+  /// Heading of the list of names.
+  ///
+  /// In en, this message translates to:
+  /// **'Name ideas'**
+  String get babyNamesIdeas;
+
+  /// List filter: show all names.
+  ///
+  /// In en, this message translates to:
+  /// **'All'**
+  String get babyNamesFilterAll;
+
+  /// List filter chosen by the parent: names usually given to boys.
+  ///
+  /// In en, this message translates to:
+  /// **'Boy names'**
+  String get babyNamesFilterBoy;
+
+  /// List filter chosen by the parent: names usually given to girls.
+  ///
+  /// In en, this message translates to:
+  /// **'Girl names'**
+  String get babyNamesFilterGirl;
+
+  /// Note under the boy/girl filter; the app never predicts a baby's sex.
+  ///
+  /// In en, this message translates to:
+  /// **'This filter only narrows the list by how names are usually used. Nothing here is worked out from a chart.'**
+  String get babyNamesFilterNote;
+
+  /// Small tag on a name usually given to boys.
+  ///
+  /// In en, this message translates to:
+  /// **'Boy'**
+  String get babyNamesTagBoy;
+
+  /// Small tag on a name usually given to girls.
+  ///
+  /// In en, this message translates to:
+  /// **'Girl'**
+  String get babyNamesTagGirl;
+
+  /// Small tag on a name given to both boys and girls.
+  ///
+  /// In en, this message translates to:
+  /// **'Either'**
+  String get babyNamesTagBoth;
+
+  /// Shown when names for a rare retroflex sound are replaced by the nearest sound.
+  ///
+  /// In en, this message translates to:
+  /// **'Few well-known names begin with exactly this sound. Many families use the nearest sound, {syllable}:'**
+  String babyNamesNearest(String syllable);
+
+  /// Shown when no names are listed for the syllable.
+  ///
+  /// In en, this message translates to:
+  /// **'Few or no well-known names begin with this sound. Families often choose the syllable of another pada of the same nakshatra.'**
+  String get babyNamesNone;
+
+  /// Shown when the boy/girl filter leaves no names.
+  ///
+  /// In en, this message translates to:
+  /// **'No names in this list match the filter.'**
+  String get babyNamesNoneFiltered;
+
+  /// Heading of chips with the syllables of the same nakshatra's other padas.
+  ///
+  /// In en, this message translates to:
+  /// **'Syllables of the other padas'**
+  String get babyNamesOtherPadas;
+
+  /// Reassuring note at the end of the tool.
+  ///
+  /// In en, this message translates to:
+  /// **'The naming syllable is a tradition, not a rule. Any name you love is a good name.'**
+  String get babyNamesTradition;
+
+  /// Note on how names are grouped by their first sound.
+  ///
+  /// In en, this message translates to:
+  /// **'Short and long vowels (such as i and ī), e and ai, and o and au are counted together, as is usual.'**
+  String get babyNamesVowelNote;
+
+  /// Shown in teen mode.
+  ///
+  /// In en, this message translates to:
+  /// **'This tool is available for adults only.'**
+  String get babyNamesAdultsOnly;
+
+  /// Title of the learning tool (More screen and app bar).
+  ///
+  /// In en, this message translates to:
+  /// **'Learn astrology'**
+  String get learnTitle;
+
+  /// Subtitle of the learning tool on the More screen.
+  ///
+  /// In en, this message translates to:
+  /// **'A lesson a day and a glossary of terms'**
+  String get learnSubtitle;
+
+  /// Introduction on the Today tab.
+  ///
+  /// In en, this message translates to:
+  /// **'Short lessons on how astrology works, each separating astronomy, which you can check, from tradition.'**
+  String get learnIntro;
+
+  /// Tab with the lesson of the day.
+  ///
+  /// In en, this message translates to:
+  /// **'Today'**
+  String get learnTabToday;
+
+  /// Tab with all lessons.
+  ///
+  /// In en, this message translates to:
+  /// **'Lessons'**
+  String get learnTabLessons;
+
+  /// Tab with the glossary of terms.
+  ///
+  /// In en, this message translates to:
+  /// **'Glossary'**
+  String get learnTabGlossary;
+
+  /// Heading of today's lesson card.
+  ///
+  /// In en, this message translates to:
+  /// **'Lesson of the day'**
+  String get learnLessonOfDay;
+
+  /// Progress through the bundled lessons.
+  ///
+  /// In en, this message translates to:
+  /// **'{done} of {total} lessons done'**
+  String learnProgress(int done, int total);
+
+  /// Number of a lesson in the course.
+  ///
+  /// In en, this message translates to:
+  /// **'Lesson {n}'**
+  String learnLessonN(int n);
+
+  /// Button that marks a lesson as done.
+  ///
+  /// In en, this message translates to:
+  /// **'Mark as done'**
+  String get learnMarkDone;
+
+  /// Button that clears the done mark of a lesson.
+  ///
+  /// In en, this message translates to:
+  /// **'Mark as not done'**
+  String get learnMarkNotDone;
+
+  /// Shown on a lesson that is marked as done.
+  ///
+  /// In en, this message translates to:
+  /// **'Done'**
+  String get learnDone;
+
+  /// Button that opens the next lesson.
+  ///
+  /// In en, this message translates to:
+  /// **'Next lesson'**
+  String get learnNext;
+
+  /// Button that opens a lesson.
+  ///
+  /// In en, this message translates to:
+  /// **'Read'**
+  String get learnRead;
+
+  /// Button that opens the list of all lessons.
+  ///
+  /// In en, this message translates to:
+  /// **'Browse all lessons'**
+  String get learnBrowseAll;
+
+  /// Heading of the beginner lessons.
+  ///
+  /// In en, this message translates to:
+  /// **'Beginner'**
+  String get learnBeginner;
+
+  /// Heading of the intermediate lessons.
+  ///
+  /// In en, this message translates to:
+  /// **'Intermediate'**
+  String get learnIntermediate;
+
+  /// Heading of extra lessons that arrived with the optional daily feed.
+  ///
+  /// In en, this message translates to:
+  /// **'New lessons'**
+  String get learnFromFeed;
+
+  /// Hint text of the glossary search field.
+  ///
+  /// In en, this message translates to:
+  /// **'Search terms'**
+  String get learnSearchHint;
+
+  /// Shown when the glossary search finds nothing.
+  ///
+  /// In en, this message translates to:
+  /// **'No terms match your search.'**
+  String get learnNoResults;
+
+  /// Heading of the note that separates measurable astronomy from tradition.
+  ///
+  /// In en, this message translates to:
+  /// **'Astronomy and tradition'**
+  String get learnAstronomyTradition;
+
+  /// No description provided for @skyNowTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Sky now'**
+  String get skyNowTitle;
+
+  /// No description provided for @skyNowSubtitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Moon phase, void-of-course Moon and retrogrades'**
+  String get skyNowSubtitle;
+
+  /// No description provided for @skyTodayTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Sky today'**
+  String get skyTodayTitle;
+
+  /// No description provided for @skyPhaseNew.
+  ///
+  /// In en, this message translates to:
+  /// **'New Moon'**
+  String get skyPhaseNew;
+
+  /// No description provided for @skyPhaseWaxingCrescent.
+  ///
+  /// In en, this message translates to:
+  /// **'Waxing crescent'**
+  String get skyPhaseWaxingCrescent;
+
+  /// No description provided for @skyPhaseFirstQuarter.
+  ///
+  /// In en, this message translates to:
+  /// **'First quarter'**
+  String get skyPhaseFirstQuarter;
+
+  /// No description provided for @skyPhaseWaxingGibbous.
+  ///
+  /// In en, this message translates to:
+  /// **'Waxing gibbous'**
+  String get skyPhaseWaxingGibbous;
+
+  /// No description provided for @skyPhaseFull.
+  ///
+  /// In en, this message translates to:
+  /// **'Full Moon'**
+  String get skyPhaseFull;
+
+  /// No description provided for @skyPhaseWaningGibbous.
+  ///
+  /// In en, this message translates to:
+  /// **'Waning gibbous'**
+  String get skyPhaseWaningGibbous;
+
+  /// No description provided for @skyPhaseLastQuarter.
+  ///
+  /// In en, this message translates to:
+  /// **'Last quarter'**
+  String get skyPhaseLastQuarter;
+
+  /// No description provided for @skyPhaseWaningCrescent.
+  ///
+  /// In en, this message translates to:
+  /// **'Waning crescent'**
+  String get skyPhaseWaningCrescent;
+
+  /// No description provided for @skyMoonPhase.
+  ///
+  /// In en, this message translates to:
+  /// **'Moon phase'**
+  String get skyMoonPhase;
+
+  /// Lit fraction of the Moon's disc.
+  ///
+  /// In en, this message translates to:
+  /// **'{percent}% lit'**
+  String skyLit(String percent);
+
+  /// No description provided for @skyNextPhases.
+  ///
+  /// In en, this message translates to:
+  /// **'Next phases'**
+  String get skyNextPhases;
+
+  /// The sign the Moon is in now.
+  ///
+  /// In en, this message translates to:
+  /// **'Moon in {sign}'**
+  String skyMoonInSign(String sign);
+
+  /// When the Moon enters the next sign.
+  ///
+  /// In en, this message translates to:
+  /// **'Enters {sign}: {time}'**
+  String skyMoonEnters(String sign, String time);
+
+  /// No description provided for @skyZodiacSidereal.
+  ///
+  /// In en, this message translates to:
+  /// **'Sidereal signs (Vedic)'**
+  String get skyZodiacSidereal;
+
+  /// No description provided for @skyZodiacTropical.
+  ///
+  /// In en, this message translates to:
+  /// **'Tropical signs (Western)'**
+  String get skyZodiacTropical;
+
+  /// No description provided for @skyVoidTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Void-of-course Moon (Western)'**
+  String get skyVoidTitle;
+
+  /// The Moon is void of course now, until a time.
+  ///
+  /// In en, this message translates to:
+  /// **'Void now, until {time}'**
+  String skyVoidNow(String time);
+
+  /// The next void-of-course period, start and end time.
+  ///
+  /// In en, this message translates to:
+  /// **'Next void: {start} – {end}'**
+  String skyVoidNext(String start, String end);
+
+  /// The aspect (e.g. 'trine (120°)') and planet that open the void.
+  ///
+  /// In en, this message translates to:
+  /// **'Last aspect: {aspect}, Moon and {planet}'**
+  String skyVoidLastAspect(String aspect, String planet);
+
+  /// No description provided for @skyVoidWholeSign.
+  ///
+  /// In en, this message translates to:
+  /// **'The Moon makes no major aspect in this sign, so it is void for the whole sign.'**
+  String get skyVoidWholeSign;
+
+  /// No description provided for @skyVoidExplain.
+  ///
+  /// In en, this message translates to:
+  /// **'A Western idea: the time from the Moon\'s last major aspect (conjunction, sextile, square, trine or opposition) to the Sun, Mercury, Venus, Mars, Jupiter or Saturn until it changes sign. Many Western astrologers avoid starting new things then. Vedic astrology does not use it.'**
+  String get skyVoidExplain;
+
+  /// No description provided for @skyAspectConjunction.
+  ///
+  /// In en, this message translates to:
+  /// **'conjunction (0°)'**
+  String get skyAspectConjunction;
+
+  /// No description provided for @skyAspectSextile.
+  ///
+  /// In en, this message translates to:
+  /// **'sextile (60°)'**
+  String get skyAspectSextile;
+
+  /// No description provided for @skyAspectSquare.
+  ///
+  /// In en, this message translates to:
+  /// **'square (90°)'**
+  String get skyAspectSquare;
+
+  /// No description provided for @skyAspectTrine.
+  ///
+  /// In en, this message translates to:
+  /// **'trine (120°)'**
+  String get skyAspectTrine;
+
+  /// No description provided for @skyAspectOpposition.
+  ///
+  /// In en, this message translates to:
+  /// **'opposition (180°)'**
+  String get skyAspectOpposition;
+
+  /// No description provided for @skyRetroTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Retrograde now'**
+  String get skyRetroTitle;
+
+  /// No description provided for @skyRetroNone.
+  ///
+  /// In en, this message translates to:
+  /// **'No planet is retrograde right now.'**
+  String get skyRetroNone;
+
+  /// Date the planet turned retrograde.
+  ///
+  /// In en, this message translates to:
+  /// **'Stationed retrograde: {date}'**
+  String skyRetroSince(String date);
+
+  /// Date the planet turns direct.
+  ///
+  /// In en, this message translates to:
+  /// **'Stations direct: {date}'**
+  String skyRetroUntil(String date);
+
+  /// No description provided for @skyUpcomingTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Next 30 days'**
+  String get skyUpcomingTitle;
+
+  /// No description provided for @skyUpcomingNone.
+  ///
+  /// In en, this message translates to:
+  /// **'No stations or sign changes in the next 30 days.'**
+  String get skyUpcomingNone;
+
+  /// A planet entering a sign.
+  ///
+  /// In en, this message translates to:
+  /// **'{planet} enters {sign}'**
+  String skyEventIngress(String planet, String sign);
+
+  /// A planet stationing retrograde, with its sign.
+  ///
+  /// In en, this message translates to:
+  /// **'{planet} stations retrograde ({sign})'**
+  String skyEventRetro(String planet, String sign);
+
+  /// A planet stationing direct, with its sign.
+  ///
+  /// In en, this message translates to:
+  /// **'{planet} stations direct ({sign})'**
+  String skyEventDirect(String planet, String sign);
+
+  /// Times are shown for this Panchang place.
+  ///
+  /// In en, this message translates to:
+  /// **'Times for {place}'**
+  String skyTimesFor(String place);
+
+  /// Comma-separated list of retrograde planets.
+  ///
+  /// In en, this message translates to:
+  /// **'Retrograde: {planets}'**
+  String skyRetroList(String planets);
+
+  /// No description provided for @skyNoRetroShort.
+  ///
+  /// In en, this message translates to:
+  /// **'No planet retrograde'**
+  String get skyNoRetroShort;
+
+  /// No description provided for @skyNote.
+  ///
+  /// In en, this message translates to:
+  /// **'Phase times are the same moment everywhere on Earth; signs follow the system you chose in Settings.'**
+  String get skyNote;
+
+  /// No description provided for @skyRetroExplain.
+  ///
+  /// In en, this message translates to:
+  /// **'A planet looks retrograde when Earth overtakes it (or it overtakes Earth), so it seems to move backwards against the stars. A station is the day it seems to stand still.'**
+  String get skyRetroExplain;
+
+  /// Home-screen Timings widget title with the Panchang place.
+  ///
+  /// In en, this message translates to:
+  /// **'Choghadiya · {place}'**
+  String widgetTimingsTitle(String place);
+
+  /// Badge for an auspicious choghadiya on the widget.
+  ///
+  /// In en, this message translates to:
+  /// **'Good'**
+  String get widgetTimingsGood;
+
+  /// Badge for an inauspicious choghadiya on the widget.
+  ///
+  /// In en, this message translates to:
+  /// **'Avoid'**
+  String get widgetTimingsAvoid;
+
+  /// The current choghadiya lasts until this time.
+  ///
+  /// In en, this message translates to:
+  /// **'until {time}'**
+  String widgetTimingsUntil(String time);
+
+  /// Followed by a countdown clock (h:mm:ss) to the next choghadiya.
+  ///
+  /// In en, this message translates to:
+  /// **'Next: {name} in'**
+  String widgetTimingsNextIn(String name);
+
+  /// Followed by a countdown clock to the start of Rahu Kaal.
+  ///
+  /// In en, this message translates to:
+  /// **'Rahu Kaal starts in'**
+  String get widgetRahuStartsIn;
+
+  /// Followed by a countdown clock to the end of Rahu Kaal.
+  ///
+  /// In en, this message translates to:
+  /// **'Rahu Kaal ends in'**
+  String get widgetRahuEndsIn;
+
+  /// Optional profile section: relationship and work status, used to tailor advice
+  ///
+  /// In en, this message translates to:
+  /// **'Life situation'**
+  String get possLifeSituation;
+
+  /// No description provided for @possLifeSituationInfo.
+  ///
+  /// In en, this message translates to:
+  /// **'Optional. Readings then show only the advice that fits. Kept on this phone only, never shared.'**
+  String get possLifeSituationInfo;
+
+  /// No description provided for @possRelationship.
+  ///
+  /// In en, this message translates to:
+  /// **'Relationship'**
+  String get possRelationship;
+
+  /// No description provided for @possWork.
+  ///
+  /// In en, this message translates to:
+  /// **'Work'**
+  String get possWork;
+
+  /// No description provided for @possMarried.
+  ///
+  /// In en, this message translates to:
+  /// **'Married'**
+  String get possMarried;
+
+  /// No description provided for @possPartnered.
+  ///
+  /// In en, this message translates to:
+  /// **'In a relationship'**
+  String get possPartnered;
+
+  /// No description provided for @possSingle.
+  ///
+  /// In en, this message translates to:
+  /// **'Single'**
+  String get possSingle;
+
+  /// Label for advice meant for anyone not married (single or in a relationship)
+  ///
+  /// In en, this message translates to:
+  /// **'Not married'**
+  String get possUnmarried;
+
+  /// Work status: employed in a job
+  ///
+  /// In en, this message translates to:
+  /// **'Job'**
+  String get possJob;
+
+  /// Work status: runs own business
+  ///
+  /// In en, this message translates to:
+  /// **'Business'**
+  String get possBusiness;
+
+  /// No description provided for @possStudent.
+  ///
+  /// In en, this message translates to:
+  /// **'Student'**
+  String get possStudent;
+
+  /// No description provided for @possHomemaker.
+  ///
+  /// In en, this message translates to:
+  /// **'Homemaker'**
+  String get possHomemaker;
+
+  /// No description provided for @possRetired.
+  ///
+  /// In en, this message translates to:
+  /// **'Retired'**
+  String get possRetired;
+
+  /// No description provided for @possSeeking.
+  ///
+  /// In en, this message translates to:
+  /// **'Looking for work'**
+  String get possSeeking;
+
+  /// No description provided for @possHome.
+  ///
+  /// In en, this message translates to:
+  /// **'Homemaker or retired'**
+  String get possHome;
+
+  /// Header above 'if you are married / single / in a job…' advice lines in a reading
+  ///
+  /// In en, this message translates to:
+  /// **'What it could mean'**
+  String get possTitle;
+
+  /// No description provided for @possBeCareful.
+  ///
+  /// In en, this message translates to:
+  /// **'Be careful'**
+  String get possBeCareful;
+
+  /// No description provided for @possSetSituation.
+  ///
+  /// In en, this message translates to:
+  /// **'Set your situation to see only what fits you'**
+  String get possSetSituation;
+
+  /// No description provided for @possChangeSituation.
+  ///
+  /// In en, this message translates to:
+  /// **'Change situation'**
+  String get possChangeSituation;
+
+  /// No description provided for @possDone.
+  ///
+  /// In en, this message translates to:
+  /// **'Done'**
+  String get possDone;
+
+  /// No description provided for @possWhatThisMeans.
+  ///
+  /// In en, this message translates to:
+  /// **'What this means for you'**
+  String get possWhatThisMeans;
+
+  /// No description provided for @possNote.
+  ///
+  /// In en, this message translates to:
+  /// **'Traditional meanings, not certainties. Your own choices matter more.'**
+  String get possNote;
+
+  /// Sub-header for advice about the running main dasha period, e.g. 'Saturn period'
+  ///
+  /// In en, this message translates to:
+  /// **'{planet} period'**
+  String possDashaTitle(String planet);
 }
 
-class _AppLocalizationsDelegate extends LocalizationsDelegate<AppLocalizations> {
+class _AppLocalizationsDelegate
+    extends LocalizationsDelegate<AppLocalizations> {
   const _AppLocalizationsDelegate();
 
   @override
@@ -4665,8 +7081,16 @@ class _AppLocalizationsDelegate extends LocalizationsDelegate<AppLocalizations> 
   }
 
   @override
-  bool isSupported(Locale locale) =>
-      <String>['bn', 'en', 'hi', 'kn', 'ml', 'mr', 'ta', 'te'].contains(locale.languageCode);
+  bool isSupported(Locale locale) => <String>[
+    'bn',
+    'en',
+    'hi',
+    'kn',
+    'ml',
+    'mr',
+    'ta',
+    'te',
+  ].contains(locale.languageCode);
 
   @override
   bool shouldReload(_AppLocalizationsDelegate old) => false;

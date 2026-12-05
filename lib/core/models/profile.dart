@@ -5,6 +5,12 @@ enum TimeAccuracy { exact, approximate, unknown }
 
 enum Gender { male, female, other }
 
+/// Optional life situation, used only to pick which "possibilities" lines a
+/// reading shows. Never needed for any calculation; stays on the phone.
+enum RelationshipStatus { married, partnered, single }
+
+enum WorkStatus { job, business, student, homemaker, retired, seeking }
+
 class Place {
   const Place({
     required this.name,
@@ -61,6 +67,8 @@ class Profile {
     this.isSelf = false,
     this.notes = '',
     this.lifeEvents = const [],
+    this.relationship,
+    this.work,
   });
 
   final String id;
@@ -84,6 +92,18 @@ class Profile {
 
   /// Life events used for birth-time rectification.
   final List<LifeEvent> lifeEvents;
+
+  /// Optional life situation (see [RelationshipStatus]); null = not told.
+  final RelationshipStatus? relationship;
+  final WorkStatus? work;
+
+  /// Under 18 on [at] (by birth date). Without a birth date, false.
+  bool isMinorAt(DateTime at) {
+    final d = birthDate;
+    if (d == null) return false;
+    final adult = DateTime(d.year + 18, d.month, d.day);
+    return at.isBefore(adult);
+  }
 
   bool get hasDate => birthDate != null;
   bool get hasTime => birthHour != null && birthMinute != null && timeAccuracy != TimeAccuracy.unknown;
@@ -143,6 +163,8 @@ class Profile {
     bool? isSelf,
     String? notes,
     List<LifeEvent>? lifeEvents,
+    RelationshipStatus? Function()? relationship,
+    WorkStatus? Function()? work,
   }) => Profile(
     id: id,
     name: name ?? this.name,
@@ -160,6 +182,8 @@ class Profile {
     isSelf: isSelf ?? this.isSelf,
     notes: notes ?? this.notes,
     lifeEvents: lifeEvents ?? this.lifeEvents,
+    relationship: relationship != null ? relationship() : this.relationship,
+    work: work != null ? work() : this.work,
   );
 
   Map<String, dynamic> toJson() => {
@@ -181,6 +205,8 @@ class Profile {
     if (isSelf) 'self': true,
     if (notes.isNotEmpty) 'notes': notes,
     if (lifeEvents.isNotEmpty) 'events': lifeEvents.map((e) => e.toJson()).toList(),
+    if (relationship != null) 'rs': relationship!.name,
+    if (work != null) 'ws': work!.name,
   };
 
   factory Profile.fromJson(Map json) {
@@ -205,6 +231,8 @@ class Profile {
       isSelf: (json['self'] as bool?) ?? false,
       notes: (json['notes'] as String?) ?? '',
       lifeEvents: ((json['events'] as List?) ?? const []).map((e) => LifeEvent.fromJson(e as Map)).toList(),
+      relationship: RelationshipStatus.values.where((r) => r.name == json['rs']).firstOrNull,
+      work: WorkStatus.values.where((w) => w.name == json['ws']).firstOrNull,
     );
   }
 }

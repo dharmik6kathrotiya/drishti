@@ -29,8 +29,8 @@ void main() {
         }
         if (lang != 'en') {
           // A real translation, not a copy of the English text.
-          expect(t.what, isNot(toolGuidesEn[id]!.what), reason: '$lang/$id/what is untranslated');
-          expect(t.science, isNot(toolGuidesEn[id]!.science), reason: '$lang/$id/science is untranslated');
+          expect(t.what, isNot(ToolGuides.byLanguage['en']![id]!.what), reason: '$lang/$id/what is untranslated');
+          expect(t.science, isNot(ToolGuides.byLanguage['en']![id]!.science), reason: '$lang/$id/science is untranslated');
         }
         final guide = ToolGuides.of(id, lang)!;
         expect(guide.references, isNotEmpty, reason: '$lang/$id references');

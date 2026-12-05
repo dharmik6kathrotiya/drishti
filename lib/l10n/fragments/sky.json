@@ -1,0 +1,167 @@
+{
+  "skyNowTitle": "Sky now",
+  "skyNowSubtitle": "Moon phase, void-of-course Moon and retrogrades",
+  "skyTodayTitle": "Sky today",
+  "skyPhaseNew": "New Moon",
+  "skyPhaseWaxingCrescent": "Waxing crescent",
+  "skyPhaseFirstQuarter": "First quarter",
+  "skyPhaseWaxingGibbous": "Waxing gibbous",
+  "skyPhaseFull": "Full Moon",
+  "skyPhaseWaningGibbous": "Waning gibbous",
+  "skyPhaseLastQuarter": "Last quarter",
+  "skyPhaseWaningCrescent": "Waning crescent",
+  "skyMoonPhase": "Moon phase",
+  "skyLit": "{percent}% lit",
+  "@skyLit": {
+    "description": "Lit fraction of the Moon's disc.",
+    "placeholders": {
+      "percent": {
+        "type": "String"
+      }
+    }
+  },
+  "skyNextPhases": "Next phases",
+  "skyMoonInSign": "Moon in {sign}",
+  "@skyMoonInSign": {
+    "description": "The sign the Moon is in now.",
+    "placeholders": {
+      "sign": {
+        "type": "String"
+      }
+    }
+  },
+  "skyMoonEnters": "Enters {sign}: {time}",
+  "@skyMoonEnters": {
+    "description": "When the Moon enters the next sign.",
+    "placeholders": {
+      "sign": {
+        "type": "String"
+      },
+      "time": {
+        "type": "String"
+      }
+    }
+  },
+  "skyZodiacSidereal": "Sidereal signs (Vedic)",
+  "skyZodiacTropical": "Tropical signs (Western)",
+  "skyVoidTitle": "Void-of-course Moon (Western)",
+  "skyVoidNow": "Void now, until {time}",
+  "@skyVoidNow": {
+    "description": "The Moon is void of course now, until a time.",
+    "placeholders": {
+      "time": {
+        "type": "String"
+      }
+    }
+  },
+  "skyVoidNext": "Next void: {start} – {end}",
+  "@skyVoidNext": {
+    "description": "The next void-of-course period, start and end time.",
+    "placeholders": {
+      "start": {
+        "type": "String"
+      },
+      "end": {
+        "type": "String"
+      }
+    }
+  },
+  "skyVoidLastAspect": "Last aspect: {aspect}, Moon and {planet}",
+  "@skyVoidLastAspect": {
+    "description": "The aspect (e.g. 'trine (120°)') and planet that open the void.",
+    "placeholders": {
+      "aspect": {
+        "type": "String"
+      },
+      "planet": {
+        "type": "String"
+      }
+    }
+  },
+  "skyVoidWholeSign": "The Moon makes no major aspect in this sign, so it is void for the whole sign.",
+  "skyVoidExplain": "A Western idea: the time from the Moon's last major aspect (conjunction, sextile, square, trine or opposition) to the Sun, Mercury, Venus, Mars, Jupiter or Saturn until it changes sign. Many Western astrologers avoid starting new things then. Vedic astrology does not use it.",
+  "skyAspectConjunction": "conjunction (0°)",
+  "skyAspectSextile": "sextile (60°)",
+  "skyAspectSquare": "square (90°)",
+  "skyAspectTrine": "trine (120°)",
+  "skyAspectOpposition": "opposition (180°)",
+  "skyRetroTitle": "Retrograde now",
+  "skyRetroNone": "No planet is retrograde right now.",
+  "skyRetroSince": "Stationed retrograde: {date}",
+  "@skyRetroSince": {
+    "description": "Date the planet turned retrograde.",
+    "placeholders": {
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "skyRetroUntil": "Stations direct: {date}",
+  "@skyRetroUntil": {
+    "description": "Date the planet turns direct.",
+    "placeholders": {
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "skyUpcomingTitle": "Next 30 days",
+  "skyUpcomingNone": "No stations or sign changes in the next 30 days.",
+  "skyEventIngress": "{planet} enters {sign}",
+  "@skyEventIngress": {
+    "description": "A planet entering a sign.",
+    "placeholders": {
+      "planet": {
+        "type": "String"
+      },
+      "sign": {
+        "type": "String"
+      }
+    }
+  },
+  "skyEventRetro": "{planet} stations retrograde ({sign})",
+  "@skyEventRetro": {
+    "description": "A planet stationing retrograde, with its sign.",
+    "placeholders": {
+      "planet": {
+        "type": "String"
+      },
+      "sign": {
+        "type": "String"
+      }
+    }
+  },
+  "skyEventDirect": "{planet} stations direct ({sign})",
+  "@skyEventDirect": {
+    "description": "A planet stationing direct, with its sign.",
+    "placeholders": {
+      "planet": {
+        "type": "String"
+      },
+      "sign": {
+        "type": "String"
+      }
+    }
+  },
+  "skyTimesFor": "Times for {place}",
+  "@skyTimesFor": {
+    "description": "Times are shown for this Panchang place.",
+    "placeholders": {
+      "place": {
+        "type": "String"
+      }
+    }
+  },
+  "skyRetroList": "Retrograde: {planets}",
+  "@skyRetroList": {
+    "description": "Comma-separated list of retrograde planets.",
+    "placeholders": {
+      "planets": {
+        "type": "String"
+      }
+    }
+  },
+  "skyNoRetroShort": "No planet retrograde",
+  "skyNote": "Phase times are the same moment everywhere on Earth; signs follow the system you chose in Settings.",
+  "skyRetroExplain": "A planet looks retrograde when Earth overtakes it (or it overtakes Earth), so it seems to move backwards against the stars. A station is the day it seems to stand still."
+}

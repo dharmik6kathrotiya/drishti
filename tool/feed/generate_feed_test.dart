@@ -3,7 +3,9 @@
 // Runs as a Flutter test so it can use the same astronomy engine as the app:
 //   flutter test tool/feed/generate_feed_test.dart --dart-define=FEED_DATE=2026-10-27
 // Output: feed/latest.json and feed/<date>.json (publish with GitHub Pages).
-// Editorial announcements come from tool/feed/announcements.json.
+// Editorial announcements come from tool/feed/announcements.json, and optional
+// extra lessons for the Learn tool from tool/feed/lessons.json
+// ([{"id", "lang", "title", "body"}]; the app ships its own lessons offline).
 import 'dart:convert';
 import 'dart:io';
 
@@ -47,18 +49,18 @@ void main() {
     final dateKey = date.toIso8601String().substring(0, 10);
 
     Map<String, dynamic> horoscopes(AstroSystem system) => {
-          for (final s in Sign.values)
-            s.name: () {
-              final h = generate(
-                subject: HoroscopeSubject.forSign(s),
-                period: HoroscopePeriod.daily,
-                date: date,
-                settings: CalcSettings(system: system),
-                utcOffset: const Duration(hours: 5, minutes: 30),
-              );
-              return {'score': h.overallScore, 'summary': h.summary};
-            }(),
-        };
+      for (final s in Sign.values)
+        s.name: () {
+          final h = generate(
+            subject: HoroscopeSubject.forSign(s),
+            period: HoroscopePeriod.daily,
+            date: date,
+            settings: CalcSettings(system: system),
+            utcOffset: const Duration(hours: 5, minutes: 30),
+          );
+          return {'score': h.overallScore, 'summary': h.summary};
+        }(),
+    };
 
     final panchang = <String, dynamic>{};
     for (final (name, lat, lon, tzId) in cities) {
@@ -94,11 +96,20 @@ void main() {
         ? jsonDecode(announcementsFile.readAsStringSync())
         : <dynamic>[];
 
+    final lessonsFile = File('tool/feed/lessons.json');
+    final lessons = lessonsFile.existsSync() ? jsonDecode(lessonsFile.readAsStringSync()) as List : <dynamic>[];
+    for (final l in lessons) {
+      for (final field in ['id', 'lang', 'title', 'body']) {
+        expect((l as Map)[field], isA<String>(), reason: 'lessons.json: every lesson needs "$field"');
+      }
+    }
+
     final feed = {
       'version': feedVersion,
       'date': dateKey,
       'generatedAt': now.toIso8601String(),
       'announcements': announcements,
+      'lessons': lessons,
       'horoscopes': {'vedic': horoscopes(AstroSystem.vedic), 'western': horoscopes(AstroSystem.western)},
       'panchang': panchang,
       'skyEvents': [

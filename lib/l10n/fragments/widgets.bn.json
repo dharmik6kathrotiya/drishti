@@ -1,0 +1,9 @@
+{
+  "widgetTimingsTitle": "চৌঘড়িয়া · {place}",
+  "widgetTimingsGood": "শুভ",
+  "widgetTimingsAvoid": "এড়িয়ে চলুন",
+  "widgetTimingsUntil": "{time} পর্যন্ত",
+  "widgetTimingsNextIn": "পরের {name} শুরু হতে",
+  "widgetRahuStartsIn": "রাহুকাল শুরু হতে",
+  "widgetRahuEndsIn": "রাহুকাল শেষ হতে"
+}
