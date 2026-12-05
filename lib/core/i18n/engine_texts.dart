@@ -539,8 +539,8 @@ const engineTextsEn = <String, String>{
       'minimum of 18, with no counted Nadi or Bhakoot dosha. By the Guna Milan rules this match is approved.'
       '{manglik? Only one of you has Manglik dosha, which many families weigh separately (see below).|}',
   'advice.v.dosha':
-      'The total of {total} of 36 is at or above the traditional minimum of 18, but {doshas|and} is counted: no '
-      'classical exception applies. Many astrologers treat this as serious and would not approve the match on '
+      'The total of {total} of 36 is at or above the traditional minimum of 18, but no classical exception '
+      'cancels {doshas|and}. Many astrologers treat this as serious and would not approve the match on '
       'the points alone without studying both full charts.'
       '{manglik? Only one of you has Manglik dosha, which many families weigh separately (see below).|}',
   'advice.v.weak':
