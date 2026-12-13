@@ -8,7 +8,7 @@ on:
   workflow_dispatch:
   push:
     branches: [main]
-    paths: ['docs/privacy-policy.md', 'tool/feed/**', '.github/workflows/pages.yml']
+    paths: ['docs/privacy-policy.md', 'docs/support.md', 'tool/feed/**', '.github/workflows/pages.yml']
 
 permissions:
   contents: read
@@ -37,7 +37,8 @@ jobs:
           mkdir -p site/feed
           cp feed/*.json site/feed/
           cp docs/privacy-policy.md site/privacy-policy.md
-          printf '# Drishti\n\nA free, open-source astrology app.\n\n- [Privacy policy](privacy-policy.html)\n- [Source code](https://github.com/dharmik6kathrotiya/drishti)\n' > site/index.md
+          cp docs/support.md site/support.md
+          printf '# Drishti\n\nA free, open-source astrology app.\n\n- [Support](support.html)\n- [Privacy policy](privacy-policy.html)\n- [Source code](https://github.com/dharmik6kathrotiya/drishti)\n' > site/index.md
       - uses: actions/jekyll-build-pages@v1
         with:
           source: site

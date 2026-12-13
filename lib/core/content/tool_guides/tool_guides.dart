@@ -1,3 +1,5 @@
+import 'package:flutter/foundation.dart';
+
 import 'feature_guides.dart';
 import 'tool_guides_bn.dart';
 import 'tool_guides_hi.dart';
@@ -21,6 +23,7 @@ class ToolGuideText {
     required this.why,
     required this.how,
     required this.science,
+    this.howIos,
   });
 
   /// Name of the tool, shown as the sheet title.
@@ -39,6 +42,9 @@ class ToolGuideText {
   /// Honest note: what is exact and verifiable, and what science has (not)
   /// shown.
   final String science;
+
+  /// [how] for iPhone, where it differs (features that run only on Android).
+  final String? howIos;
 }
 
 /// A complete guide in one language.
@@ -52,7 +58,7 @@ class ToolGuide {
   String get title => text.title;
   String get what => text.what;
   String get why => text.why;
-  String get how => text.how;
+  String get how => defaultTargetPlatform == TargetPlatform.iOS ? (text.howIos ?? text.how) : text.how;
   String get science => text.science;
 }
 
@@ -719,6 +725,8 @@ const toolGuidesEn = <String, ToolGuideText>{
         "answer multiple-choice questions (your lines pre-fill four of them). Each answer maps to a short "
         "traditional meaning, and the answers are combined into a reading. By tradition, the dominant hand shows your present life and the other hand "
         "inborn tendencies.",
+    howIos:
+        "Add a photo of your palm and mark the heart, head, life and fate lines on it yourself, all on your phone, or skip the photo and simply look at your hand. Then you answer multiple-choice questions (your marked lines pre-fill four of them). Each answer maps to a short traditional meaning, and the answers are combined into a reading. By tradition, the dominant hand shows your present life and the other hand inborn tendencies.",
     science:
         "Palm lines are flexion creases that form before birth and change during life. A few features have medical "
         "relevance (a single crease across the palm is more common in some genetic conditions), but no study shows "

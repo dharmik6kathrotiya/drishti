@@ -709,6 +709,14 @@ packages:
       url: "https://pub.dev"
     source: hosted
     version: "0.11.1"
+  llamadart_llama_cpp_flutter:
+    dependency: "direct main"
+    description:
+      name: llamadart_llama_cpp_flutter
+      sha256: bc3632c67b7db700c1829e4def40bb927324200f24cb0ccb1a67110eac9fc91a
+      url: "https://pub.dev"
+    source: hosted
+    version: "0.0.21"
   logging:
     dependency: transitive
     description:

@@ -123,7 +123,15 @@ class AdsService {
   /// which shows no ads at all.
   static const _screenshotMode = bool.fromEnvironment('SCREENSHOT_MODE');
 
-  bool get supported => !_screenshotMode && !kIsWeb && (Platform.isAndroid || Platform.isIOS);
+  bool get supported =>
+      !_screenshotMode && !kIsWeb && (Platform.isAndroid || (Platform.isIOS && !_iosTestUnitsInRelease));
+
+  /// Safety net: a release build for the App Store must never request
+  /// Google's test ads. If any iOS unit is still a test id, iOS shows no ads.
+  static bool get _iosTestUnitsInRelease =>
+      kReleaseMode &&
+      [_bannerIos, _nativeIos, _interstitialIos, _appOpenIos, _rewardedIos]
+          .any((id) => id.startsWith('ca-app-pub-3940256099942544'));
   bool get enabled => supported && _initialised && _canRequest;
 
   /// Ads may be requested: consent was given, or the law does not require it.

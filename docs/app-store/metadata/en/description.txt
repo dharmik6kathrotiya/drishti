@@ -1,0 +1,52 @@
+Drishti is a free, honest astrology app. Every calculation runs on your iPhone, and every reading shows why it says what it says: the rule, the tradition and the source.
+
+FREE FOR EVERYONE
+No subscriptions and no paid features. Ads are the only income.
+
+ACCURATE CALCULATIONS
+• Planetary positions from Swiss Ephemeris
+• Historical time zones and an offline database of over 170,000 places
+• Every option (ayanamsa, house system, chart style) can be changed, with a short "What's this?" explanation
+
+VEDIC ASTROLOGY
+• Kundli in North, South and East Indian styles
+• 16 divisional charts (D1 to D60)
+• Vimshottari and Yogini dashas, by year, month and day
+• Yogas checked against the classical conditions
+• Mangal dosha, Kaal Sarp and Sade Sati
+• KP system, Shadbala, Ashtakavarga, Jaimini and Lal Kitab
+• Varshphal (yearly chart) and PDF Kundli reports
+
+KUNDLI MATCHING
+• Ashtakoot Guna Milan (36 points) with the classical exceptions, and the South Indian 10 Porutham
+• Advice in plain words: what is strong, what needs care and what you can do
+
+WESTERN ASTROLOGY
+• Natal wheel, aspects, synastry and composite charts
+• Progressions and solar and lunar returns
+
+DAILY GUIDANCE
+• Personal daily, weekly, monthly and yearly horoscope from real transits
+• Panchang, Choghadiya, Hora and Rahu Kaal for your city
+• Hindu calendar with festivals, Ekadashi and vrats, and a Muhurat finder
+
+MORE TOOLS
+• Numerology with the reasons explained
+• Tarot
+• Palm reading guide, step by step
+• Learn astrology: short lessons and a glossary
+• Journal, mood tracking, breathing and meditation
+
+A SMALL AI GUIDE ON YOUR PHONE
+Ask questions about your chart. The answers come only from your chart's calculated facts, and no question leaves your phone.
+
+PRIVATE BY DESIGN
+No accounts and no servers. Your profiles, charts and journal stay on your iPhone. Share a profile phone to phone with a QR code.
+
+8 LANGUAGES
+English, Hindi, Marathi, Bengali, Tamil, Telugu, Kannada and Malayalam.
+
+HONEST
+Drishti never uses fear to sell anything. It notes where traditions differ, and it says plainly that astrology is a tradition, not a proven science. Readings never replace medical, legal or financial advice.
+
+Open source (AGPL-3.0): github.com/dharmik6kathrotiya/drishti

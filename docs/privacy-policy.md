@@ -1,6 +1,6 @@
 # Drishti Privacy Policy
 
-_Last updated: 5 December 2026_
+_Last updated: 13 December 2026_
 
 Drishti is a free, open-source astrology app. It is designed so that **your personal data stays on your phone**.
 
@@ -34,11 +34,11 @@ These reports **never contain** names, birth details, charts, readings, AI quest
 
 Drishti works offline. It connects to the internet only for:
 
-1. **Ads** (Google AdMob). Ads are the app's only income. AdMob may collect device identifiers and usage data as described in [Google's privacy policy](https://policies.google.com/privacy). Where required by law we ask for your consent first (Google User Messaging Platform). Users aged 13–17 receive only non-personalised ads with a "G" content rating.
+1. **Ads** (Google AdMob). Ads are the app's only income. AdMob may collect device identifiers and usage data as described in [Google's privacy policy](https://policies.google.com/privacy). Where required by law we ask for your consent first (Google User Messaging Platform). Users aged 13–17 receive only non-personalised ads with a "G" content rating. On iPhone, ads are personalised only if you allow it in Apple's "Allow tracking" prompt; you can change this at any time in the iPhone Settings app under Privacy & Security → Tracking.
 2. **The optional daily feed:** a public, static file of general content (announcements, general sign horoscopes). The request contains no personal data.
 3. **The optional AI model download,** only when you start it. You can restrict it to Wi-Fi.
 4. **Crash reports and usage statistics** (see above), which you can turn off.
-5. **Google Play,** to offer updates and the rating sheet inside the app.
+5. **Google Play or the App Store,** to show the rating sheet inside the app, and on Android to offer updates.
 
 ## Permissions
 

@@ -67,6 +67,7 @@ dependencies:
   in_app_review: ^2.0.12
   in_app_update: ^5.0.0
   pdf: 3.13.1
+  llamadart_llama_cpp_flutter: 0.0.21
 
 dev_dependencies:
   flutter_test:

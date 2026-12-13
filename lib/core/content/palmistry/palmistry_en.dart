@@ -11,6 +11,8 @@ const palmistryEn = PalmistryTexts(
       'On Android, Drishti can find your hand in a photo and suggest the main lines, using image '
       'processing on your phone. It is not always right: you check every suggestion and can redraw '
       'any line. The photo stays on your phone and is never uploaded.',
+  manualNote:
+      'Add a photo of your palm and trace the main lines yourself, step by step. The photo stays on your phone and is never uploaded.',
   whichHand:
       'Traditionally, the dominant hand (the one you write with) shows how you live now, and the '
       'other hand shows inborn tendencies.',

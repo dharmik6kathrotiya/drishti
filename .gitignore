@@ -59,3 +59,7 @@ app.*.map.json
 /tool/ai/data-v[1-6]/
 /tool/ai/data-topup*/
 __pycache__/
+
+# Screenshot work files (raw phone captures and rendered caption pages)
+/tool/screenshots/raw/
+/tool/screenshots/html/

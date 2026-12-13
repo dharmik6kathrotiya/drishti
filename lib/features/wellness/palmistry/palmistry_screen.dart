@@ -94,7 +94,7 @@ class _PalmistryScreenState extends State<PalmistryScreen> {
             child: Column(
               crossAxisAlignment: CrossAxisAlignment.start,
               children: [
-                Text(texts.noScanNote, style: theme.textTheme.bodyMedium?.copyWith(fontWeight: FontWeight.w600)),
+                Text(Platform.isAndroid ? texts.noScanNote : texts.manualNote, style: theme.textTheme.bodyMedium?.copyWith(fontWeight: FontWeight.w600)),
                 const SizedBox(height: 8),
                 Text(texts.whichHand),
               ],

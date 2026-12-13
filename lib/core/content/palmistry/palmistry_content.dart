@@ -54,6 +54,7 @@ class PalmistryTexts {
   const PalmistryTexts({
     required this.intro,
     required this.noScanNote,
+    required this.manualNote,
     required this.whichHand,
     required this.questions,
     required this.closing,
@@ -61,6 +62,9 @@ class PalmistryTexts {
 
   final String intro;
   final String noScanNote;
+
+  /// Shown instead of [noScanNote] where hand detection is not available (iOS).
+  final String manualNote;
   final String whichHand;
   final List<PalmQuestion> questions;
   final String closing;
