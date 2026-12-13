@@ -145,9 +145,10 @@ const _muhurtaChintamani = "Muhurta Chintamani, Rama Daivajna (1600)";
 const _suryaSiddhanta = "Surya Siddhanta, translated by Ebenezer Burgess, 1860 (reprinted by Motilal Banarsidass)";
 const _jaiminiSutras = "Jaimini Upadesa Sutras (attributed to Maharshi Jaimini)";
 const _kpReaders = "K.S. Krishnamurti, KP Reader I–VI (Krishnamurti Publications)";
-const _swissEph =
-    "Dieter Koch and Alois Treindl, Swiss Ephemeris documentation, Astrodienst AG, Zurich "
-    "(based on NASA JPL DE431)";
+const _vsop87 =
+    "P. Bretagnon and G. Francou, Planetary theories in rectangular and spherical variables: VSOP87 solutions, "
+    "Astronomy & Astrophysics 202, 309–315 (1988)";
+const _astronomyEngine = "Don Cross, Astronomy Engine (open source, MIT licence), github.com/cosinekitty/astronomy";
 const _iae =
     "Indian Astronomical Ephemeris and Rashtriya Panchang, Positional Astronomy Centre, India Meteorological "
     "Department, Kolkata (published annually)";
@@ -170,19 +171,20 @@ const _forer =
 const _hand1976 = "Robert Hand, Planets in Transit, Whitford Press, 1976";
 
 const toolGuideReferences = <String, List<String>>{
-  'chart': [_bphs, _brihatJataka, _swissEph, _calendarReform, _carlson, _narlikar],
+  'chart': [_bphs, _brihatJataka, _vsop87, _astronomyEngine, _calendarReform, _carlson, _narlikar],
   'divisional': [_bphs, _saravali, _jatakaParijata, _narlikar],
   'planets': [
     _bphs,
     _suryaSiddhanta,
-    _swissEph,
+    _vsop87,
+    _astronomyEngine,
     "The Astronomical Almanac, U.S. Naval Observatory and HM Nautical Almanac Office (published annually)",
   ],
   'dasha': [_bphs, _ramanManual, _narlikar],
   'yogas': [_bphs, _phaladeepika, _saravali, _raman300, _narlikar],
   'doshas': [_bphs, _phaladeepika, _muhurtaChintamani, _narlikar],
-  'sade_sati': [_phaladeepika, _bphs, _swissEph, _narlikar],
-  'kp': [_kpReaders, _swissEph, _narlikar],
+  'sade_sati': [_phaladeepika, _bphs, _vsop87, _astronomyEngine, _narlikar],
+  'kp': [_kpReaders, _vsop87, _astronomyEngine, _narlikar],
   'shadbala': [_bphs, "B.V. Raman, Graha and Bhava Balas, 1959", _suryaSiddhanta],
   'ashtakavarga': [_bphs, "B.V. Raman, Ashtakavarga System of Prediction, 1962", _narlikar],
   'jaimini': [
@@ -192,7 +194,7 @@ const toolGuideReferences = <String, List<String>>{
     _narlikar,
   ],
   'lal_kitab': ["Lal Kitab, Pt. Roop Chand Joshi (editions of 1939–1952)", _carlson, _narlikar],
-  'forecast': ["Alan Leo, The Progressed Horoscope, 1905", _hand1976, _swissEph, _deanKelly],
+  'forecast': ["Alan Leo, The Progressed Horoscope, 1905", _hand1976, _vsop87, _astronomyEngine, _deanKelly],
   'horoscope': [_phaladeepika, _bphs, _hand1976, _forer, _carlson],
   'panchang': [_suryaSiddhanta, _iae, _calendarReform, _muhurtaChintamani, _reingold],
   'festivals': [
@@ -245,7 +247,8 @@ const toolGuideReferences = <String, List<String>>{
         "8(3), 162–166 (1997)",
     "J. Rotton and I.W. Kelly, \"Much ado about the full moon: a meta-analysis of lunar-lunacy research\", "
         "Psychological Bulletin 97(2), 286–306 (1985)",
-    _swissEph,
+    _vsop87,
+    _astronomyEngine,
   ],
   'remedies': [_bphs, _phaladeepika, "Lal Kitab, Pt. Roop Chand Joshi (editions of 1939–1952)", _carlson],
   'rectification': [_bphs, _phaladeepika, _kpReaders, _narlikar],
@@ -285,7 +288,7 @@ const toolGuidesEn = <String, ToolGuideText>{
         "read from it. People use it to see the classical picture of their temperament and life themes.",
     how:
         "The local birth time is converted to Universal Time with the IANA time-zone rules for that date, then to "
-        "a Julian day. Swiss Ephemeris gives each body's geocentric ecliptic longitude. For Vedic charts, sidereal "
+        "a Julian day. Drishti's built-in astronomy engine gives each body's geocentric ecliptic longitude. For Vedic charts, sidereal "
         "longitude = tropical longitude − ayanamsa (Lahiri by default; eight others can be chosen). "
         "Sign = floor(longitude ÷ 30°).\n\n"
         "The Ascendant is the ecliptic degree rising on the eastern horizon at the birth latitude and longitude. "
@@ -325,7 +328,7 @@ const toolGuidesEn = <String, ToolGuideText>{
         "It is the raw data behind the chart: useful for checking against a printed almanac or another program, "
         "and for reading planetary dignities.",
     how:
-        "Longitudes come from Swiss Ephemeris (sidereal in Vedic mode). Degree in sign = longitude mod 30°. "
+        "Longitudes come from Drishti's built-in astronomy engine (sidereal in Vedic mode). Degree in sign = longitude mod 30°. "
         "Nakshatra = floor(longitude ÷ 13°20′), the zodiac split into 27 equal parts; each pada is a quarter, "
         "3°20′. Speed is the change in longitude per day. A negative speed means retrograde: an apparent backward "
         "motion seen from Earth when Earth overtakes an outer planet or an inner planet overtakes Earth. Dignities "
@@ -402,7 +405,7 @@ const toolGuidesEn = <String, ToolGuideText>{
         "It is one of the most asked-about topics in Indian astrology. Tradition links it with effort, "
         "responsibility and maturing, not only with difficulty.",
     how:
-        "Saturn's sidereal position is computed with Swiss Ephemeris, and the app finds when it enters and leaves "
+        "Saturn's sidereal position is computed with Drishti's built-in astronomy engine, and the app finds when it enters and leaves "
         "the three signs around your Moon sign, merging short exits caused by retrograde motion. Saturn circles the "
         "zodiac in about 29.5 years, so it spends about 2.5 years in a sign and about 7.5 years in three. The "
         "phases are rising (12th), peak (1st) and setting (2nd). Sade Sati returns roughly every 29.5 years, "
@@ -511,7 +514,7 @@ const toolGuidesEn = <String, ToolGuideText>{
         "as you are years old (one tropical year = 365.2422 days). The progressed MC = natal MC + solar arc "
         "(progressed Sun − natal Sun), and the Ascendant is derived from it at the birth latitude.\n\n"
         "Solar return: the exact moment the Sun comes back to its natal tropical longitude each year, found by a "
-        "numerical search with Swiss Ephemeris and cast for the birthplace. Lunar return: the Moon back at its "
+        "numerical search with Drishti's built-in astronomy engine and cast for the birthplace. Lunar return: the Moon back at its "
         "natal longitude, about every 27.3 days.",
     science:
         "The timings are exact astronomy. The \"day for a year\" rule is symbolism with no physical basis, and "
@@ -570,7 +573,7 @@ const toolGuidesEn = <String, ToolGuideText>{
         "Panchaka is the Moon from sidereal 293°20′ (Dhanishta 3rd pada) to 360° (end of Revati); it is named by "
         "the weekday it starts on (Sunday Roga, Monday Raja, Tuesday Agni, Friday Chora, Saturday Mrityu). Ganda "
         "Moola is the Moon in Ashwini, Ashlesha, Magha, Jyeshtha, Mula or Revati. The Udaya Lagna table is the "
-        "sidereal ascendant (Swiss Ephemeris, your ayanamsa) at the Panchang place; each sign change is found to "
+        "sidereal ascendant (Drishti's built-in astronomy engine, your ayanamsa) at the Panchang place; each sign change is found to "
         "within a second.",
     science:
         "These are exact astronomical quantities that you can verify against the Rashtriya Panchang. Times may "
@@ -592,8 +595,8 @@ const toolGuidesEn = <String, ToolGuideText>{
         "prevail (the kala): sunrise (udaya tithi) by default, or a part of daytime such as madhyahna or "
         "aparahna, pradosha after sunset, nishita around midnight, or moonrise. The app computes the tithi "
         "boundaries and these local times, then picks the day using the common North Indian (Smarta) rules. A "
-        "sankranti is the moment the Sun enters a sidereal sign. Eclipses come from the Swiss Ephemeris eclipse "
-        "search. The Hindu calendar (month view) shows the same events on a month grid, with each day's tithi and "
+        "sankranti is the moment the Sun enters a sidereal sign. Eclipses come from the eclipse search in Drishti's "
+        "built-in astronomy engine. The Hindu calendar (month view) shows the same events on a month grid, with each day's tithi and "
         "nakshatra.",
     science:
         "The astronomy is exact. Differences between calendars come from regional and sectarian rules, which the "
@@ -725,8 +728,7 @@ const toolGuidesEn = <String, ToolGuideText>{
         "answer multiple-choice questions (your lines pre-fill four of them). Each answer maps to a short "
         "traditional meaning, and the answers are combined into a reading. By tradition, the dominant hand shows your present life and the other hand "
         "inborn tendencies.",
-    howIos:
-        "Add a photo of your palm and mark the heart, head, life and fate lines on it yourself, all on your phone, or skip the photo and simply look at your hand. Then you answer multiple-choice questions (your marked lines pre-fill four of them). Each answer maps to a short traditional meaning, and the answers are combined into a reading. By tradition, the dominant hand shows your present life and the other hand inborn tendencies.",
+    howIos: "Add a photo of your palm and mark the heart, head, life and fate lines on it yourself, all on your phone, or skip the photo and simply look at your hand. Then you answer multiple-choice questions (your marked lines pre-fill four of them). Each answer maps to a short traditional meaning, and the answers are combined into a reading. By tradition, the dominant hand shows your present life and the other hand inborn tendencies.",
     science:
         "Palm lines are flexion creases that form before birth and change during life. A few features have medical "
         "relevance (a single crease across the palm is more common in some genetic conditions), but no study shows "
@@ -759,7 +761,7 @@ const toolGuidesEn = <String, ToolGuideText>{
         "mood.",
     how:
         "Each entry stores mood and energy on a 1–5 scale, tags and a note, plus a snapshot of the sky computed "
-        "with Swiss Ephemeris. The chart plots mood over time with full and new moons marked. After enough entries, "
+        "with Drishti's built-in astronomy engine. The chart plots mood over time with full and new moons marked. After enough entries, "
         "insights show simple averages: mood in Shukla paksha (waxing Moon) versus Krishna paksha (waning Moon), by "
         "the Moon's element, and by weekday. Everything stays on your phone unless you export it.",
     science:

@@ -292,8 +292,8 @@ const learnEn = LearnTexts(
     ),
     'ephemeris': GlossaryText(
       "Ephemeris",
-      "A table or program that gives the positions of the Sun, Moon and planets for any moment. Drishti uses the "
-          "Swiss Ephemeris, based on NASA data.",
+      "A table or program that gives the positions of the Sun, Moon and planets for any moment. Drishti uses its "
+          "built-in astronomy engine, based on the VSOP87 planetary theory, which was fitted to NASA data.",
     ),
     'sun_sign': GlossaryText(
       "Sun sign",
@@ -308,8 +308,8 @@ const learnEn = LearnTexts(
           "background of the stars. Seen from Earth, they all keep close to one path across the sky, called the "
           "ecliptic, because the planets orbit the Sun in nearly the same flat plane.\n\n"
           "A birth chart is a map of where these bodies stood along that path at one moment, seen from one place on "
-          "Earth. Drishti calculates those positions on your phone with the Swiss Ephemeris, which is based on NASA's "
-          "planetary data and is accurate to a fraction of a second of arc. Nothing is looked up on the internet.",
+          "Earth. Drishti calculates those positions on your phone with its built-in astronomy engine, which agrees with NASA's "
+          "planetary data to within a few seconds of arc for the years 1900 to 2100. Nothing is looked up on the internet.",
       "Astronomy: the positions are real and can be checked with a telescope. Tradition: the meanings given to them "
           "come from astrology, not from physics.",
     ),

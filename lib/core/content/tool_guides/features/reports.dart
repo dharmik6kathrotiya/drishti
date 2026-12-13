@@ -16,8 +16,9 @@ const reportsGuides = FeatureGuides(
   },
   references: {
     'reports': [
-      "Dieter Koch and Alois Treindl, Swiss Ephemeris documentation, Astrodienst AG, Zurich "
-          "(based on NASA JPL DE431)",
+      "P. Bretagnon and G. Francou, Planetary theories in rectangular and spherical variables: VSOP87 solutions, "
+          "Astronomy & Astrophysics 202, 309–315 (1988)",
+      "Don Cross, Astronomy Engine (open source, MIT licence), github.com/cosinekitty/astronomy",
       "Brihat Parashara Hora Shastra (attributed to Maharshi Parashara), English translation by R. Santhanam, "
           "Ranjan Publications, 1984",
       "Muhurta Chintamani, Rama Daivajna (1600)",

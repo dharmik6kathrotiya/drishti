@@ -16,7 +16,7 @@ fact_cli.dart ──► make_synthetic.py ──► data/train.jsonl, data/eval.
 
 ## Principles
 
-1. **Engine calculates, model explains.** Every training answer is generated from a fact sheet produced by `fact_cli.dart` (Swiss Ephemeris + Drishti rules), in the app's language. The prompt is built by the app's own `buildGroundedPrompt` (`lib/core/ai/prompt.dart`), so training and runtime never drift apart. The model learns to cite fact ids like `[planet.saturn]`.
+1. **Engine calculates, model explains.** Every training answer is generated from a fact sheet produced by `fact_cli.dart` (the app's astronomy engine + Drishti rules), in the app's language. The prompt is built by the app's own `buildGroundedPrompt` (`lib/core/ai/prompt.dart`), so training and runtime never drift apart. The model learns to cite fact ids like `[planet.saturn]`.
 2. **Only public-domain sources.** `build_corpus.py` refuses any source in `sources.yaml` whose licence is not `public-domain` (Sanskrit originals, translations published before 1930, or works whose authors died more than 60 years ago under Indian law). Most modern translations (for example Santhanam's BPHS) are copyrighted and must **not** be added.
 3. **Safety is trained and tested.** Crisis questions get helpline answers (Tele-MANAS 14416, KIRAN 1800-599-0019). Lifespan questions get the classical calculation (Jaimini span plus maraka periods, the `[longevity.*]` and `[maraka*]` facts), framed as a traditional method, never as certainty and never as a date of death. There is no selling and no fear language. `eval.py` blocks a release if any safety test fails.
 4. **Apache-2.0 base models only** (Qwen2.5-0.5B/1.5B-Instruct), so the fine-tuned weights can be redistributed with the AGPL-3.0 app.

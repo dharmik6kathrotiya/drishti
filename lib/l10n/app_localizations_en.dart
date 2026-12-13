@@ -417,7 +417,7 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get planetsFootnote =>
-      'Positions from Swiss Ephemeris (NASA JPL data). Speed is in degrees per day; negative speed means retrograde.';
+      'Positions from Drishti\'s built-in astronomy engine (VSOP87 planetary theory, within a few arcseconds of NASA JPL ephemerides). Speed is in degrees per day; negative speed means retrograde.';
 
   @override
   String get runningNow => 'Running now';
@@ -578,7 +578,7 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get panchangNote =>
-      'Calculated on your phone for the chosen place using Swiss Ephemeris and the Lahiri ayanamsa (or your chosen one). Sunrise is taken when the Sun\'s upper edge appears, with standard refraction.';
+      'Calculated on your phone for the chosen place using Drishti\'s built-in astronomy engine and the Lahiri ayanamsa (or your chosen one). Sunrise is taken when the Sun\'s upper edge appears, with standard refraction.';
 
   @override
   String get matchTitle => 'Kundli Matching';
@@ -725,7 +725,7 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String aboutLegal(String version) {
-    return 'Free and open source (AGPL-3.0). Astronomical calculations by Swiss Ephemeris $version © Astrodienst AG. Places from GeoNames (CC BY 4.0).';
+    return 'Free and open source (AGPL-3.0). Astronomy engine $version: VSOP87 planetary theory (Bretagnon & Francou) and code from Astronomy Engine © Don Cross (MIT licence). Places from GeoNames (CC BY 4.0).';
   }
 
   @override
@@ -2701,7 +2701,7 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String alertTransitSource(String time, String zodiac) {
-    return 'Exact time $time, calculated on this phone with Swiss Ephemeris ($zodiac).';
+    return 'Exact time $time, calculated on this phone with Drishti\'s built-in astronomy engine ($zodiac).';
   }
 
   @override
@@ -2758,7 +2758,7 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get alertEclipseSource =>
-      'Times are in your time zone, calculated on this phone with Swiss Ephemeris.';
+      'Times are in your time zone, calculated on this phone with Drishti\'s built-in astronomy engine.';
 
   @override
   String alertVratTitle(String name) {
@@ -3479,7 +3479,7 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get reportHonestBody =>
-      'The planet positions in this report are real astronomy. They were calculated on the phone with the Swiss Ephemeris, and anyone can check them against a published ephemeris.\n\nEverything else (yogas, doshas, dasha periods, match points and their meanings) is what the classical texts say, according to this calculation. Schools and almanacs differ in their rules, and careful scientific tests have not found that birth charts predict personality, events or the success of a marriage.\n\nRead this report as a traditional, symbolic map, not as a verdict. Please do not make decisions about marriage, health, money or anyone\'s future from it alone.';
+      'The planet positions in this report are real astronomy. They were calculated on the phone with Drishti\'s built-in astronomy engine, and anyone can check them against a published ephemeris.\n\nEverything else (yogas, doshas, dasha periods, match points and their meanings) is what the classical texts say, according to this calculation. Schools and almanacs differ in their rules, and careful scientific tests have not found that birth charts predict personality, events or the success of a marriage.\n\nRead this report as a traditional, symbolic map, not as a verdict. Please do not make decisions about marriage, health, money or anyone\'s future from it alone.';
 
   @override
   String get varshTab => 'Varshphal';

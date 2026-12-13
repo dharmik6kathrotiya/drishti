@@ -134,7 +134,7 @@
   "debilitated": "Debilitated",
   "ownSign": "Own sign",
   "retrograde": "retrograde",
-  "planetsFootnote": "Positions from Swiss Ephemeris (NASA JPL data). Speed is in degrees per day; negative speed means retrograde.",
+  "planetsFootnote": "Positions from Drishti's built-in astronomy engine (VSOP87 planetary theory, within a few arcseconds of NASA JPL ephemerides). Speed is in degrees per day; negative speed means retrograde.",
   "runningNow": "Running now",
   "mahadasha": "Mahadasha",
   "antardasha": "Antardasha",
@@ -223,7 +223,7 @@
   "hora": "Hora",
   "changePlace": "Change place",
   "todaysPanchang": "Today's Panchang",
-  "panchangNote": "Calculated on your phone for the chosen place using Swiss Ephemeris and the Lahiri ayanamsa (or your chosen one). Sunrise is taken when the Sun's upper edge appears, with standard refraction.",
+  "panchangNote": "Calculated on your phone for the chosen place using Drishti's built-in astronomy engine and the Lahiri ayanamsa (or your chosen one). Sunrise is taken when the Sun's upper edge appears, with standard refraction.",
   "matchTitle": "Kundli Matching",
   "matchIntro": "Choose two profiles. Matching uses the Moon positions of both people.",
   "groom": "Groom",
@@ -274,7 +274,7 @@
   "deleteAllDataConfirm": "This permanently deletes all profiles and settings from this phone.",
   "about": "About Drishti",
   "aboutSubtitle": "Open-source licences and credits",
-  "aboutLegal": "Free and open source (AGPL-3.0). Astronomical calculations by Swiss Ephemeris {version} © Astrodienst AG. Places from GeoNames (CC BY 4.0).",
+  "aboutLegal": "Free and open source (AGPL-3.0). Astronomy engine {version}: VSOP87 planetary theory (Bretagnon & Francou) and code from Astronomy Engine © Don Cross (MIT licence). Places from GeoNames (CC BY 4.0).",
   "@aboutLegal": {
     "placeholders": {
       "version": {
@@ -1440,7 +1440,7 @@
     }
   },
   "alertZodiacTropical": "tropical zodiac",
-  "alertTransitSource": "Exact time {time}, calculated on this phone with Swiss Ephemeris ({zodiac}).",
+  "alertTransitSource": "Exact time {time}, calculated on this phone with Drishti's built-in astronomy engine ({zodiac}).",
   "@alertTransitSource": {
     "placeholders": {
       "time": {
@@ -1507,7 +1507,7 @@
     }
   },
   "alertPenumbralNote": "In a penumbral eclipse the Moon dims only slightly, which can be hard to notice.",
-  "alertEclipseSource": "Times are in your time zone, calculated on this phone with Swiss Ephemeris.",
+  "alertEclipseSource": "Times are in your time zone, calculated on this phone with Drishti's built-in astronomy engine.",
   "alertVratTitle": "Tomorrow: {name}",
   "@alertVratTitle": {
     "placeholders": {
@@ -2326,7 +2326,7 @@
   "reportAspectTrine": "Trine",
   "reportAspectOpposition": "Opposition",
   "reportHonestTitle": "What astrology can and cannot claim",
-  "reportHonestBody": "The planet positions in this report are real astronomy. They were calculated on the phone with the Swiss Ephemeris, and anyone can check them against a published ephemeris.\n\nEverything else (yogas, doshas, dasha periods, match points and their meanings) is what the classical texts say, according to this calculation. Schools and almanacs differ in their rules, and careful scientific tests have not found that birth charts predict personality, events or the success of a marriage.\n\nRead this report as a traditional, symbolic map, not as a verdict. Please do not make decisions about marriage, health, money or anyone's future from it alone.",
+  "reportHonestBody": "The planet positions in this report are real astronomy. They were calculated on the phone with Drishti's built-in astronomy engine, and anyone can check them against a published ephemeris.\n\nEverything else (yogas, doshas, dasha periods, match points and their meanings) is what the classical texts say, according to this calculation. Schools and almanacs differ in their rules, and careful scientific tests have not found that birth charts predict personality, events or the success of a marriage.\n\nRead this report as a traditional, symbolic map, not as a verdict. Please do not make decisions about marriage, health, money or anyone's future from it alone.",
   "varshTab": "Varshphal",
   "@varshTab": {
     "description": "Chart tab for the Tajik annual chart (Varshphal)"

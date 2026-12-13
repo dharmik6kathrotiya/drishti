@@ -13,7 +13,7 @@ import '../helpers/ephemeris_setup.dart';
 
 /// Independent sidereal Sun: Meeus, Astronomical Algorithms ch. 25 (low
 /// precision, about 0.01°), minus a linear Lahiri ayanamsa (23°51′11″ at
-/// J2000, 50.29″ a year). No Swiss Ephemeris involved.
+/// J2000, 50.29″ a year). The app's engine is not involved.
 double meeusSiderealSun(DateTime utc) {
   final jd = utc.millisecondsSinceEpoch / 86400000.0 + 2440587.5;
   final t = (jd - 2451545.0) / 36525;
@@ -59,7 +59,7 @@ void main() {
   test('sidereal solar return agrees with an independent calculation', () {
     final n = natal();
     final ret = Varshphal.returnTime(n, birth, 36);
-    // Swiss Ephemeris: the Sun is back at its natal sidereal longitude.
+    // The app's engine: the Sun is back at its natal sidereal longitude.
     final sun = Ephemeris.position(Ephemeris.julianDay(ret), Planet.sun, ayanamsa: Ayanamsa.lahiri);
     expect(angularDistance(sun.longitude, n.sun.longitude), lessThan(1 / 3600));
     // Meeus + linear Lahiri, natal Sun from the same formula.

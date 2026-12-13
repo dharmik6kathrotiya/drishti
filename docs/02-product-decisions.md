@@ -18,8 +18,8 @@ The most accurate, honest and complete astrology app. It is **100% free for user
 | Ads | Fairly frequent (raised 2026-10-28): banners at the end of lists, interstitials when leaving a finished screen (max one per 2 min, 12 a day), app-open ad on returning to the app (max once an hour, 4 a day). Opt-in rewarded ad before a match result, switching or opening another person's chart, and exports (then free for 5 min, changed 2026-12-01; never blocks if no ad loads). *No ads inside AI explanations or while a chart is being read.* Non-personalised ads only for users under 18 |
 | App | **Flutter** (Android and iOS) |
 | Languages | English, Hindi, Marathi, Tamil, Telugu, Bengali, Kannada, Malayalam |
-| Licence | **Open-source app (AGPL-3.0)**, which allows free use of Swiss Ephemeris |
-| Chart engine | **Swiss Ephemeris** (industry standard, based on NASA JPL data) running **on the device** |
+| Licence | **Open-source app (AGPL-3.0)** |
+| Chart engine | **Our own astronomy engine** (VSOP87 planetary theory plus MIT-licensed code from Astronomy Engine) running **on the device**; replaced Swiss Ephemeris in December 2026 so no third-party AGPL code is left |
 | AI | **Personal helper inside the app** that explains the user's own results. Not a separate chatbot product. **Our own fine-tuned tiny model (about 1–3B)** as an optional download, with **template explanations as the fallback** on phones that can't run it |
 | AI training data | Classical texts (Sanskrit originals and out-of-copyright translations) plus synthetic Q&A; fine-tuned on free GPU resources |
 | Daily horoscope | See "Daily updates at zero cost" below. Personal horoscopes come from the on-device engine; general daily content is our own free static feed |
@@ -50,7 +50,7 @@ The most accurate, honest and complete astrology app. It is **100% free for user
 **Our free alternative, which works like our own API:**
 1. **Personal daily, weekly, monthly and yearly horoscope:** calculated **on the phone** from the user's real chart and today's transits, then turned into text from our interpretation library or by the tiny AI. Works offline with no API calls at all.
 2. **General daily feed** (12 sign horoscopes, Vedic rashi and nakshatra horoscopes, festivals and vrats, panchang for major cities, "sky today" events such as retrogrades, eclipses and ingresses):
-   - A **GitHub Actions** job runs once a day (free for public repos). It uses Swiss Ephemeris and our text library to generate the content for every sign and language.
+   - A **GitHub Actions** job runs once a day (free for public repos). It uses the app's astronomy engine and our text library to generate the content for every sign and language.
    - The results are published as static JSON on **GitHub Pages** or the free **jsDelivr CDN**.
    - The app downloads the small daily file once and caches it for offline use.
 3. **Panchang for the user's own location** is always calculated on the device, so it is exact for any village.
@@ -140,7 +140,7 @@ The app always tells the user which results become available, or more accurate, 
 1. **AI on the phone.** Small models (1–3B parameters) give weaker answers, especially in regional languages, and need an approximately 1–2 GB optional download. They are slow on low-end phones. *Mitigation*: the AI only explains engine facts using structured prompts, with high-quality **template explanations as a fallback** on phones that can't run it.
 2. **Training data quality** (no paid astrologers). *Mitigation*: strict source attribution, conservative wording, and a test set checked against reference software and classical texts.
 3. **Copyright on texts.** Use the Sanskrit originals and out-of-copyright translations only. Most modern translations (for example Santhanam's BPHS) are copyrighted.
-4. **Chart engine licence.** Swiss Ephemeris is free only under AGPL, which means the whole app must be open-source. A commercial licence would cost money.
+4. **Chart engine licence.** Solved: Swiss Ephemeris (AGPL or a paid licence) was replaced by our own engine built only on MIT-licensed code and published scientific data.
 5. **One big launch** carries a high risk of a long build without user feedback. Use a closed beta before the public launch.
 6. **Translation quality** in eight languages without paid translators. Use community or volunteer reviewers and an in-app "suggest better translation" option.
 7. **Compliance.** DPDP Act (parental consent for under-18s if we process their data, which is why data stays on the device), ASCI (no guarantees), and Google Play and App Store policies on AI content, families and ads.

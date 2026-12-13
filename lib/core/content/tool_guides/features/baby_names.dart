@@ -226,7 +226,8 @@ const babyNamesGuides = FeatureGuides(
       "Rajbali Pandey, Hindu Samskaras: Socio-Religious Study of the Hindu Sacraments, Motilal Banarsidass, 1969",
       "B.V. Raman, Muhurtha (Electional Astrology)",
       "The Pre-Conception and Pre-Natal Diagnostic Techniques (Prohibition of Sex Selection) Act, 1994, Government of India",
-      "Dieter Koch and Alois Treindl, Swiss Ephemeris documentation, Astrodienst AG, Zurich (based on NASA JPL DE431)",
+      "P. Bretagnon and G. Francou, Planetary theories in rectangular and spherical variables: VSOP87 solutions, Astronomy & Astrophysics 202, 309–315 (1988)",
+      "Don Cross, Astronomy Engine (open source, MIT licence), github.com/cosinekitty/astronomy",
     ],
   },
 );

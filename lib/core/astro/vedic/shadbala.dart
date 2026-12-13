@@ -1,7 +1,5 @@
 import 'dart:math' as math;
 
-import 'package:sweph/sweph.dart';
-
 import '../chart.dart';
 import '../constants.dart';
 import '../ephemeris.dart';
@@ -89,10 +87,9 @@ class Shadbala {
     final lat = chart.latitude!, lon = chart.longitude!;
 
     // Sun's hour angle (0 = local apparent noon).
-    final eq = SwephFlag.SEFLG_SWIEPH | SwephFlag.SEFLG_EQUATORIAL;
-    final sunEq = Sweph.swe_calc_ut(jd, HeavenlyBody.SE_SUN, eq);
+    final sunRa = Ephemeris.equatorial(jd, Planet.sun).$1;
     final armc = Ephemeris.houses(jd, lat, lon, chart.settings.houseSystem).armc;
-    final hourAngle = norm360(armc - sunEq.longitude);
+    final hourAngle = norm360(armc - sunRa);
     final fromNoon = hourAngle > 180 ? 360 - hourAngle : hourAngle; // 0..180
 
     // Day/night and sunrise for Tribhaga, Vara and Hora.
@@ -100,12 +97,12 @@ class Shadbala {
     final setAfterRise = Ephemeris.riseSet(riseBefore, Planet.sun, lat, lon, rise: false) ?? riseBefore + 0.5;
     final nextRise = Ephemeris.riseSet(setAfterRise, Planet.sun, lat, lon, rise: true) ?? riseBefore + 1;
     final isDay = jd < setAfterRise;
-    final varaLord = _weekdayLord(Sweph.swe_day_of_week(riseBefore + _lmtOffset(lon)));
+    final varaLord = _weekdayLord(Ephemeris.dayOfWeek(riseBefore + _lmtOffset(lon)));
 
     final elong = angularDistance(chart.moon.longitude, chart.sun.longitude); // 0..180
     final moonWaxing = norm360(chart.moon.longitude - chart.sun.longitude) < 180;
 
-    final declination = {for (final p in planets) p: Sweph.swe_calc_ut(jd, _body(p), eq).latitude};
+    final declination = {for (final p in planets) p: Ephemeris.equatorial(jd, p).$2};
 
     final rows = <Planet, ShadbalaRow>{};
     for (final p in planets) {
@@ -212,16 +209,6 @@ class Shadbala {
     return ShadbalaResult(rows);
   }
 
-  static HeavenlyBody _body(Planet p) => switch (p) {
-    Planet.sun => HeavenlyBody.SE_SUN,
-    Planet.moon => HeavenlyBody.SE_MOON,
-    Planet.mars => HeavenlyBody.SE_MARS,
-    Planet.mercury => HeavenlyBody.SE_MERCURY,
-    Planet.jupiter => HeavenlyBody.SE_JUPITER,
-    Planet.venus => HeavenlyBody.SE_VENUS,
-    _ => HeavenlyBody.SE_SATURN,
-  };
-
   static double _lmtOffset(double lon) => lon / 360;
 
   static double _lastSunrise(double jd, double lat, double lon) {
@@ -231,7 +218,7 @@ class Shadbala {
     return rise;
   }
 
-  /// swe_day_of_week: 0 = Monday .. 6 = Sunday.
+  /// Ephemeris.dayOfWeek: 0 = Monday .. 6 = Sunday.
   static Planet _weekdayLord(int sweDow) =>
       const [Planet.moon, Planet.mars, Planet.mercury, Planet.jupiter, Planet.venus, Planet.saturn, Planet.sun][sweDow];
 
@@ -270,7 +257,7 @@ class Shadbala {
   static Planet _kaliCycleLord(double jd, int cycle) {
     final days = (jd - kaliEpochJd).floor();
     final start = kaliEpochJd + (days ~/ cycle) * cycle;
-    return _weekdayLord(Sweph.swe_day_of_week(start + 0.5));
+    return _weekdayLord(Ephemeris.dayOfWeek(start + 0.5));
   }
 
   /// Classical eight motions mapped from speed (BPHS ch. 27).

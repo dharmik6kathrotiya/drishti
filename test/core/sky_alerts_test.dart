@@ -270,7 +270,7 @@ void main() {
       expect((lunar.when.month, lunar.when.day, lunar.when.hour), (2, 20, 18));
       expect(lunar.body, contains('New Delhi'));
       expect(lunar.body, contains('02:4'));
-      expect(lunar.body, contains('Swiss Ephemeris'));
+      expect(lunar.body, contains('astronomy engine'));
       final annular = planAll().firstWhere((a) => a.type == NotificationType.eclipses);
       expect((annular.when.month, annular.when.day), (2, 5));
       expect(annular.body, contains('Not visible'));

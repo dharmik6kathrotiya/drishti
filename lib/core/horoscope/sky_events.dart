@@ -1,6 +1,5 @@
-import 'package:sweph/sweph.dart';
-
 import '../astro/constants.dart';
+import '../astro/engine/eclipse_engine.dart' as ecl;
 import '../astro/ephemeris.dart';
 import '../astro/settings.dart';
 import '../astro/vedic/dasha.dart';
@@ -187,26 +186,25 @@ class SkyEvents {
   }) {
     final out = <SkyEvent>[];
     final jd1 = Ephemeris.julianDay(to);
-    final geo = latitude != null && longitude != null ? GeoPosition(longitude, latitude) : null;
+    final geo = latitude != null && longitude != null ? (latitude, longitude) : null;
     Sign moonSign(double jd) => Sign.fromLongitude(Ephemeris.position(jd, Planet.moon, ayanamsa: ayanamsa).longitude);
 
     var t = Ephemeris.julianDay(from);
     while (true) {
-      final e = Sweph.swe_sol_eclipse_when_glob(t, SwephFlag.SEFLG_SWIEPH, EclipseFlag.SE_ECL_ALLTYPES_SOLAR, false);
-      final times = e.times;
-      final max = times?.first ?? jd1 + 1;
-      if (max > jd1 || times == null) break;
-      // Global first and last contact (tret[2], tret[3]).
-      final (begin, end) = (times[2], times[3]);
+      final e = ecl.nextSolarEclipse(t);
+      final max = e.maximum;
+      if (max > jd1) break;
+      // First and last contact of the Moon's penumbra with the Earth.
+      final (begin, end) = (e.begin, e.end);
       out.add(
         SkyEvent(
           type: SkyEventType.solarEclipse,
           time: Ephemeris.dateTimeFromJd(max),
           sign: moonSign(max),
-          eclipseKind: _kind(e.eclipseType?.value ?? 0),
-          start: begin > 0 ? Ephemeris.dateTimeFromJd(begin) : null,
-          end: end > 0 ? Ephemeris.dateTimeFromJd(end) : null,
-          visibility: geo == null || begin <= 0 || end <= 0 ? null : _seen(geo, begin, end, solar: true),
+          eclipseKind: _kind(e.kind),
+          start: Ephemeris.dateTimeFromJd(begin),
+          end: Ephemeris.dateTimeFromJd(end),
+          visibility: geo == null ? null : _seen(geo, begin, end, solar: true),
         ),
       );
       t = max + 20;
@@ -214,16 +212,15 @@ class SkyEvents {
 
     t = Ephemeris.julianDay(from);
     while (true) {
-      final e = Sweph.swe_lun_eclipse_when(t, SwephFlag.SEFLG_SWIEPH, EclipseFlag.SE_ECL_ALLTYPES_LUNAR, false);
-      final times = e.times;
-      final max = times?.first ?? jd1 + 1;
-      if (max > jd1 || times == null) break;
-      final kind = _kind(e.eclipseType?.value ?? 0);
-      // Penumbral contacts (tret[6], tret[7]) bound the whole event; what
-      // people notice is the umbral (partial) phase (tret[2], tret[3]).
-      final (penBegin, penEnd) = (times[6], times[7]);
-      final umbral = kind != 'penumbral' && times[2] > 0 && times[3] > 0;
-      final (seenFrom, seenTo) = umbral ? (times[2], times[3]) : (penBegin, penEnd);
+      final e = ecl.nextLunarEclipse(t);
+      final max = e.maximum;
+      if (max > jd1) break;
+      final kind = _kind(e.kind);
+      // Penumbral contacts bound the whole event; what people notice is the
+      // umbral (partial) phase.
+      final (penBegin, penEnd) = (e.penumbralBegin, e.penumbralEnd);
+      final umbral = kind != 'penumbral' && e.partialBegin > 0 && e.partialEnd > 0;
+      final (seenFrom, seenTo) = umbral ? (e.partialBegin, e.partialEnd) : (penBegin, penEnd);
       out.add(
         SkyEvent(
           type: SkyEventType.lunarEclipse,
@@ -246,17 +243,19 @@ class SkyEvents {
   /// Samples the eclipse every two minutes from [begin] to [end] (JD, UT)
   /// and keeps the moments when it is under way at [geo] with the body
   /// above the horizon (apparent altitude, so refraction is included).
-  static EclipseVisibility _seen(GeoPosition geo, double begin, double end, {required bool solar, bool umbral = true}) {
+  static EclipseVisibility _seen(
+    (double, double) geo,
+    double begin,
+    double end, {
+    required bool solar,
+    bool umbral = true,
+  }) {
     // Returns the magnitude at [jd] (0 when not seen) and the local kind flag.
     (double, int) at(double jd) {
-      final h = solar
-          ? Sweph.swe_sol_eclipse_how(jd, SwephFlag.SEFLG_SWIEPH, geo)
-          : Sweph.swe_lun_eclipse_how(jd, SwephFlag.SEFLG_SWIEPH, geo);
-      final a = h.attributes;
-      final type = h.eclipseType?.value ?? 0;
-      if (a == null || type & 0x7c == 0 || a[6] <= 0) return (0, 0);
-      final mag = solar ? a[0] : (umbral ? a[0] : a[1]);
-      return mag > 0 ? (mag, type) : (0, 0);
+      final h = solar ? ecl.solarEclipseAt(jd, geo.$1, geo.$2) : ecl.lunarEclipseAt(jd, geo.$1, geo.$2);
+      if (h.kind & 0x7c == 0 || h.altitude <= 0) return (0, 0);
+      final mag = solar || umbral ? h.magnitude : h.penumbralMagnitude;
+      return mag > 0 ? (mag, h.kind) : (0, 0);
     }
 
     bool seen(double jd) => at(jd).$1 > 0;

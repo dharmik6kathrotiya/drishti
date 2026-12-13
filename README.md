@@ -2,7 +2,7 @@
 
 **Free, honest, open-source astrology for Android and iOS.** Vedic (Jyotish) and Western astrology, calculated entirely on your phone.
 
-- **Accurate:** planetary positions from [Swiss Ephemeris](https://www.astro.com/swisseph/) (NASA JPL based), historical timezones from the IANA database, and an offline database of 170,000+ places.
+- **Accurate:** planetary positions from Drishti's own astronomy engine (VSOP87 planetary theory; within a few arcseconds of NASA JPL ephemerides for 1900–2100, checked by `test/core/engine_accuracy_test.dart`), historical timezones from the IANA database, and an offline database of 170,000+ places.
 - **Honest:** every reading shows *why* it says what it says (the rule, the tradition and the source), notes that traditions differ, and never uses fear or guarantees.
 - **Free for everyone:** no paid features and no subscriptions. Respectful ads are the only income.
 - **Private:** profiles, charts, journal and AI memory stay on the device. There are no accounts and no servers.
@@ -77,7 +77,7 @@ Adding UI text: put the strings in `lib/l10n/fragments/<feature>.json`, then run
 
 Drishti is licensed under the **GNU Affero General Public License v3.0** (see `LICENSE`).
 
-- **Swiss Ephemeris** © Astrodienst AG, used under the AGPL ([sweph](https://pub.dev/packages/sweph) Dart bindings).
+- **Astronomy engine** (`lib/core/astro/engine`): planet positions from the **VSOP87** theory (P. Bretagnon & G. Francou, *A&A* 202, 309, 1988; series from the IMCCE). The Moon, Pluto, precession, nutation and shadow geometry are ported from [Astronomy Engine](https://github.com/cosinekitty/astronomy) © Don Cross, MIT licence (see `lib/core/astro/engine/LICENSE-astronomy-engine.txt`). Houses, ayanamsas, rise/set and eclipse searches are Drishti's own code.
 - **Places:** [GeoNames](https://www.geonames.org/), CC BY 4.0.
 - **Time zones:** IANA tz database.
 - **Guna Milan score tables** follow the widely published North Indian tables (as in PyJHora / saravali.de).

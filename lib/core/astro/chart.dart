@@ -139,7 +139,7 @@ class ChartCalculator {
     if (system == HouseSystem.wholeSign) {
       return Sign.fromLongitude(h.ascendant).countTo(Sign.fromLongitude(lon));
     }
-    // Swiss Ephemeris returns Sripati cusps already shifted to the bhava
+    // The engine returns Sripati cusps already shifted to the bhava
     // boundaries (midpoints of Porphyry cusps), so all quadrant systems work
     // the same way here.
     for (var i = 0; i < 12; i++) {

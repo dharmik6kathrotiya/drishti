@@ -1,9 +1,8 @@
 import 'dart:math' as math;
 
-import 'package:sweph/sweph.dart';
-
 import '../chart.dart';
 import '../constants.dart';
+import '../ephemeris.dart';
 import '../settings.dart';
 
 /// Secondary progressions ("a day for a year").
@@ -35,11 +34,10 @@ class Progressions {
     final tropicalMc = settings.sidereal ? norm360(mc + natal.ayanamsaValue) : mc;
     final l = tropicalMc * math.pi / 180, e = eps * math.pi / 180;
     final armc = norm360(math.atan2(math.sin(l) * math.cos(e), math.cos(l)) * 180 / math.pi);
-    final hsys = _hsys(settings.houseSystem);
-    final h = Sweph.swe_houses_armc(armc, natal.latitude!, eps, hsys);
     final offset = settings.sidereal ? natal.ayanamsaValue : 0.0;
-    final cusps = [for (var i = 1; i <= 12; i++) norm360(h.cusps[i] - offset)];
-    final asc = norm360(h.ascmc[0] - offset);
+    final h = Ephemeris.housesFromArmc(armc, natal.latitude!, eps, settings.houseSystem, offset: offset);
+    final cusps = h.cusps;
+    final asc = h.ascendant;
 
     return Chart(
       jd: base.jd,
@@ -59,17 +57,6 @@ class Progressions {
     final t = (jd - 2451545.0) / 36525;
     return 23.439291 - 0.0130042 * t - 1.64e-7 * t * t + 5.04e-7 * t * t * t;
   }
-
-  static Hsys _hsys(HouseSystem h) => switch (h) {
-    HouseSystem.wholeSign => Hsys.W,
-    HouseSystem.koch => Hsys.K,
-    HouseSystem.equal => Hsys.E,
-    HouseSystem.porphyry => Hsys.O,
-    HouseSystem.regiomontanus => Hsys.R,
-    HouseSystem.campanus => Hsys.C,
-    HouseSystem.sripati => Hsys.S,
-    _ => Hsys.P,
-  };
 }
 
 /// Re-assigns house numbers for given cusps (index 0 = 1st house).

@@ -24,7 +24,7 @@ before release, as with the Play listing.
 | Name | from `metadata/<lang>/name.txt` |
 | Subtitle | from `metadata/<lang>/subtitle.txt` |
 | Category | Primary: **Lifestyle**. Secondary: **Reference** |
-| Content rights | "Yes, it contains, shows or accesses third-party content, and I have the necessary rights." (Ads, the daily feed, place names from GeoNames under CC BY, Swiss Ephemeris.) |
+| Content rights | "Yes, it contains, shows or accesses third-party content, and I have the necessary rights." (Ads, the daily feed, place names from GeoNames under CC BY, Astronomy Engine code by Don Cross under the MIT licence.) |
 | Age rating | See section 5 |
 | License agreement | Apple's standard EULA |
 
@@ -143,7 +143,7 @@ Paste this. Apple sometimes rejects astrology apps as repetitive "fortune tellin
 ```
 Drishti is a free, open-source Vedic and Western astrology app. Source code: https://github.com/dharmik6kathrotiya/drishti
 
-It is not built from a template. All calculations run on the device: planetary positions from Swiss Ephemeris, an offline database of 170,000 places with historical time zones, and our own engine for Panchang, dashas, 16 divisional charts, Kundli matching (Ashtakoot and the South Indian 10 Porutham), Western charts and a Hindu calendar, in 8 Indian languages. Every reading shows the rule and source behind it, and the app says plainly that astrology is a tradition, not a science. Nothing is sold through fear; there are no in-app purchases.
+It is not built from a template. All calculations run on the device: planetary positions from Drishti's built-in astronomy engine (VSOP87 planetary theory, within a few arcseconds of NASA JPL ephemerides), an offline database of 170,000 places with historical time zones, and our own engine for Panchang, dashas, 16 divisional charts, Kundli matching (Ashtakoot and the South Indian 10 Porutham), Western charts and a Hindu calendar, in 8 Indian languages. Every reading shows the rule and source behind it, and the app says plainly that astrology is a tradition, not a science. Nothing is sold through fear; there are no in-app purchases.
 
 No account or login is needed. To test: open the app, choose a language and an age group, then add a birth profile (any name, date, time and city, for example 15 March 1992, 10:30, Mumbai). The Today, Kundli, Panchang and Match tabs then show that person's data.
 

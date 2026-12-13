@@ -4,7 +4,7 @@ FREE FOR EVERYONE
 No subscriptions and no paid features. Ads are the only income.
 
 ACCURATE CALCULATIONS
-• Planetary positions from Swiss Ephemeris
+• Planetary positions from Drishti's built-in astronomy engine, within a few arcseconds of NASA JPL ephemerides
 • Historical time zones and an offline database of over 170,000 places
 • Every option (ayanamsa, house system, chart style) can be changed, with a short "What's this?" explanation
 

@@ -13,7 +13,6 @@
 import 'dart:convert';
 import 'dart:io';
 import 'dart:math';
-import 'dart:typed_data';
 
 import 'package:drishti/core/ai/answerer.dart';
 import 'package:drishti/core/ai/fact_sheet.dart';
@@ -22,7 +21,6 @@ import 'package:drishti/core/ai/safety.dart';
 import 'package:drishti/core/astro/ephemeris.dart';
 import 'package:drishti/core/astro/settings.dart';
 import 'package:drishti/core/models/profile.dart';
-import 'package:sweph/sweph.dart';
 import 'package:timezone/data/latest_all.dart' as tzdata;
 
 const _places = [
@@ -268,12 +266,7 @@ Future<void> main(List<String> args) async {
   final lengthRnd = Random(seed + 2000);
 
   tzdata.initializeTimeZones();
-  final root = _swephRoot();
-  await Ephemeris.init(
-    modulePath: Platform.isWindows ? '$root/example.dart/sweph.dll' : '$root/example.dart/libsweph.so',
-    assetLoader: _FileLoader(root),
-    epheFilesPath: Directory.systemTemp.createTempSync('drishti_fact_cli').path,
-  );
+  await Ephemeris.init();
 
   for (var i = 0; i < count; i++) {
     final hasTime = rnd.nextDouble() > 0.2;
@@ -425,18 +418,4 @@ String _pickLanguage(Random rnd) {
 int _arg(List<String> args, String name, int fallback) {
   final i = args.indexOf(name);
   return i >= 0 && i + 1 < args.length ? int.tryParse(args[i + 1]) ?? fallback : fallback;
-}
-
-String _swephRoot() {
-  final config = jsonDecode(File('.dart_tool/package_config.json').readAsStringSync()) as Map;
-  final pkg = (config['packages'] as List).cast<Map>().firstWhere((p) => p['name'] == 'sweph');
-  return Uri.parse(pkg['rootUri'] as String).toFilePath(windows: Platform.isWindows);
-}
-
-class _FileLoader implements AssetLoader {
-  _FileLoader(this.root);
-  final String root;
-  @override
-  Future<Uint8List> load(String assetPath) =>
-      File('$root/${assetPath.replaceFirst('packages/sweph/', '')}').readAsBytes();
 }
