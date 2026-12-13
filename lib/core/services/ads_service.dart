@@ -19,7 +19,7 @@ class AdsService {
   static final instance = AdsService._();
 
   // The app's real AdMob units, so every build (Android Studio or the command
-  // line) shows real ads. iOS has no units yet, so it keeps Google's test ids.
+  // line) shows real ads, on Android and on iPhone.
   // Any unit can still be overridden with --dart-define.
   static const _bannerAndroid = String.fromEnvironment(
     'ADMOB_BANNER_ANDROID',
@@ -27,7 +27,7 @@ class AdsService {
   );
   static const _bannerIos = String.fromEnvironment(
     'ADMOB_BANNER_IOS',
-    defaultValue: 'ca-app-pub-3940256099942544/2435281174',
+    defaultValue: 'ca-app-pub-5828307858131272/5218607319',
   );
   static const _interstitialAndroid = String.fromEnvironment(
     'ADMOB_INTERSTITIAL_ANDROID',
@@ -35,7 +35,7 @@ class AdsService {
   );
   static const _interstitialIos = String.fromEnvironment(
     'ADMOB_INTERSTITIAL_IOS',
-    defaultValue: 'ca-app-pub-3940256099942544/4411468910',
+    defaultValue: 'ca-app-pub-5828307858131272/2839535185',
   );
   static const _appOpenAndroid = String.fromEnvironment(
     'ADMOB_APP_OPEN_ANDROID',
@@ -43,7 +43,7 @@ class AdsService {
   );
   static const _appOpenIos = String.fromEnvironment(
     'ADMOB_APP_OPEN_IOS',
-    defaultValue: 'ca-app-pub-3940256099942544/5575463023',
+    defaultValue: 'ca-app-pub-5828307858131272/9377344171',
   );
   static const _rewardedAndroid = String.fromEnvironment(
     'ADMOB_REWARDED_ANDROID',
@@ -55,7 +55,7 @@ class AdsService {
   );
   static const _nativeIos = String.fromEnvironment(
     'ADMOB_NATIVE_IOS',
-    defaultValue: 'ca-app-pub-3940256099942544/3986624511',
+    defaultValue: 'ca-app-pub-5828307858131272/2162692421',
   );
 
   /// Hashed ids of the developers' own phones (comma separated). They get
@@ -66,7 +66,7 @@ class AdsService {
   );
   static const _rewardedIos = String.fromEnvironment(
     'ADMOB_REWARDED_IOS',
-    defaultValue: 'ca-app-pub-3940256099942544/1712485313',
+    defaultValue: 'ca-app-pub-5828307858131272/8949647966',
   );
 
   /// Interstitial frequency caps.

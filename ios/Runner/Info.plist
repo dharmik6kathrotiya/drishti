@@ -7,8 +7,7 @@
 		<key>FirebaseCrashlyticsCollectionEnabled</key>
 		<false/>
 		<key>GADApplicationIdentifier</key>
-		<string>ca-app-pub-3940256099942544~1458002511</string>
-		<!-- Google's TEST app id: replace with the iOS app id from AdMob before release. -->
+		<string>ca-app-pub-5828307858131272~3661983060</string>
 		<key>NSUserTrackingUsageDescription</key>
 		<string>Drishti is free and paid for by ads. If you allow it, the ads you see can be more relevant to you. Your profiles, charts and journal never leave your phone either way.</string>
 		<!-- Ad networks that can attribute installs (Google's list for AdMob). -->

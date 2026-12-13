@@ -12,10 +12,7 @@ Time needed the first time: about 2 hours, most of it downloads (Xcode is about 
 
 You need three things from the web consoles. Two of them may already be done.
 
-1. **AdMob iOS ids.** In AdMob, add an app: platform iOS, "not listed on a store yet", name Drishti.
-   Then create 5 ad units for it: Banner, Interstitial, App open, Rewarded, Native advanced.
-   Write down the **App ID** (`ca-app-pub-…~…`) and the 5 **unit ids** (`ca-app-pub-…/…`).
-   Send them to Claude, or put them in yourself in step 3.
+1. **AdMob iOS ids.** Done: the iOS App ID and the 5 unit ids are already in the project.
 2. **AdMob → Privacy & messaging**, for the iOS app:
    - create and publish a **European regulations (GDPR)** message, like the one you have for Android;
    - create and publish an **IDFA explainer** message. This makes Apple's "Allow tracking?" prompt
@@ -73,23 +70,14 @@ too. Run `gh auth login` once if you want to push.)
 
 ---
 
-## 3. AdMob ids (skip if Claude already put them in)
+## 3. AdMob ids (already done)
 
-Open `config/admob.json` in any text editor and add the 5 iOS unit ids:
+Nothing to do. The iOS App ID (`ca-app-pub-5828307858131272~3661983060`) is in
+`ios/Runner/Info.plist`, and the 5 iOS unit ids are in `config/admob.json` and in
+`lib/core/services/ads_service.dart`.
 
-```json
-  "ADMOB_BANNER_IOS": "ca-app-pub-5828307858131272/…",
-  "ADMOB_INTERSTITIAL_IOS": "ca-app-pub-5828307858131272/…",
-  "ADMOB_APP_OPEN_IOS": "ca-app-pub-5828307858131272/…",
-  "ADMOB_REWARDED_IOS": "ca-app-pub-5828307858131272/…",
-  "ADMOB_NATIVE_IOS": "ca-app-pub-5828307858131272/…",
-```
-
-Open `ios/Runner/Info.plist` and replace the value under `GADApplicationIdentifier`
-(`ca-app-pub-3940256099942544~1458002511`, Google's test app) with your iOS **App ID**.
-
-Safety net: if any iOS unit is still a Google test id, a release build shows **no ads at all** on
-iPhone, so a build with test ads can never reach Apple.
+Safety net: if any iOS unit were ever a Google test id, a release build would show **no ads at all**
+on iPhone, so a build with test ads can never reach Apple.
 
 ---
 
@@ -199,4 +187,4 @@ paste, the screenshots to upload, the App Privacy answers and the notes for the 
 | Upload error `Invalid MinimumOSVersion` for `llama.framework` | Swift Package Manager was off when building. Enable it (row above) and build again. |
 | Upload error `ITMS-90683 Missing purpose string` | Tell Claude the key name it shows; a text must be added to Info.plist. |
 | Build number already used | Raise the number after `+` in `pubspec.yaml` and build again. |
-| Ads never appear in the release build | An iOS id is still a test id (step 3), or the AdMob app is not approved yet (new apps can take a day). |
+| Ads never appear in the release build | The AdMob app is not approved yet (new apps can take a day). |
